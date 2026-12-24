@@ -1,25 +1,6 @@
 #!/usr/bin/env python3
-"""Interaction energy between protein chains across their interfaces.
-
-    dG(A-B) = dG_elec(A-B) + dG_vdw(A-B)
-              + dG_solv(AB) - dG_solv(A) - dG_solv(B)
-
-Approximations (as set out in the project statement):
-  - the 3D structure does not change between bound and unbound states, so
-    intra-chain bonded and non-bonded terms cancel and are not computed
-  - heteroatoms unrelated to the interface are neglected
-  - solvation comes from a surface term over all atom types, not only apolar ones
-
-For every pair of chains in contact the calculation is done twice: over all
-atoms of both chains, and restricted to the interface residues from the distance
-criterion, so the fraction of the energy captured by the interface can be
-checked and the cutoff adjusted.
-
-With --ala-scan the script also reports, for every interface residue, the change
-in dG(A-B) on truncating it to alanine. Since the energy terms are pairwise
-additive and the structure is kept rigid, this is obtained exactly by removing
-the contributions of the atoms that alanine does not have.
-
+"""
+Interaction energy between protein chains across their interfaces.
 Usage:
     python3 interaction_energy.py structure.pdbqt 4.5 results \\
         --vdw data/vdwprm_ADT --naccess NACCESS/naccess --ala-scan
@@ -44,7 +25,7 @@ from interface_chains_residue_list import get_interface, residue_label
 ALA_ATOMS = {'N', 'CA', 'C', 'O', 'OXT', 'CB'}
 
 
-# ---------------------------------------------------------------- structure
+# structure
 
 def load_structure(pdbqt_path, vdwprm_path):
     """Parse a PDBQT and attach charge, atom type and vdW parameters.
@@ -85,7 +66,7 @@ def load_structure(pdbqt_path, vdwprm_path):
     return structure
 
 
-# ------------------------------------------------------------------- NACCESS
+# NACCESS
 
 def accessible_surface(model, chain_ids, naccess_binary, include_hydrogens=False):
     """Atomic ASA of a sub-structure built from the given chains.
@@ -130,7 +111,7 @@ def atom_key(atom):
     return (residue.get_parent().id, residue.id[1], residue.id[2], atom.get_id())
 
 
-# -------------------------------------------------------------------- arrays
+# arrays
 
 def atom_arrays(chain, skip_hetero=True):
     """Atom list and the numpy arrays the energy functions need."""
@@ -282,7 +263,7 @@ def ala_scan(model, results):
     return scan
 
 
-# -------------------------------------------------------------------- output
+# output
 
 def write_report(path, all_results, scans, args):
     with open(path, 'w') as out:
