@@ -1,9 +1,6 @@
 #!/usr/bin/env python3
-"""Reusable energy terms for protein-protein interaction energy analysis.
-
-All functions are vectorised over numpy arrays so they can be applied to whole
-blocks of atom pairs at once. Distances in Angstrom, energies in kcal/mol,
-charges in electron units, surfaces in square Angstrom.
+"""
+Reusable energy terms for protein-protein interaction energy analysis.
 
 Conventions
 -----------
