@@ -1,3 +1,4 @@
+
 import numpy as np
 
 COULOMB = 332.16  # kcal*A/(mol*e^2)
@@ -48,16 +49,24 @@ def pair_distances(coords_i, coords_j):
     return np.sqrt((diff * diff).sum(axis=-1))
 
 
-def interaction_terms(set_i, set_j, block=400):
+def interaction_terms(set_i, set_j, block=400, clash_cutoff=0.0, report_below=1.7):
     """Electrostatic and van der Waals interaction between two atom sets.
 
     set_i, set_j are dicts of numpy arrays with keys
     'coords', 'charge', 'eps', 'sigma'.
 
     Returns (elec_total, vdw_total, elec_per_atom_i, vdw_per_atom_i,
-             elec_per_atom_j, vdw_per_atom_j).
+             elec_per_atom_j, vdw_per_atom_j, clashes).
     Pair energies are accumulated onto both atoms of each pair, so summing the
     per-atom arrays of ONE set reproduces the total; summing both sets doubles it.
+
+    clashes lists (index_i, index_j, distance) for every pair closer than
+    report_below, so that steric overlaps can be reported. Pairs closer than
+    clash_cutoff are left out of the energy entirely; with the default of 0.0
+    nothing is excluded. A cutoff of about 1.6 A removes overlapping atoms
+    without touching hydrogen bonds, whose H...acceptor distances are 1.8 A
+    and above. This matters because the r**-12 term is so steep that a single
+    pair at 1.3 A can contribute hundreds of kcal/mol.
     """
     n_i = len(set_i['coords'])
     n_j = len(set_j['coords'])
@@ -66,16 +75,28 @@ def interaction_terms(set_i, set_j, block=400):
     elec_j = np.zeros(n_j)
     vdw_j = np.zeros(n_j)
 
+    clashes = []
     for start in range(0, n_i, block):
         stop = min(start + block, n_i)
         r = pair_distances(set_i['coords'][start:stop], set_j['coords'])
         np.maximum(r, 1e-6, out=r)  # guard against superposed atoms
+
+        if report_below:
+            close_i, close_j = np.nonzero(r < report_below)
+            for ci, cj in zip(close_i, close_j):
+                clashes.append((start + int(ci), int(cj), float(r[ci, cj])))
+        if clash_cutoff:
+            r = np.where(r < clash_cutoff, np.inf, r)
+
         elec = electrostatic_energy(set_i['charge'][start:stop], set_j['charge'], r)
         vdw = vdw_energy(set_i['eps'][start:stop], set_j['eps'],
                          set_i['sigma'][start:stop], set_j['sigma'], r)
+        elec = np.nan_to_num(elec, nan=0.0, posinf=0.0, neginf=0.0)
+        vdw = np.nan_to_num(vdw, nan=0.0, posinf=0.0, neginf=0.0)
         elec_i[start:stop] = elec.sum(axis=1)
         vdw_i[start:stop] = vdw.sum(axis=1)
         elec_j += elec.sum(axis=0)
         vdw_j += vdw.sum(axis=0)
 
-    return elec_i.sum(), vdw_i.sum(), elec_i, vdw_i, elec_j, vdw_j
+    clashes.sort(key=lambda c: c[2])
+    return elec_i.sum(), vdw_i.sum(), elec_i, vdw_i, elec_j, vdw_j, clashes
