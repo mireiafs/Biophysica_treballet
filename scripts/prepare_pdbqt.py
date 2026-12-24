@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
-"""Add hydrogens and partial charges to a fixed structure, and write a PDBQT.
-
-Runs the steps left commented out at the end of the checking notebook:
-hydrogens are rebuilt at pH 7 and ADT charges and atom types are assigned,
-so the output can be read by the interaction energy script.
-
+"""
+This script adds hydrogens and partial charges to a fixed structure and wirtes a PDBQT.
 Usage:
     python3 prepare_pdbqt.py 2vgb_fixed.pdb 2vgb_fixed.pdbqt
 """
