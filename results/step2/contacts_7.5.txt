@@ -1,0 +1,119 @@
+Contacts across the interfaces, by type
+=======================================
+
+Structure  : 2vgb_fixed.pdbqt
+Parameters : ../Energy_analysis_project/data/vdwprm_AD
+Residue pairs within 6.0 A; energies in kcal/mol
+salt bridge <= 4.0 A, ion pair <= 6.0 A, H-bond <= 2.7 A and >= 120.0 deg, hydrophobic <= 4.5 A
+
+
+Interface A-B
+==========================================================================
+Contacts by type: H-bond 8, H-bond + hydrophobic 2, hydrophobic 9, ion pair 8, polar/vdW 182, salt bridge 4
+
+     residue 1      residue 2     d     elec      vdw    total  type
+--------------------------------------------------------------------------
+      A:ARG442       B:GLU461  2.72    -4.94    -2.47    -7.40  salt bridge
+      A:GLU461       B:ARG442  3.10    -3.97    -2.01    -5.97  salt bridge
+      A:ARG443       B:GLU439  2.67    -4.08    -1.02    -5.10  salt bridge
+      A:GLU453       B:LYS465  3.08    -3.52    -1.54    -5.06  ion pair
+      A:GLU439       B:ARG443  2.99    -3.50    -1.37    -4.87  salt bridge
+      A:LYS465       B:GLU453  3.08    -3.12    -1.36    -4.48  ion pair
+       A:ASP67       B:ARG443  2.67    -2.80    -1.30    -4.09  ion pair
+      A:ARG443        B:ASP67  2.75    -2.65    -1.32    -3.96  ion pair
+      A:MET568       B:MET568  1.75    -2.67    -0.99    -3.66  H-bond
+      A:LEU447       B:LYS465  2.68    -0.55    -2.93    -3.48  polar/vdW
+      A:LYS465       B:LEU447  2.70    -0.24    -2.91    -3.15  polar/vdW
+      A:GLU439       B:ARG442  2.35    -1.52    -0.96    -2.49  ion pair
+      A:LEU551       B:ARG449  2.38     0.17    -2.61    -2.44  polar/vdW
+      A:ARG442       B:GLU439  2.54    -1.42    -0.92    -2.34  ion pair
+      A:GLU461       B:ILE457  2.40     0.03    -2.35    -2.32  hydrophobic
+      A:ILE457       B:GLU461  2.45     0.02    -2.31    -2.29  hydrophobic
+      A:MET568       B:ILE567  2.66    -0.64    -1.52    -2.16  polar/vdW
+      A:CYS466       B:ARG449  2.26    -1.24    -0.91    -2.16  polar/vdW
+      A:LYS465       B:VAL454  2.39    -0.14    -1.98    -2.12  polar/vdW
+      A:ILE567       B:MET568  2.73    -0.60    -1.50    -2.11  polar/vdW
+
+
+Interface A-C
+==========================================================================
+Contacts by type: H-bond 14, H-bond + hydrophobic 7, hydrophobic 21, ion pair 9, polar/vdW 442, salt bridge 1, salt bridge + H-bond 6, salt bridge + H-bond + hydrophobic 1
+
+     residue 1      residue 2     d     elec      vdw    total  type
+--------------------------------------------------------------------------
+      A:GLU427       C:LYS348  2.22    -7.81    -1.84    -9.66  salt bridge + H-bond
+      A:LYS348       C:GLU427  1.89    -9.41     0.53    -8.89  salt bridge + H-bond + hydrophobic
+       A:GLU81       C:LYS348  2.57    -5.35    -1.69    -7.03  salt bridge + H-bond
+      A:LYS348        C:GLU81  2.38    -5.88    -0.87    -6.75  salt bridge + H-bond
+      A:LYS321        C:ASP77  2.27    -5.33    -1.23    -6.56  salt bridge + H-bond
+      A:ARG385       C:ASP221  2.29    -4.70    -1.21    -5.90  salt bridge + H-bond
+      A:LYS179       C:GLU416  2.57    -5.03    -0.56    -5.59  salt bridge
+       A:ASP77       C:LYS321  2.58    -4.21    -0.95    -5.16  salt bridge + H-bond
+       A:ASP79       C:HIE317  2.20    -2.77    -1.59    -4.36  H-bond
+      A:ARG385       C:ARG337  2.07    -0.08    -4.25    -4.33  H-bond + hydrophobic
+      A:GLU440        C:PHE69  2.03    -2.41    -1.85    -4.26  H-bond
+      A:ARG337       C:ARG385  2.24     0.40    -4.57    -4.17  H-bond + hydrophobic
+       A:PHE69       C:GLU440  1.94    -2.66    -1.49    -4.15  H-bond
+      A:GLU440        C:LEU70  1.95    -2.27    -1.69    -3.97  H-bond
+       A:ASP79       C:LYS321  2.68    -2.53    -1.19    -3.73  ion pair
+       A:CYS74       C:ARG359  1.80    -2.93    -0.59    -3.52  H-bond
+      A:LYS354       C:ASN393  1.98    -2.63    -0.53    -3.16  H-bond
+      A:ASP221       C:ARG385  2.97    -2.21    -0.66    -2.87  ion pair
+      A:GLU347       C:ILE424  2.42     0.02    -2.86    -2.84  polar/vdW
+      A:LYS321        C:ASP79  2.31    -2.91     0.08    -2.83  ion pair
+
+
+Interface B-D
+==========================================================================
+Contacts by type: H-bond 15, H-bond + hydrophobic 5, hydrophobic 16, ion pair 9, polar/vdW 441, salt bridge 1, salt bridge + H-bond 7, salt bridge + H-bond + hydrophobic 1
+
+     residue 1      residue 2     d     elec      vdw    total  type
+--------------------------------------------------------------------------
+      B:GLU427       D:LYS348  2.19    -7.92    -1.91    -9.83  salt bridge + H-bond + hydrophobic
+      B:LYS348       D:GLU427  2.14    -8.33    -1.20    -9.53  salt bridge + H-bond
+       B:GLU81       D:LYS348  2.33    -5.92    -1.52    -7.45  salt bridge + H-bond
+      B:LYS348        D:GLU81  2.41    -5.78    -1.53    -7.31  salt bridge + H-bond
+      B:ASP221       D:ARG385  1.91    -6.28     0.05    -6.23  salt bridge + H-bond
+      B:LYS321        D:ASP77  2.33    -4.94    -1.11    -6.04  salt bridge + H-bond
+      B:ARG385       D:ASP221  2.19    -4.89    -1.10    -5.99  salt bridge + H-bond
+       B:ASP77       D:LYS321  2.40    -4.72    -1.09    -5.81  salt bridge + H-bond
+      B:ARG385       D:ARG337  2.16    -0.08    -4.55    -4.63  H-bond + hydrophobic
+       B:ASP79       D:HIE317  2.01    -3.18    -1.31    -4.49  H-bond
+      B:ARG337       D:ARG385  2.20     0.09    -4.51    -4.41  H-bond + hydrophobic
+      B:HIE317        D:ASP79  1.98    -3.25    -1.16    -4.41  H-bond
+       B:PHE69       D:GLU440  1.94    -2.66    -1.58    -4.25  H-bond
+      B:GLU440        D:PHE69  1.90    -2.82    -1.39    -4.21  H-bond
+      B:GLU440        D:LEU70  2.00    -2.05    -2.05    -4.10  H-bond
+       B:LEU70       D:GLU440  1.88    -2.52    -1.52    -4.04  H-bond + hydrophobic
+      B:LYS321        D:ASP79  2.54    -2.72    -1.22    -3.93  ion pair
+      B:GLY338       D:ARG385  1.87    -2.43    -1.19    -3.61  H-bond
+       B:ILE78       D:LYS348  2.05    -2.64    -0.78    -3.43  H-bond
+      B:SER389       D:ASP390  1.91    -3.03    -0.11    -3.13  H-bond
+
+
+Interface C-D
+==========================================================================
+Contacts by type: H-bond 10, H-bond + hydrophobic 2, hydrophobic 13, ion pair 8, polar/vdW 181, salt bridge 3, salt bridge + H-bond 1
+
+     residue 1      residue 2     d     elec      vdw    total  type
+--------------------------------------------------------------------------
+      C:GLU461       D:ARG442  2.63    -4.98    -2.41    -7.39  salt bridge + H-bond
+      C:ARG442       D:GLU461  2.87    -4.37    -2.28    -6.64  salt bridge
+      C:GLU439       D:ARG443  2.77    -3.70    -0.99    -4.69  salt bridge
+       C:ASP67       D:ARG443  2.54    -2.93    -1.53    -4.47  ion pair
+      C:ARG443        D:ASP67  2.50    -2.89    -1.50    -4.39  ion pair
+      C:ARG443       D:GLU439  3.02    -3.30    -1.07    -4.37  salt bridge
+      C:GLU453       D:LYS465  3.37    -2.93    -1.20    -4.12  ion pair
+      C:LYS465       D:GLU453  3.41    -2.82    -1.16    -3.98  ion pair
+      C:LEU447       D:LYS465  2.64    -0.52    -3.08    -3.59  polar/vdW
+      C:LYS465       D:LEU447  2.60    -0.55    -2.97    -3.52  polar/vdW
+      C:ARG449       D:LEU551  1.99     0.24    -3.66    -3.42  hydrophobic
+      C:VAL570       D:ASN566  1.75    -3.23    -0.09    -3.32  H-bond
+      C:GLU461       D:ILE457  2.47     0.06    -3.19    -3.13  hydrophobic
+      C:LEU551       D:ARG449  2.00     0.28    -3.01    -2.73  hydrophobic
+      C:ARG435       D:ARG443  1.66    -2.77     0.11    -2.66  H-bond + hydrophobic
+      C:LYS465       D:SER448  1.81    -1.20    -1.28    -2.48  H-bond
+      C:ARG442       D:GLU439  2.53    -1.49    -0.94    -2.43  ion pair
+      C:SER448       D:LYS465  1.84    -1.09    -1.32    -2.41  H-bond
+      C:GLU439       D:ARG442  2.67    -1.42    -0.86    -2.28  ion pair
+      C:ILE457       D:GLU461  2.50     0.02    -2.22    -2.21  hydrophobic
