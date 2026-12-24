@@ -1,0 +1,5154 @@
+{
+  "cutoff": 7.5,
+  "heavy_only": true,
+  "skip_hetero": true,
+  "interfaces": [
+    {
+      "chains": [
+        "A",
+        "B"
+      ],
+      "contacts": 4495,
+      "min_dist": 2.377,
+      "residues": {
+        "A": [
+          {
+            "resnum": 61,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU61"
+          },
+          {
+            "resnum": 65,
+            "icode": "",
+            "resname": "MET",
+            "label": "A:MET65"
+          },
+          {
+            "resnum": 66,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA66"
+          },
+          {
+            "resnum": 67,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP67"
+          },
+          {
+            "resnum": 68,
+            "icode": "",
+            "resname": "THR",
+            "label": "A:THR68"
+          },
+          {
+            "resnum": 69,
+            "icode": "",
+            "resname": "PHE",
+            "label": "A:PHE69"
+          },
+          {
+            "resnum": 433,
+            "icode": "",
+            "resname": "TYR",
+            "label": "A:TYR433"
+          },
+          {
+            "resnum": 435,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG435"
+          },
+          {
+            "resnum": 436,
+            "icode": "",
+            "resname": "GLN",
+            "label": "A:GLN436"
+          },
+          {
+            "resnum": 438,
+            "icode": "",
+            "resname": "PHE",
+            "label": "A:PHE438"
+          },
+          {
+            "resnum": 439,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU439"
+          },
+          {
+            "resnum": 440,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU440"
+          },
+          {
+            "resnum": 441,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU441"
+          },
+          {
+            "resnum": 442,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG442"
+          },
+          {
+            "resnum": 443,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG443"
+          },
+          {
+            "resnum": 444,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA444"
+          },
+          {
+            "resnum": 445,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA445"
+          },
+          {
+            "resnum": 446,
+            "icode": "",
+            "resname": "PRO",
+            "label": "A:PRO446"
+          },
+          {
+            "resnum": 447,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU447"
+          },
+          {
+            "resnum": 448,
+            "icode": "",
+            "resname": "SER",
+            "label": "A:SER448"
+          },
+          {
+            "resnum": 449,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG449"
+          },
+          {
+            "resnum": 450,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP450"
+          },
+          {
+            "resnum": 451,
+            "icode": "",
+            "resname": "PRO",
+            "label": "A:PRO451"
+          },
+          {
+            "resnum": 452,
+            "icode": "",
+            "resname": "THR",
+            "label": "A:THR452"
+          },
+          {
+            "resnum": 453,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU453"
+          },
+          {
+            "resnum": 454,
+            "icode": "",
+            "resname": "VAL",
+            "label": "A:VAL454"
+          },
+          {
+            "resnum": 455,
+            "icode": "",
+            "resname": "THR",
+            "label": "A:THR455"
+          },
+          {
+            "resnum": 456,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA456"
+          },
+          {
+            "resnum": 457,
+            "icode": "",
+            "resname": "ILE",
+            "label": "A:ILE457"
+          },
+          {
+            "resnum": 458,
+            "icode": "",
+            "resname": "GLY",
+            "label": "A:GLY458"
+          },
+          {
+            "resnum": 459,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA459"
+          },
+          {
+            "resnum": 460,
+            "icode": "",
+            "resname": "VAL",
+            "label": "A:VAL460"
+          },
+          {
+            "resnum": 461,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU461"
+          },
+          {
+            "resnum": 462,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA462"
+          },
+          {
+            "resnum": 463,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA463"
+          },
+          {
+            "resnum": 464,
+            "icode": "",
+            "resname": "PHE",
+            "label": "A:PHE464"
+          },
+          {
+            "resnum": 465,
+            "icode": "",
+            "resname": "LYS",
+            "label": "A:LYS465"
+          },
+          {
+            "resnum": 466,
+            "icode": "",
+            "resname": "CYS",
+            "label": "A:CYS466"
+          },
+          {
+            "resnum": 467,
+            "icode": "",
+            "resname": "CYS",
+            "label": "A:CYS467"
+          },
+          {
+            "resnum": 468,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA468"
+          },
+          {
+            "resnum": 469,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA469"
+          },
+          {
+            "resnum": 486,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG486"
+          },
+          {
+            "resnum": 487,
+            "icode": "",
+            "resname": "TYR",
+            "label": "A:TYR487"
+          },
+          {
+            "resnum": 549,
+            "icode": "",
+            "resname": "GLY",
+            "label": "A:GLY549"
+          },
+          {
+            "resnum": 550,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP550"
+          },
+          {
+            "resnum": 551,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU551"
+          },
+          {
+            "resnum": 552,
+            "icode": "",
+            "resname": "VAL",
+            "label": "A:VAL552"
+          },
+          {
+            "resnum": 553,
+            "icode": "",
+            "resname": "ILE",
+            "label": "A:ILE553"
+          },
+          {
+            "resnum": 554,
+            "icode": "",
+            "resname": "VAL",
+            "label": "A:VAL554"
+          },
+          {
+            "resnum": 556,
+            "icode": "",
+            "resname": "THR",
+            "label": "A:THR556"
+          },
+          {
+            "resnum": 558,
+            "icode": "",
+            "resname": "TRP",
+            "label": "A:TRP558"
+          },
+          {
+            "resnum": 564,
+            "icode": "",
+            "resname": "TYR",
+            "label": "A:TYR564"
+          },
+          {
+            "resnum": 565,
+            "icode": "",
+            "resname": "THR",
+            "label": "A:THR565"
+          },
+          {
+            "resnum": 566,
+            "icode": "",
+            "resname": "ASN",
+            "label": "A:ASN566"
+          },
+          {
+            "resnum": 567,
+            "icode": "",
+            "resname": "ILE",
+            "label": "A:ILE567"
+          },
+          {
+            "resnum": 568,
+            "icode": "",
+            "resname": "MET",
+            "label": "A:MET568"
+          },
+          {
+            "resnum": 569,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG569"
+          },
+          {
+            "resnum": 570,
+            "icode": "",
+            "resname": "VAL",
+            "label": "A:VAL570"
+          },
+          {
+            "resnum": 571,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU571"
+          },
+          {
+            "resnum": 572,
+            "icode": "",
+            "resname": "SER",
+            "label": "A:SER572"
+          }
+        ],
+        "B": [
+          {
+            "resnum": 61,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU61"
+          },
+          {
+            "resnum": 65,
+            "icode": "",
+            "resname": "MET",
+            "label": "B:MET65"
+          },
+          {
+            "resnum": 66,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA66"
+          },
+          {
+            "resnum": 67,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP67"
+          },
+          {
+            "resnum": 68,
+            "icode": "",
+            "resname": "THR",
+            "label": "B:THR68"
+          },
+          {
+            "resnum": 69,
+            "icode": "",
+            "resname": "PHE",
+            "label": "B:PHE69"
+          },
+          {
+            "resnum": 433,
+            "icode": "",
+            "resname": "TYR",
+            "label": "B:TYR433"
+          },
+          {
+            "resnum": 435,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG435"
+          },
+          {
+            "resnum": 436,
+            "icode": "",
+            "resname": "GLN",
+            "label": "B:GLN436"
+          },
+          {
+            "resnum": 438,
+            "icode": "",
+            "resname": "PHE",
+            "label": "B:PHE438"
+          },
+          {
+            "resnum": 439,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU439"
+          },
+          {
+            "resnum": 440,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU440"
+          },
+          {
+            "resnum": 441,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU441"
+          },
+          {
+            "resnum": 442,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG442"
+          },
+          {
+            "resnum": 443,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG443"
+          },
+          {
+            "resnum": 444,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA444"
+          },
+          {
+            "resnum": 445,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA445"
+          },
+          {
+            "resnum": 446,
+            "icode": "",
+            "resname": "PRO",
+            "label": "B:PRO446"
+          },
+          {
+            "resnum": 447,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU447"
+          },
+          {
+            "resnum": 448,
+            "icode": "",
+            "resname": "SER",
+            "label": "B:SER448"
+          },
+          {
+            "resnum": 449,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG449"
+          },
+          {
+            "resnum": 450,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP450"
+          },
+          {
+            "resnum": 451,
+            "icode": "",
+            "resname": "PRO",
+            "label": "B:PRO451"
+          },
+          {
+            "resnum": 452,
+            "icode": "",
+            "resname": "THR",
+            "label": "B:THR452"
+          },
+          {
+            "resnum": 453,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU453"
+          },
+          {
+            "resnum": 454,
+            "icode": "",
+            "resname": "VAL",
+            "label": "B:VAL454"
+          },
+          {
+            "resnum": 455,
+            "icode": "",
+            "resname": "THR",
+            "label": "B:THR455"
+          },
+          {
+            "resnum": 456,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA456"
+          },
+          {
+            "resnum": 457,
+            "icode": "",
+            "resname": "ILE",
+            "label": "B:ILE457"
+          },
+          {
+            "resnum": 458,
+            "icode": "",
+            "resname": "GLY",
+            "label": "B:GLY458"
+          },
+          {
+            "resnum": 459,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA459"
+          },
+          {
+            "resnum": 460,
+            "icode": "",
+            "resname": "VAL",
+            "label": "B:VAL460"
+          },
+          {
+            "resnum": 461,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU461"
+          },
+          {
+            "resnum": 462,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA462"
+          },
+          {
+            "resnum": 463,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA463"
+          },
+          {
+            "resnum": 464,
+            "icode": "",
+            "resname": "PHE",
+            "label": "B:PHE464"
+          },
+          {
+            "resnum": 465,
+            "icode": "",
+            "resname": "LYS",
+            "label": "B:LYS465"
+          },
+          {
+            "resnum": 466,
+            "icode": "",
+            "resname": "CYS",
+            "label": "B:CYS466"
+          },
+          {
+            "resnum": 467,
+            "icode": "",
+            "resname": "CYS",
+            "label": "B:CYS467"
+          },
+          {
+            "resnum": 468,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA468"
+          },
+          {
+            "resnum": 469,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA469"
+          },
+          {
+            "resnum": 486,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG486"
+          },
+          {
+            "resnum": 487,
+            "icode": "",
+            "resname": "TYR",
+            "label": "B:TYR487"
+          },
+          {
+            "resnum": 547,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG547"
+          },
+          {
+            "resnum": 548,
+            "icode": "",
+            "resname": "VAL",
+            "label": "B:VAL548"
+          },
+          {
+            "resnum": 549,
+            "icode": "",
+            "resname": "GLY",
+            "label": "B:GLY549"
+          },
+          {
+            "resnum": 550,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP550"
+          },
+          {
+            "resnum": 551,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU551"
+          },
+          {
+            "resnum": 552,
+            "icode": "",
+            "resname": "VAL",
+            "label": "B:VAL552"
+          },
+          {
+            "resnum": 553,
+            "icode": "",
+            "resname": "ILE",
+            "label": "B:ILE553"
+          },
+          {
+            "resnum": 554,
+            "icode": "",
+            "resname": "VAL",
+            "label": "B:VAL554"
+          },
+          {
+            "resnum": 558,
+            "icode": "",
+            "resname": "TRP",
+            "label": "B:TRP558"
+          },
+          {
+            "resnum": 564,
+            "icode": "",
+            "resname": "TYR",
+            "label": "B:TYR564"
+          },
+          {
+            "resnum": 565,
+            "icode": "",
+            "resname": "THR",
+            "label": "B:THR565"
+          },
+          {
+            "resnum": 566,
+            "icode": "",
+            "resname": "ASN",
+            "label": "B:ASN566"
+          },
+          {
+            "resnum": 567,
+            "icode": "",
+            "resname": "ILE",
+            "label": "B:ILE567"
+          },
+          {
+            "resnum": 568,
+            "icode": "",
+            "resname": "MET",
+            "label": "B:MET568"
+          },
+          {
+            "resnum": 569,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG569"
+          },
+          {
+            "resnum": 570,
+            "icode": "",
+            "resname": "VAL",
+            "label": "B:VAL570"
+          },
+          {
+            "resnum": 571,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU571"
+          },
+          {
+            "resnum": 572,
+            "icode": "",
+            "resname": "SER",
+            "label": "B:SER572"
+          }
+        ]
+      }
+    },
+    {
+      "chains": [
+        "A",
+        "C"
+      ],
+      "contacts": 9160,
+      "min_dist": 2.503,
+      "residues": {
+        "A": [
+          {
+            "resnum": 60,
+            "icode": "",
+            "resname": "GLN",
+            "label": "A:GLN60"
+          },
+          {
+            "resnum": 67,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP67"
+          },
+          {
+            "resnum": 68,
+            "icode": "",
+            "resname": "THR",
+            "label": "A:THR68"
+          },
+          {
+            "resnum": 69,
+            "icode": "",
+            "resname": "PHE",
+            "label": "A:PHE69"
+          },
+          {
+            "resnum": 70,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU70"
+          },
+          {
+            "resnum": 71,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU71"
+          },
+          {
+            "resnum": 72,
+            "icode": "",
+            "resname": "HIS",
+            "label": "A:HIS72"
+          },
+          {
+            "resnum": 73,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU73"
+          },
+          {
+            "resnum": 74,
+            "icode": "",
+            "resname": "CYS",
+            "label": "A:CYS74"
+          },
+          {
+            "resnum": 75,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU75"
+          },
+          {
+            "resnum": 76,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU76"
+          },
+          {
+            "resnum": 77,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP77"
+          },
+          {
+            "resnum": 78,
+            "icode": "",
+            "resname": "ILE",
+            "label": "A:ILE78"
+          },
+          {
+            "resnum": 79,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP79"
+          },
+          {
+            "resnum": 80,
+            "icode": "",
+            "resname": "SER",
+            "label": "A:SER80"
+          },
+          {
+            "resnum": 81,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU81"
+          },
+          {
+            "resnum": 82,
+            "icode": "",
+            "resname": "PRO",
+            "label": "A:PRO82"
+          },
+          {
+            "resnum": 179,
+            "icode": "",
+            "resname": "LYS",
+            "label": "A:LYS179"
+          },
+          {
+            "resnum": 216,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG216"
+          },
+          {
+            "resnum": 218,
+            "icode": "",
+            "resname": "TYR",
+            "label": "A:TYR218"
+          },
+          {
+            "resnum": 220,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP220"
+          },
+          {
+            "resnum": 221,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP221"
+          },
+          {
+            "resnum": 222,
+            "icode": "",
+            "resname": "GLY",
+            "label": "A:GLY222"
+          },
+          {
+            "resnum": 223,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU223"
+          },
+          {
+            "resnum": 224,
+            "icode": "",
+            "resname": "ILE",
+            "label": "A:ILE224"
+          },
+          {
+            "resnum": 225,
+            "icode": "",
+            "resname": "SER",
+            "label": "A:SER225"
+          },
+          {
+            "resnum": 241,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU241"
+          },
+          {
+            "resnum": 242,
+            "icode": "",
+            "resname": "ASN",
+            "label": "A:ASN242"
+          },
+          {
+            "resnum": 243,
+            "icode": "",
+            "resname": "GLY",
+            "label": "A:GLY243"
+          },
+          {
+            "resnum": 244,
+            "icode": "",
+            "resname": "GLY",
+            "label": "A:GLY244"
+          },
+          {
+            "resnum": 316,
+            "icode": "",
+            "resname": "ASN",
+            "label": "A:ASN316"
+          },
+          {
+            "resnum": 317,
+            "icode": "",
+            "resname": "HIS",
+            "label": "A:HIS317"
+          },
+          {
+            "resnum": 318,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU318"
+          },
+          {
+            "resnum": 319,
+            "icode": "",
+            "resname": "GLY",
+            "label": "A:GLY319"
+          },
+          {
+            "resnum": 320,
+            "icode": "",
+            "resname": "VAL",
+            "label": "A:VAL320"
+          },
+          {
+            "resnum": 321,
+            "icode": "",
+            "resname": "LYS",
+            "label": "A:LYS321"
+          },
+          {
+            "resnum": 324,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP324"
+          },
+          {
+            "resnum": 336,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA336"
+          },
+          {
+            "resnum": 337,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG337"
+          },
+          {
+            "resnum": 338,
+            "icode": "",
+            "resname": "GLY",
+            "label": "A:GLY338"
+          },
+          {
+            "resnum": 339,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP339"
+          },
+          {
+            "resnum": 340,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU340"
+          },
+          {
+            "resnum": 341,
+            "icode": "",
+            "resname": "GLY",
+            "label": "A:GLY341"
+          },
+          {
+            "resnum": 342,
+            "icode": "",
+            "resname": "ILE",
+            "label": "A:ILE342"
+          },
+          {
+            "resnum": 343,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU343"
+          },
+          {
+            "resnum": 344,
+            "icode": "",
+            "resname": "ILE",
+            "label": "A:ILE344"
+          },
+          {
+            "resnum": 345,
+            "icode": "",
+            "resname": "PRO",
+            "label": "A:PRO345"
+          },
+          {
+            "resnum": 346,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA346"
+          },
+          {
+            "resnum": 347,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU347"
+          },
+          {
+            "resnum": 348,
+            "icode": "",
+            "resname": "LYS",
+            "label": "A:LYS348"
+          },
+          {
+            "resnum": 349,
+            "icode": "",
+            "resname": "VAL",
+            "label": "A:VAL349"
+          },
+          {
+            "resnum": 350,
+            "icode": "",
+            "resname": "PHE",
+            "label": "A:PHE350"
+          },
+          {
+            "resnum": 351,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU351"
+          },
+          {
+            "resnum": 352,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA352"
+          },
+          {
+            "resnum": 353,
+            "icode": "",
+            "resname": "GLN",
+            "label": "A:GLN353"
+          },
+          {
+            "resnum": 354,
+            "icode": "",
+            "resname": "LYS",
+            "label": "A:LYS354"
+          },
+          {
+            "resnum": 355,
+            "icode": "",
+            "resname": "MET",
+            "label": "A:MET355"
+          },
+          {
+            "resnum": 356,
+            "icode": "",
+            "resname": "MET",
+            "label": "A:MET356"
+          },
+          {
+            "resnum": 357,
+            "icode": "",
+            "resname": "ILE",
+            "label": "A:ILE357"
+          },
+          {
+            "resnum": 358,
+            "icode": "",
+            "resname": "GLY",
+            "label": "A:GLY358"
+          },
+          {
+            "resnum": 359,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG359"
+          },
+          {
+            "resnum": 360,
+            "icode": "",
+            "resname": "CYS",
+            "label": "A:CYS360"
+          },
+          {
+            "resnum": 361,
+            "icode": "",
+            "resname": "ASN",
+            "label": "A:ASN361"
+          },
+          {
+            "resnum": 362,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU362"
+          },
+          {
+            "resnum": 363,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA363"
+          },
+          {
+            "resnum": 369,
+            "icode": "",
+            "resname": "CYS",
+            "label": "A:CYS369"
+          },
+          {
+            "resnum": 370,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA370"
+          },
+          {
+            "resnum": 371,
+            "icode": "",
+            "resname": "THR",
+            "label": "A:THR371"
+          },
+          {
+            "resnum": 372,
+            "icode": "",
+            "resname": "GLN",
+            "label": "A:GLN372"
+          },
+          {
+            "resnum": 373,
+            "icode": "",
+            "resname": "MET",
+            "label": "A:MET373"
+          },
+          {
+            "resnum": 374,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU374"
+          },
+          {
+            "resnum": 375,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU375"
+          },
+          {
+            "resnum": 376,
+            "icode": "",
+            "resname": "SER",
+            "label": "A:SER376"
+          },
+          {
+            "resnum": 380,
+            "icode": "",
+            "resname": "LYS",
+            "label": "A:LYS380"
+          },
+          {
+            "resnum": 381,
+            "icode": "",
+            "resname": "PRO",
+            "label": "A:PRO381"
+          },
+          {
+            "resnum": 382,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG382"
+          },
+          {
+            "resnum": 383,
+            "icode": "",
+            "resname": "PRO",
+            "label": "A:PRO383"
+          },
+          {
+            "resnum": 384,
+            "icode": "",
+            "resname": "THR",
+            "label": "A:THR384"
+          },
+          {
+            "resnum": 385,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG385"
+          },
+          {
+            "resnum": 386,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA386"
+          },
+          {
+            "resnum": 387,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU387"
+          },
+          {
+            "resnum": 388,
+            "icode": "",
+            "resname": "THR",
+            "label": "A:THR388"
+          },
+          {
+            "resnum": 389,
+            "icode": "",
+            "resname": "SER",
+            "label": "A:SER389"
+          },
+          {
+            "resnum": 390,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP390"
+          },
+          {
+            "resnum": 391,
+            "icode": "",
+            "resname": "VAL",
+            "label": "A:VAL391"
+          },
+          {
+            "resnum": 392,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA392"
+          },
+          {
+            "resnum": 393,
+            "icode": "",
+            "resname": "ASN",
+            "label": "A:ASN393"
+          },
+          {
+            "resnum": 394,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA394"
+          },
+          {
+            "resnum": 396,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU396"
+          },
+          {
+            "resnum": 397,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP397"
+          },
+          {
+            "resnum": 398,
+            "icode": "",
+            "resname": "GLY",
+            "label": "A:GLY398"
+          },
+          {
+            "resnum": 413,
+            "icode": "",
+            "resname": "PHE",
+            "label": "A:PHE413"
+          },
+          {
+            "resnum": 416,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU416"
+          },
+          {
+            "resnum": 419,
+            "icode": "",
+            "resname": "LYS",
+            "label": "A:LYS419"
+          },
+          {
+            "resnum": 420,
+            "icode": "",
+            "resname": "MET",
+            "label": "A:MET420"
+          },
+          {
+            "resnum": 422,
+            "icode": "",
+            "resname": "HIS",
+            "label": "A:HIS422"
+          },
+          {
+            "resnum": 423,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA423"
+          },
+          {
+            "resnum": 424,
+            "icode": "",
+            "resname": "ILE",
+            "label": "A:ILE424"
+          },
+          {
+            "resnum": 425,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA425"
+          },
+          {
+            "resnum": 426,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG426"
+          },
+          {
+            "resnum": 427,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU427"
+          },
+          {
+            "resnum": 428,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA428"
+          },
+          {
+            "resnum": 429,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU429"
+          },
+          {
+            "resnum": 430,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA430"
+          },
+          {
+            "resnum": 431,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA431"
+          },
+          {
+            "resnum": 432,
+            "icode": "",
+            "resname": "VAL",
+            "label": "A:VAL432"
+          },
+          {
+            "resnum": 433,
+            "icode": "",
+            "resname": "TYR",
+            "label": "A:TYR433"
+          },
+          {
+            "resnum": 436,
+            "icode": "",
+            "resname": "GLN",
+            "label": "A:GLN436"
+          },
+          {
+            "resnum": 437,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU437"
+          },
+          {
+            "resnum": 439,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU439"
+          },
+          {
+            "resnum": 440,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU440"
+          },
+          {
+            "resnum": 441,
+            "icode": "",
+            "resname": "LEU",
+            "label": "A:LEU441"
+          },
+          {
+            "resnum": 442,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG442"
+          },
+          {
+            "resnum": 443,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG443"
+          },
+          {
+            "resnum": 444,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA444"
+          },
+          {
+            "resnum": 445,
+            "icode": "",
+            "resname": "ALA",
+            "label": "A:ALA445"
+          },
+          {
+            "resnum": 486,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG486"
+          }
+        ],
+        "C": [
+          {
+            "resnum": 60,
+            "icode": "",
+            "resname": "GLN",
+            "label": "C:GLN60"
+          },
+          {
+            "resnum": 67,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP67"
+          },
+          {
+            "resnum": 68,
+            "icode": "",
+            "resname": "THR",
+            "label": "C:THR68"
+          },
+          {
+            "resnum": 69,
+            "icode": "",
+            "resname": "PHE",
+            "label": "C:PHE69"
+          },
+          {
+            "resnum": 70,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU70"
+          },
+          {
+            "resnum": 71,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU71"
+          },
+          {
+            "resnum": 72,
+            "icode": "",
+            "resname": "HIS",
+            "label": "C:HIS72"
+          },
+          {
+            "resnum": 73,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU73"
+          },
+          {
+            "resnum": 74,
+            "icode": "",
+            "resname": "CYS",
+            "label": "C:CYS74"
+          },
+          {
+            "resnum": 75,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU75"
+          },
+          {
+            "resnum": 76,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU76"
+          },
+          {
+            "resnum": 77,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP77"
+          },
+          {
+            "resnum": 78,
+            "icode": "",
+            "resname": "ILE",
+            "label": "C:ILE78"
+          },
+          {
+            "resnum": 79,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP79"
+          },
+          {
+            "resnum": 80,
+            "icode": "",
+            "resname": "SER",
+            "label": "C:SER80"
+          },
+          {
+            "resnum": 81,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU81"
+          },
+          {
+            "resnum": 82,
+            "icode": "",
+            "resname": "PRO",
+            "label": "C:PRO82"
+          },
+          {
+            "resnum": 103,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG103"
+          },
+          {
+            "resnum": 179,
+            "icode": "",
+            "resname": "LYS",
+            "label": "C:LYS179"
+          },
+          {
+            "resnum": 218,
+            "icode": "",
+            "resname": "TYR",
+            "label": "C:TYR218"
+          },
+          {
+            "resnum": 220,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP220"
+          },
+          {
+            "resnum": 221,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP221"
+          },
+          {
+            "resnum": 222,
+            "icode": "",
+            "resname": "GLY",
+            "label": "C:GLY222"
+          },
+          {
+            "resnum": 223,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU223"
+          },
+          {
+            "resnum": 224,
+            "icode": "",
+            "resname": "ILE",
+            "label": "C:ILE224"
+          },
+          {
+            "resnum": 242,
+            "icode": "",
+            "resname": "ASN",
+            "label": "C:ASN242"
+          },
+          {
+            "resnum": 243,
+            "icode": "",
+            "resname": "GLY",
+            "label": "C:GLY243"
+          },
+          {
+            "resnum": 244,
+            "icode": "",
+            "resname": "GLY",
+            "label": "C:GLY244"
+          },
+          {
+            "resnum": 253,
+            "icode": "",
+            "resname": "ASN",
+            "label": "C:ASN253"
+          },
+          {
+            "resnum": 316,
+            "icode": "",
+            "resname": "ASN",
+            "label": "C:ASN316"
+          },
+          {
+            "resnum": 317,
+            "icode": "",
+            "resname": "HIS",
+            "label": "C:HIS317"
+          },
+          {
+            "resnum": 318,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU318"
+          },
+          {
+            "resnum": 320,
+            "icode": "",
+            "resname": "VAL",
+            "label": "C:VAL320"
+          },
+          {
+            "resnum": 321,
+            "icode": "",
+            "resname": "LYS",
+            "label": "C:LYS321"
+          },
+          {
+            "resnum": 324,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP324"
+          },
+          {
+            "resnum": 336,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA336"
+          },
+          {
+            "resnum": 337,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG337"
+          },
+          {
+            "resnum": 338,
+            "icode": "",
+            "resname": "GLY",
+            "label": "C:GLY338"
+          },
+          {
+            "resnum": 339,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP339"
+          },
+          {
+            "resnum": 340,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU340"
+          },
+          {
+            "resnum": 341,
+            "icode": "",
+            "resname": "GLY",
+            "label": "C:GLY341"
+          },
+          {
+            "resnum": 342,
+            "icode": "",
+            "resname": "ILE",
+            "label": "C:ILE342"
+          },
+          {
+            "resnum": 343,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU343"
+          },
+          {
+            "resnum": 344,
+            "icode": "",
+            "resname": "ILE",
+            "label": "C:ILE344"
+          },
+          {
+            "resnum": 345,
+            "icode": "",
+            "resname": "PRO",
+            "label": "C:PRO345"
+          },
+          {
+            "resnum": 346,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA346"
+          },
+          {
+            "resnum": 347,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU347"
+          },
+          {
+            "resnum": 348,
+            "icode": "",
+            "resname": "LYS",
+            "label": "C:LYS348"
+          },
+          {
+            "resnum": 349,
+            "icode": "",
+            "resname": "VAL",
+            "label": "C:VAL349"
+          },
+          {
+            "resnum": 350,
+            "icode": "",
+            "resname": "PHE",
+            "label": "C:PHE350"
+          },
+          {
+            "resnum": 351,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU351"
+          },
+          {
+            "resnum": 352,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA352"
+          },
+          {
+            "resnum": 353,
+            "icode": "",
+            "resname": "GLN",
+            "label": "C:GLN353"
+          },
+          {
+            "resnum": 354,
+            "icode": "",
+            "resname": "LYS",
+            "label": "C:LYS354"
+          },
+          {
+            "resnum": 355,
+            "icode": "",
+            "resname": "MET",
+            "label": "C:MET355"
+          },
+          {
+            "resnum": 356,
+            "icode": "",
+            "resname": "MET",
+            "label": "C:MET356"
+          },
+          {
+            "resnum": 357,
+            "icode": "",
+            "resname": "ILE",
+            "label": "C:ILE357"
+          },
+          {
+            "resnum": 358,
+            "icode": "",
+            "resname": "GLY",
+            "label": "C:GLY358"
+          },
+          {
+            "resnum": 359,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG359"
+          },
+          {
+            "resnum": 360,
+            "icode": "",
+            "resname": "CYS",
+            "label": "C:CYS360"
+          },
+          {
+            "resnum": 361,
+            "icode": "",
+            "resname": "ASN",
+            "label": "C:ASN361"
+          },
+          {
+            "resnum": 362,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU362"
+          },
+          {
+            "resnum": 363,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA363"
+          },
+          {
+            "resnum": 369,
+            "icode": "",
+            "resname": "CYS",
+            "label": "C:CYS369"
+          },
+          {
+            "resnum": 370,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA370"
+          },
+          {
+            "resnum": 371,
+            "icode": "",
+            "resname": "THR",
+            "label": "C:THR371"
+          },
+          {
+            "resnum": 372,
+            "icode": "",
+            "resname": "GLN",
+            "label": "C:GLN372"
+          },
+          {
+            "resnum": 373,
+            "icode": "",
+            "resname": "MET",
+            "label": "C:MET373"
+          },
+          {
+            "resnum": 374,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU374"
+          },
+          {
+            "resnum": 375,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU375"
+          },
+          {
+            "resnum": 376,
+            "icode": "",
+            "resname": "SER",
+            "label": "C:SER376"
+          },
+          {
+            "resnum": 379,
+            "icode": "",
+            "resname": "THR",
+            "label": "C:THR379"
+          },
+          {
+            "resnum": 380,
+            "icode": "",
+            "resname": "LYS",
+            "label": "C:LYS380"
+          },
+          {
+            "resnum": 381,
+            "icode": "",
+            "resname": "PRO",
+            "label": "C:PRO381"
+          },
+          {
+            "resnum": 382,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG382"
+          },
+          {
+            "resnum": 383,
+            "icode": "",
+            "resname": "PRO",
+            "label": "C:PRO383"
+          },
+          {
+            "resnum": 384,
+            "icode": "",
+            "resname": "THR",
+            "label": "C:THR384"
+          },
+          {
+            "resnum": 385,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG385"
+          },
+          {
+            "resnum": 386,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA386"
+          },
+          {
+            "resnum": 387,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU387"
+          },
+          {
+            "resnum": 388,
+            "icode": "",
+            "resname": "THR",
+            "label": "C:THR388"
+          },
+          {
+            "resnum": 389,
+            "icode": "",
+            "resname": "SER",
+            "label": "C:SER389"
+          },
+          {
+            "resnum": 390,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP390"
+          },
+          {
+            "resnum": 391,
+            "icode": "",
+            "resname": "VAL",
+            "label": "C:VAL391"
+          },
+          {
+            "resnum": 392,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA392"
+          },
+          {
+            "resnum": 393,
+            "icode": "",
+            "resname": "ASN",
+            "label": "C:ASN393"
+          },
+          {
+            "resnum": 394,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA394"
+          },
+          {
+            "resnum": 395,
+            "icode": "",
+            "resname": "VAL",
+            "label": "C:VAL395"
+          },
+          {
+            "resnum": 396,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU396"
+          },
+          {
+            "resnum": 397,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP397"
+          },
+          {
+            "resnum": 398,
+            "icode": "",
+            "resname": "GLY",
+            "label": "C:GLY398"
+          },
+          {
+            "resnum": 412,
+            "icode": "",
+            "resname": "ASN",
+            "label": "C:ASN412"
+          },
+          {
+            "resnum": 413,
+            "icode": "",
+            "resname": "PHE",
+            "label": "C:PHE413"
+          },
+          {
+            "resnum": 416,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU416"
+          },
+          {
+            "resnum": 419,
+            "icode": "",
+            "resname": "LYS",
+            "label": "C:LYS419"
+          },
+          {
+            "resnum": 420,
+            "icode": "",
+            "resname": "MET",
+            "label": "C:MET420"
+          },
+          {
+            "resnum": 421,
+            "icode": "",
+            "resname": "GLN",
+            "label": "C:GLN421"
+          },
+          {
+            "resnum": 422,
+            "icode": "",
+            "resname": "HIS",
+            "label": "C:HIS422"
+          },
+          {
+            "resnum": 423,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA423"
+          },
+          {
+            "resnum": 424,
+            "icode": "",
+            "resname": "ILE",
+            "label": "C:ILE424"
+          },
+          {
+            "resnum": 425,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA425"
+          },
+          {
+            "resnum": 426,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG426"
+          },
+          {
+            "resnum": 427,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU427"
+          },
+          {
+            "resnum": 428,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA428"
+          },
+          {
+            "resnum": 429,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU429"
+          },
+          {
+            "resnum": 430,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA430"
+          },
+          {
+            "resnum": 431,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA431"
+          },
+          {
+            "resnum": 432,
+            "icode": "",
+            "resname": "VAL",
+            "label": "C:VAL432"
+          },
+          {
+            "resnum": 433,
+            "icode": "",
+            "resname": "TYR",
+            "label": "C:TYR433"
+          },
+          {
+            "resnum": 436,
+            "icode": "",
+            "resname": "GLN",
+            "label": "C:GLN436"
+          },
+          {
+            "resnum": 437,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU437"
+          },
+          {
+            "resnum": 439,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU439"
+          },
+          {
+            "resnum": 440,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU440"
+          },
+          {
+            "resnum": 441,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU441"
+          },
+          {
+            "resnum": 442,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG442"
+          },
+          {
+            "resnum": 443,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG443"
+          },
+          {
+            "resnum": 444,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA444"
+          },
+          {
+            "resnum": 445,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA445"
+          },
+          {
+            "resnum": 486,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG486"
+          }
+        ]
+      }
+    },
+    {
+      "chains": [
+        "A",
+        "D"
+      ],
+      "contacts": 50,
+      "min_dist": 4.953,
+      "residues": {
+        "A": [
+          {
+            "resnum": 67,
+            "icode": "",
+            "resname": "ASP",
+            "label": "A:ASP67"
+          },
+          {
+            "resnum": 68,
+            "icode": "",
+            "resname": "THR",
+            "label": "A:THR68"
+          },
+          {
+            "resnum": 71,
+            "icode": "",
+            "resname": "GLU",
+            "label": "A:GLU71"
+          },
+          {
+            "resnum": 435,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG435"
+          },
+          {
+            "resnum": 443,
+            "icode": "",
+            "resname": "ARG",
+            "label": "A:ARG443"
+          }
+        ],
+        "D": [
+          {
+            "resnum": 67,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP67"
+          },
+          {
+            "resnum": 68,
+            "icode": "",
+            "resname": "THR",
+            "label": "D:THR68"
+          },
+          {
+            "resnum": 71,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU71"
+          },
+          {
+            "resnum": 435,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG435"
+          },
+          {
+            "resnum": 443,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG443"
+          }
+        ]
+      }
+    },
+    {
+      "chains": [
+        "B",
+        "C"
+      ],
+      "contacts": 60,
+      "min_dist": 4.882,
+      "residues": {
+        "B": [
+          {
+            "resnum": 67,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP67"
+          },
+          {
+            "resnum": 68,
+            "icode": "",
+            "resname": "THR",
+            "label": "B:THR68"
+          },
+          {
+            "resnum": 71,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU71"
+          },
+          {
+            "resnum": 435,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG435"
+          },
+          {
+            "resnum": 443,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG443"
+          }
+        ],
+        "C": [
+          {
+            "resnum": 67,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP67"
+          },
+          {
+            "resnum": 68,
+            "icode": "",
+            "resname": "THR",
+            "label": "C:THR68"
+          },
+          {
+            "resnum": 71,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU71"
+          },
+          {
+            "resnum": 435,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG435"
+          },
+          {
+            "resnum": 443,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG443"
+          }
+        ]
+      }
+    },
+    {
+      "chains": [
+        "B",
+        "D"
+      ],
+      "contacts": 8868,
+      "min_dist": 2.61,
+      "residues": {
+        "B": [
+          {
+            "resnum": 60,
+            "icode": "",
+            "resname": "GLN",
+            "label": "B:GLN60"
+          },
+          {
+            "resnum": 67,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP67"
+          },
+          {
+            "resnum": 68,
+            "icode": "",
+            "resname": "THR",
+            "label": "B:THR68"
+          },
+          {
+            "resnum": 69,
+            "icode": "",
+            "resname": "PHE",
+            "label": "B:PHE69"
+          },
+          {
+            "resnum": 70,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU70"
+          },
+          {
+            "resnum": 71,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU71"
+          },
+          {
+            "resnum": 72,
+            "icode": "",
+            "resname": "HIS",
+            "label": "B:HIS72"
+          },
+          {
+            "resnum": 73,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU73"
+          },
+          {
+            "resnum": 74,
+            "icode": "",
+            "resname": "CYS",
+            "label": "B:CYS74"
+          },
+          {
+            "resnum": 75,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU75"
+          },
+          {
+            "resnum": 76,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU76"
+          },
+          {
+            "resnum": 77,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP77"
+          },
+          {
+            "resnum": 78,
+            "icode": "",
+            "resname": "ILE",
+            "label": "B:ILE78"
+          },
+          {
+            "resnum": 79,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP79"
+          },
+          {
+            "resnum": 80,
+            "icode": "",
+            "resname": "SER",
+            "label": "B:SER80"
+          },
+          {
+            "resnum": 81,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU81"
+          },
+          {
+            "resnum": 82,
+            "icode": "",
+            "resname": "PRO",
+            "label": "B:PRO82"
+          },
+          {
+            "resnum": 179,
+            "icode": "",
+            "resname": "LYS",
+            "label": "B:LYS179"
+          },
+          {
+            "resnum": 218,
+            "icode": "",
+            "resname": "TYR",
+            "label": "B:TYR218"
+          },
+          {
+            "resnum": 220,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP220"
+          },
+          {
+            "resnum": 221,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP221"
+          },
+          {
+            "resnum": 222,
+            "icode": "",
+            "resname": "GLY",
+            "label": "B:GLY222"
+          },
+          {
+            "resnum": 223,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU223"
+          },
+          {
+            "resnum": 224,
+            "icode": "",
+            "resname": "ILE",
+            "label": "B:ILE224"
+          },
+          {
+            "resnum": 242,
+            "icode": "",
+            "resname": "ASN",
+            "label": "B:ASN242"
+          },
+          {
+            "resnum": 243,
+            "icode": "",
+            "resname": "GLY",
+            "label": "B:GLY243"
+          },
+          {
+            "resnum": 244,
+            "icode": "",
+            "resname": "GLY",
+            "label": "B:GLY244"
+          },
+          {
+            "resnum": 253,
+            "icode": "",
+            "resname": "ASN",
+            "label": "B:ASN253"
+          },
+          {
+            "resnum": 316,
+            "icode": "",
+            "resname": "ASN",
+            "label": "B:ASN316"
+          },
+          {
+            "resnum": 317,
+            "icode": "",
+            "resname": "HIS",
+            "label": "B:HIS317"
+          },
+          {
+            "resnum": 318,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU318"
+          },
+          {
+            "resnum": 320,
+            "icode": "",
+            "resname": "VAL",
+            "label": "B:VAL320"
+          },
+          {
+            "resnum": 321,
+            "icode": "",
+            "resname": "LYS",
+            "label": "B:LYS321"
+          },
+          {
+            "resnum": 324,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP324"
+          },
+          {
+            "resnum": 336,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA336"
+          },
+          {
+            "resnum": 337,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG337"
+          },
+          {
+            "resnum": 338,
+            "icode": "",
+            "resname": "GLY",
+            "label": "B:GLY338"
+          },
+          {
+            "resnum": 339,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP339"
+          },
+          {
+            "resnum": 340,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU340"
+          },
+          {
+            "resnum": 341,
+            "icode": "",
+            "resname": "GLY",
+            "label": "B:GLY341"
+          },
+          {
+            "resnum": 342,
+            "icode": "",
+            "resname": "ILE",
+            "label": "B:ILE342"
+          },
+          {
+            "resnum": 343,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU343"
+          },
+          {
+            "resnum": 344,
+            "icode": "",
+            "resname": "ILE",
+            "label": "B:ILE344"
+          },
+          {
+            "resnum": 345,
+            "icode": "",
+            "resname": "PRO",
+            "label": "B:PRO345"
+          },
+          {
+            "resnum": 346,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA346"
+          },
+          {
+            "resnum": 347,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU347"
+          },
+          {
+            "resnum": 348,
+            "icode": "",
+            "resname": "LYS",
+            "label": "B:LYS348"
+          },
+          {
+            "resnum": 349,
+            "icode": "",
+            "resname": "VAL",
+            "label": "B:VAL349"
+          },
+          {
+            "resnum": 350,
+            "icode": "",
+            "resname": "PHE",
+            "label": "B:PHE350"
+          },
+          {
+            "resnum": 351,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU351"
+          },
+          {
+            "resnum": 352,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA352"
+          },
+          {
+            "resnum": 353,
+            "icode": "",
+            "resname": "GLN",
+            "label": "B:GLN353"
+          },
+          {
+            "resnum": 354,
+            "icode": "",
+            "resname": "LYS",
+            "label": "B:LYS354"
+          },
+          {
+            "resnum": 355,
+            "icode": "",
+            "resname": "MET",
+            "label": "B:MET355"
+          },
+          {
+            "resnum": 356,
+            "icode": "",
+            "resname": "MET",
+            "label": "B:MET356"
+          },
+          {
+            "resnum": 357,
+            "icode": "",
+            "resname": "ILE",
+            "label": "B:ILE357"
+          },
+          {
+            "resnum": 358,
+            "icode": "",
+            "resname": "GLY",
+            "label": "B:GLY358"
+          },
+          {
+            "resnum": 359,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG359"
+          },
+          {
+            "resnum": 360,
+            "icode": "",
+            "resname": "CYS",
+            "label": "B:CYS360"
+          },
+          {
+            "resnum": 361,
+            "icode": "",
+            "resname": "ASN",
+            "label": "B:ASN361"
+          },
+          {
+            "resnum": 362,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU362"
+          },
+          {
+            "resnum": 363,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA363"
+          },
+          {
+            "resnum": 370,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA370"
+          },
+          {
+            "resnum": 371,
+            "icode": "",
+            "resname": "THR",
+            "label": "B:THR371"
+          },
+          {
+            "resnum": 372,
+            "icode": "",
+            "resname": "GLN",
+            "label": "B:GLN372"
+          },
+          {
+            "resnum": 373,
+            "icode": "",
+            "resname": "MET",
+            "label": "B:MET373"
+          },
+          {
+            "resnum": 374,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU374"
+          },
+          {
+            "resnum": 375,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU375"
+          },
+          {
+            "resnum": 376,
+            "icode": "",
+            "resname": "SER",
+            "label": "B:SER376"
+          },
+          {
+            "resnum": 380,
+            "icode": "",
+            "resname": "LYS",
+            "label": "B:LYS380"
+          },
+          {
+            "resnum": 381,
+            "icode": "",
+            "resname": "PRO",
+            "label": "B:PRO381"
+          },
+          {
+            "resnum": 382,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG382"
+          },
+          {
+            "resnum": 383,
+            "icode": "",
+            "resname": "PRO",
+            "label": "B:PRO383"
+          },
+          {
+            "resnum": 384,
+            "icode": "",
+            "resname": "THR",
+            "label": "B:THR384"
+          },
+          {
+            "resnum": 385,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG385"
+          },
+          {
+            "resnum": 386,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA386"
+          },
+          {
+            "resnum": 387,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU387"
+          },
+          {
+            "resnum": 388,
+            "icode": "",
+            "resname": "THR",
+            "label": "B:THR388"
+          },
+          {
+            "resnum": 389,
+            "icode": "",
+            "resname": "SER",
+            "label": "B:SER389"
+          },
+          {
+            "resnum": 390,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP390"
+          },
+          {
+            "resnum": 391,
+            "icode": "",
+            "resname": "VAL",
+            "label": "B:VAL391"
+          },
+          {
+            "resnum": 392,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA392"
+          },
+          {
+            "resnum": 393,
+            "icode": "",
+            "resname": "ASN",
+            "label": "B:ASN393"
+          },
+          {
+            "resnum": 394,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA394"
+          },
+          {
+            "resnum": 395,
+            "icode": "",
+            "resname": "VAL",
+            "label": "B:VAL395"
+          },
+          {
+            "resnum": 396,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU396"
+          },
+          {
+            "resnum": 397,
+            "icode": "",
+            "resname": "ASP",
+            "label": "B:ASP397"
+          },
+          {
+            "resnum": 398,
+            "icode": "",
+            "resname": "GLY",
+            "label": "B:GLY398"
+          },
+          {
+            "resnum": 413,
+            "icode": "",
+            "resname": "PHE",
+            "label": "B:PHE413"
+          },
+          {
+            "resnum": 416,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU416"
+          },
+          {
+            "resnum": 419,
+            "icode": "",
+            "resname": "LYS",
+            "label": "B:LYS419"
+          },
+          {
+            "resnum": 420,
+            "icode": "",
+            "resname": "MET",
+            "label": "B:MET420"
+          },
+          {
+            "resnum": 421,
+            "icode": "",
+            "resname": "GLN",
+            "label": "B:GLN421"
+          },
+          {
+            "resnum": 422,
+            "icode": "",
+            "resname": "HIS",
+            "label": "B:HIS422"
+          },
+          {
+            "resnum": 423,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA423"
+          },
+          {
+            "resnum": 424,
+            "icode": "",
+            "resname": "ILE",
+            "label": "B:ILE424"
+          },
+          {
+            "resnum": 425,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA425"
+          },
+          {
+            "resnum": 426,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG426"
+          },
+          {
+            "resnum": 427,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU427"
+          },
+          {
+            "resnum": 428,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA428"
+          },
+          {
+            "resnum": 429,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU429"
+          },
+          {
+            "resnum": 430,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA430"
+          },
+          {
+            "resnum": 431,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA431"
+          },
+          {
+            "resnum": 433,
+            "icode": "",
+            "resname": "TYR",
+            "label": "B:TYR433"
+          },
+          {
+            "resnum": 436,
+            "icode": "",
+            "resname": "GLN",
+            "label": "B:GLN436"
+          },
+          {
+            "resnum": 437,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU437"
+          },
+          {
+            "resnum": 439,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU439"
+          },
+          {
+            "resnum": 440,
+            "icode": "",
+            "resname": "GLU",
+            "label": "B:GLU440"
+          },
+          {
+            "resnum": 441,
+            "icode": "",
+            "resname": "LEU",
+            "label": "B:LEU441"
+          },
+          {
+            "resnum": 442,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG442"
+          },
+          {
+            "resnum": 443,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG443"
+          },
+          {
+            "resnum": 444,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA444"
+          },
+          {
+            "resnum": 445,
+            "icode": "",
+            "resname": "ALA",
+            "label": "B:ALA445"
+          },
+          {
+            "resnum": 486,
+            "icode": "",
+            "resname": "ARG",
+            "label": "B:ARG486"
+          }
+        ],
+        "D": [
+          {
+            "resnum": 60,
+            "icode": "",
+            "resname": "GLN",
+            "label": "D:GLN60"
+          },
+          {
+            "resnum": 67,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP67"
+          },
+          {
+            "resnum": 68,
+            "icode": "",
+            "resname": "THR",
+            "label": "D:THR68"
+          },
+          {
+            "resnum": 69,
+            "icode": "",
+            "resname": "PHE",
+            "label": "D:PHE69"
+          },
+          {
+            "resnum": 70,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU70"
+          },
+          {
+            "resnum": 71,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU71"
+          },
+          {
+            "resnum": 72,
+            "icode": "",
+            "resname": "HIS",
+            "label": "D:HIS72"
+          },
+          {
+            "resnum": 73,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU73"
+          },
+          {
+            "resnum": 74,
+            "icode": "",
+            "resname": "CYS",
+            "label": "D:CYS74"
+          },
+          {
+            "resnum": 75,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU75"
+          },
+          {
+            "resnum": 76,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU76"
+          },
+          {
+            "resnum": 77,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP77"
+          },
+          {
+            "resnum": 78,
+            "icode": "",
+            "resname": "ILE",
+            "label": "D:ILE78"
+          },
+          {
+            "resnum": 79,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP79"
+          },
+          {
+            "resnum": 80,
+            "icode": "",
+            "resname": "SER",
+            "label": "D:SER80"
+          },
+          {
+            "resnum": 81,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU81"
+          },
+          {
+            "resnum": 82,
+            "icode": "",
+            "resname": "PRO",
+            "label": "D:PRO82"
+          },
+          {
+            "resnum": 179,
+            "icode": "",
+            "resname": "LYS",
+            "label": "D:LYS179"
+          },
+          {
+            "resnum": 218,
+            "icode": "",
+            "resname": "TYR",
+            "label": "D:TYR218"
+          },
+          {
+            "resnum": 220,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP220"
+          },
+          {
+            "resnum": 221,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP221"
+          },
+          {
+            "resnum": 222,
+            "icode": "",
+            "resname": "GLY",
+            "label": "D:GLY222"
+          },
+          {
+            "resnum": 223,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU223"
+          },
+          {
+            "resnum": 224,
+            "icode": "",
+            "resname": "ILE",
+            "label": "D:ILE224"
+          },
+          {
+            "resnum": 242,
+            "icode": "",
+            "resname": "ASN",
+            "label": "D:ASN242"
+          },
+          {
+            "resnum": 243,
+            "icode": "",
+            "resname": "GLY",
+            "label": "D:GLY243"
+          },
+          {
+            "resnum": 244,
+            "icode": "",
+            "resname": "GLY",
+            "label": "D:GLY244"
+          },
+          {
+            "resnum": 316,
+            "icode": "",
+            "resname": "ASN",
+            "label": "D:ASN316"
+          },
+          {
+            "resnum": 317,
+            "icode": "",
+            "resname": "HIS",
+            "label": "D:HIS317"
+          },
+          {
+            "resnum": 318,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU318"
+          },
+          {
+            "resnum": 320,
+            "icode": "",
+            "resname": "VAL",
+            "label": "D:VAL320"
+          },
+          {
+            "resnum": 321,
+            "icode": "",
+            "resname": "LYS",
+            "label": "D:LYS321"
+          },
+          {
+            "resnum": 324,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP324"
+          },
+          {
+            "resnum": 336,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA336"
+          },
+          {
+            "resnum": 337,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG337"
+          },
+          {
+            "resnum": 338,
+            "icode": "",
+            "resname": "GLY",
+            "label": "D:GLY338"
+          },
+          {
+            "resnum": 339,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP339"
+          },
+          {
+            "resnum": 340,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU340"
+          },
+          {
+            "resnum": 341,
+            "icode": "",
+            "resname": "GLY",
+            "label": "D:GLY341"
+          },
+          {
+            "resnum": 342,
+            "icode": "",
+            "resname": "ILE",
+            "label": "D:ILE342"
+          },
+          {
+            "resnum": 343,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU343"
+          },
+          {
+            "resnum": 344,
+            "icode": "",
+            "resname": "ILE",
+            "label": "D:ILE344"
+          },
+          {
+            "resnum": 345,
+            "icode": "",
+            "resname": "PRO",
+            "label": "D:PRO345"
+          },
+          {
+            "resnum": 346,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA346"
+          },
+          {
+            "resnum": 347,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU347"
+          },
+          {
+            "resnum": 348,
+            "icode": "",
+            "resname": "LYS",
+            "label": "D:LYS348"
+          },
+          {
+            "resnum": 349,
+            "icode": "",
+            "resname": "VAL",
+            "label": "D:VAL349"
+          },
+          {
+            "resnum": 350,
+            "icode": "",
+            "resname": "PHE",
+            "label": "D:PHE350"
+          },
+          {
+            "resnum": 351,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU351"
+          },
+          {
+            "resnum": 352,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA352"
+          },
+          {
+            "resnum": 353,
+            "icode": "",
+            "resname": "GLN",
+            "label": "D:GLN353"
+          },
+          {
+            "resnum": 354,
+            "icode": "",
+            "resname": "LYS",
+            "label": "D:LYS354"
+          },
+          {
+            "resnum": 355,
+            "icode": "",
+            "resname": "MET",
+            "label": "D:MET355"
+          },
+          {
+            "resnum": 356,
+            "icode": "",
+            "resname": "MET",
+            "label": "D:MET356"
+          },
+          {
+            "resnum": 357,
+            "icode": "",
+            "resname": "ILE",
+            "label": "D:ILE357"
+          },
+          {
+            "resnum": 358,
+            "icode": "",
+            "resname": "GLY",
+            "label": "D:GLY358"
+          },
+          {
+            "resnum": 359,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG359"
+          },
+          {
+            "resnum": 360,
+            "icode": "",
+            "resname": "CYS",
+            "label": "D:CYS360"
+          },
+          {
+            "resnum": 361,
+            "icode": "",
+            "resname": "ASN",
+            "label": "D:ASN361"
+          },
+          {
+            "resnum": 362,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU362"
+          },
+          {
+            "resnum": 363,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA363"
+          },
+          {
+            "resnum": 369,
+            "icode": "",
+            "resname": "CYS",
+            "label": "D:CYS369"
+          },
+          {
+            "resnum": 370,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA370"
+          },
+          {
+            "resnum": 371,
+            "icode": "",
+            "resname": "THR",
+            "label": "D:THR371"
+          },
+          {
+            "resnum": 372,
+            "icode": "",
+            "resname": "GLN",
+            "label": "D:GLN372"
+          },
+          {
+            "resnum": 373,
+            "icode": "",
+            "resname": "MET",
+            "label": "D:MET373"
+          },
+          {
+            "resnum": 374,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU374"
+          },
+          {
+            "resnum": 375,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU375"
+          },
+          {
+            "resnum": 376,
+            "icode": "",
+            "resname": "SER",
+            "label": "D:SER376"
+          },
+          {
+            "resnum": 379,
+            "icode": "",
+            "resname": "THR",
+            "label": "D:THR379"
+          },
+          {
+            "resnum": 380,
+            "icode": "",
+            "resname": "LYS",
+            "label": "D:LYS380"
+          },
+          {
+            "resnum": 381,
+            "icode": "",
+            "resname": "PRO",
+            "label": "D:PRO381"
+          },
+          {
+            "resnum": 382,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG382"
+          },
+          {
+            "resnum": 383,
+            "icode": "",
+            "resname": "PRO",
+            "label": "D:PRO383"
+          },
+          {
+            "resnum": 384,
+            "icode": "",
+            "resname": "THR",
+            "label": "D:THR384"
+          },
+          {
+            "resnum": 385,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG385"
+          },
+          {
+            "resnum": 386,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA386"
+          },
+          {
+            "resnum": 387,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU387"
+          },
+          {
+            "resnum": 388,
+            "icode": "",
+            "resname": "THR",
+            "label": "D:THR388"
+          },
+          {
+            "resnum": 389,
+            "icode": "",
+            "resname": "SER",
+            "label": "D:SER389"
+          },
+          {
+            "resnum": 390,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP390"
+          },
+          {
+            "resnum": 391,
+            "icode": "",
+            "resname": "VAL",
+            "label": "D:VAL391"
+          },
+          {
+            "resnum": 392,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA392"
+          },
+          {
+            "resnum": 393,
+            "icode": "",
+            "resname": "ASN",
+            "label": "D:ASN393"
+          },
+          {
+            "resnum": 394,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA394"
+          },
+          {
+            "resnum": 395,
+            "icode": "",
+            "resname": "VAL",
+            "label": "D:VAL395"
+          },
+          {
+            "resnum": 396,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU396"
+          },
+          {
+            "resnum": 397,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP397"
+          },
+          {
+            "resnum": 398,
+            "icode": "",
+            "resname": "GLY",
+            "label": "D:GLY398"
+          },
+          {
+            "resnum": 413,
+            "icode": "",
+            "resname": "PHE",
+            "label": "D:PHE413"
+          },
+          {
+            "resnum": 416,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU416"
+          },
+          {
+            "resnum": 419,
+            "icode": "",
+            "resname": "LYS",
+            "label": "D:LYS419"
+          },
+          {
+            "resnum": 420,
+            "icode": "",
+            "resname": "MET",
+            "label": "D:MET420"
+          },
+          {
+            "resnum": 421,
+            "icode": "",
+            "resname": "GLN",
+            "label": "D:GLN421"
+          },
+          {
+            "resnum": 422,
+            "icode": "",
+            "resname": "HIS",
+            "label": "D:HIS422"
+          },
+          {
+            "resnum": 423,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA423"
+          },
+          {
+            "resnum": 424,
+            "icode": "",
+            "resname": "ILE",
+            "label": "D:ILE424"
+          },
+          {
+            "resnum": 425,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA425"
+          },
+          {
+            "resnum": 426,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG426"
+          },
+          {
+            "resnum": 427,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU427"
+          },
+          {
+            "resnum": 428,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA428"
+          },
+          {
+            "resnum": 429,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU429"
+          },
+          {
+            "resnum": 430,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA430"
+          },
+          {
+            "resnum": 431,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA431"
+          },
+          {
+            "resnum": 432,
+            "icode": "",
+            "resname": "VAL",
+            "label": "D:VAL432"
+          },
+          {
+            "resnum": 433,
+            "icode": "",
+            "resname": "TYR",
+            "label": "D:TYR433"
+          },
+          {
+            "resnum": 436,
+            "icode": "",
+            "resname": "GLN",
+            "label": "D:GLN436"
+          },
+          {
+            "resnum": 437,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU437"
+          },
+          {
+            "resnum": 439,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU439"
+          },
+          {
+            "resnum": 440,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU440"
+          },
+          {
+            "resnum": 441,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU441"
+          },
+          {
+            "resnum": 442,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG442"
+          },
+          {
+            "resnum": 443,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG443"
+          },
+          {
+            "resnum": 444,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA444"
+          },
+          {
+            "resnum": 445,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA445"
+          },
+          {
+            "resnum": 486,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG486"
+          }
+        ]
+      }
+    },
+    {
+      "chains": [
+        "C",
+        "D"
+      ],
+      "contacts": 4639,
+      "min_dist": 2.56,
+      "residues": {
+        "C": [
+          {
+            "resnum": 61,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU61"
+          },
+          {
+            "resnum": 65,
+            "icode": "",
+            "resname": "MET",
+            "label": "C:MET65"
+          },
+          {
+            "resnum": 66,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA66"
+          },
+          {
+            "resnum": 67,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP67"
+          },
+          {
+            "resnum": 68,
+            "icode": "",
+            "resname": "THR",
+            "label": "C:THR68"
+          },
+          {
+            "resnum": 69,
+            "icode": "",
+            "resname": "PHE",
+            "label": "C:PHE69"
+          },
+          {
+            "resnum": 433,
+            "icode": "",
+            "resname": "TYR",
+            "label": "C:TYR433"
+          },
+          {
+            "resnum": 435,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG435"
+          },
+          {
+            "resnum": 436,
+            "icode": "",
+            "resname": "GLN",
+            "label": "C:GLN436"
+          },
+          {
+            "resnum": 438,
+            "icode": "",
+            "resname": "PHE",
+            "label": "C:PHE438"
+          },
+          {
+            "resnum": 439,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU439"
+          },
+          {
+            "resnum": 440,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU440"
+          },
+          {
+            "resnum": 441,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU441"
+          },
+          {
+            "resnum": 442,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG442"
+          },
+          {
+            "resnum": 443,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG443"
+          },
+          {
+            "resnum": 444,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA444"
+          },
+          {
+            "resnum": 445,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA445"
+          },
+          {
+            "resnum": 446,
+            "icode": "",
+            "resname": "PRO",
+            "label": "C:PRO446"
+          },
+          {
+            "resnum": 447,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU447"
+          },
+          {
+            "resnum": 448,
+            "icode": "",
+            "resname": "SER",
+            "label": "C:SER448"
+          },
+          {
+            "resnum": 449,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG449"
+          },
+          {
+            "resnum": 450,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP450"
+          },
+          {
+            "resnum": 451,
+            "icode": "",
+            "resname": "PRO",
+            "label": "C:PRO451"
+          },
+          {
+            "resnum": 452,
+            "icode": "",
+            "resname": "THR",
+            "label": "C:THR452"
+          },
+          {
+            "resnum": 453,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU453"
+          },
+          {
+            "resnum": 454,
+            "icode": "",
+            "resname": "VAL",
+            "label": "C:VAL454"
+          },
+          {
+            "resnum": 455,
+            "icode": "",
+            "resname": "THR",
+            "label": "C:THR455"
+          },
+          {
+            "resnum": 456,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA456"
+          },
+          {
+            "resnum": 457,
+            "icode": "",
+            "resname": "ILE",
+            "label": "C:ILE457"
+          },
+          {
+            "resnum": 458,
+            "icode": "",
+            "resname": "GLY",
+            "label": "C:GLY458"
+          },
+          {
+            "resnum": 459,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA459"
+          },
+          {
+            "resnum": 460,
+            "icode": "",
+            "resname": "VAL",
+            "label": "C:VAL460"
+          },
+          {
+            "resnum": 461,
+            "icode": "",
+            "resname": "GLU",
+            "label": "C:GLU461"
+          },
+          {
+            "resnum": 462,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA462"
+          },
+          {
+            "resnum": 463,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA463"
+          },
+          {
+            "resnum": 464,
+            "icode": "",
+            "resname": "PHE",
+            "label": "C:PHE464"
+          },
+          {
+            "resnum": 465,
+            "icode": "",
+            "resname": "LYS",
+            "label": "C:LYS465"
+          },
+          {
+            "resnum": 466,
+            "icode": "",
+            "resname": "CYS",
+            "label": "C:CYS466"
+          },
+          {
+            "resnum": 467,
+            "icode": "",
+            "resname": "CYS",
+            "label": "C:CYS467"
+          },
+          {
+            "resnum": 468,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA468"
+          },
+          {
+            "resnum": 469,
+            "icode": "",
+            "resname": "ALA",
+            "label": "C:ALA469"
+          },
+          {
+            "resnum": 486,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG486"
+          },
+          {
+            "resnum": 487,
+            "icode": "",
+            "resname": "TYR",
+            "label": "C:TYR487"
+          },
+          {
+            "resnum": 547,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG547"
+          },
+          {
+            "resnum": 548,
+            "icode": "",
+            "resname": "VAL",
+            "label": "C:VAL548"
+          },
+          {
+            "resnum": 549,
+            "icode": "",
+            "resname": "GLY",
+            "label": "C:GLY549"
+          },
+          {
+            "resnum": 550,
+            "icode": "",
+            "resname": "ASP",
+            "label": "C:ASP550"
+          },
+          {
+            "resnum": 551,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU551"
+          },
+          {
+            "resnum": 552,
+            "icode": "",
+            "resname": "VAL",
+            "label": "C:VAL552"
+          },
+          {
+            "resnum": 553,
+            "icode": "",
+            "resname": "ILE",
+            "label": "C:ILE553"
+          },
+          {
+            "resnum": 554,
+            "icode": "",
+            "resname": "VAL",
+            "label": "C:VAL554"
+          },
+          {
+            "resnum": 556,
+            "icode": "",
+            "resname": "THR",
+            "label": "C:THR556"
+          },
+          {
+            "resnum": 557,
+            "icode": "",
+            "resname": "GLY",
+            "label": "C:GLY557"
+          },
+          {
+            "resnum": 558,
+            "icode": "",
+            "resname": "TRP",
+            "label": "C:TRP558"
+          },
+          {
+            "resnum": 564,
+            "icode": "",
+            "resname": "TYR",
+            "label": "C:TYR564"
+          },
+          {
+            "resnum": 565,
+            "icode": "",
+            "resname": "THR",
+            "label": "C:THR565"
+          },
+          {
+            "resnum": 566,
+            "icode": "",
+            "resname": "ASN",
+            "label": "C:ASN566"
+          },
+          {
+            "resnum": 567,
+            "icode": "",
+            "resname": "ILE",
+            "label": "C:ILE567"
+          },
+          {
+            "resnum": 568,
+            "icode": "",
+            "resname": "MET",
+            "label": "C:MET568"
+          },
+          {
+            "resnum": 569,
+            "icode": "",
+            "resname": "ARG",
+            "label": "C:ARG569"
+          },
+          {
+            "resnum": 570,
+            "icode": "",
+            "resname": "VAL",
+            "label": "C:VAL570"
+          },
+          {
+            "resnum": 571,
+            "icode": "",
+            "resname": "LEU",
+            "label": "C:LEU571"
+          },
+          {
+            "resnum": 572,
+            "icode": "",
+            "resname": "SER",
+            "label": "C:SER572"
+          }
+        ],
+        "D": [
+          {
+            "resnum": 61,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU61"
+          },
+          {
+            "resnum": 65,
+            "icode": "",
+            "resname": "MET",
+            "label": "D:MET65"
+          },
+          {
+            "resnum": 66,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA66"
+          },
+          {
+            "resnum": 67,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP67"
+          },
+          {
+            "resnum": 68,
+            "icode": "",
+            "resname": "THR",
+            "label": "D:THR68"
+          },
+          {
+            "resnum": 433,
+            "icode": "",
+            "resname": "TYR",
+            "label": "D:TYR433"
+          },
+          {
+            "resnum": 435,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG435"
+          },
+          {
+            "resnum": 436,
+            "icode": "",
+            "resname": "GLN",
+            "label": "D:GLN436"
+          },
+          {
+            "resnum": 438,
+            "icode": "",
+            "resname": "PHE",
+            "label": "D:PHE438"
+          },
+          {
+            "resnum": 439,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU439"
+          },
+          {
+            "resnum": 440,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU440"
+          },
+          {
+            "resnum": 441,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU441"
+          },
+          {
+            "resnum": 442,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG442"
+          },
+          {
+            "resnum": 443,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG443"
+          },
+          {
+            "resnum": 444,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA444"
+          },
+          {
+            "resnum": 445,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA445"
+          },
+          {
+            "resnum": 446,
+            "icode": "",
+            "resname": "PRO",
+            "label": "D:PRO446"
+          },
+          {
+            "resnum": 447,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU447"
+          },
+          {
+            "resnum": 448,
+            "icode": "",
+            "resname": "SER",
+            "label": "D:SER448"
+          },
+          {
+            "resnum": 449,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG449"
+          },
+          {
+            "resnum": 450,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP450"
+          },
+          {
+            "resnum": 451,
+            "icode": "",
+            "resname": "PRO",
+            "label": "D:PRO451"
+          },
+          {
+            "resnum": 452,
+            "icode": "",
+            "resname": "THR",
+            "label": "D:THR452"
+          },
+          {
+            "resnum": 453,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU453"
+          },
+          {
+            "resnum": 454,
+            "icode": "",
+            "resname": "VAL",
+            "label": "D:VAL454"
+          },
+          {
+            "resnum": 455,
+            "icode": "",
+            "resname": "THR",
+            "label": "D:THR455"
+          },
+          {
+            "resnum": 456,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA456"
+          },
+          {
+            "resnum": 457,
+            "icode": "",
+            "resname": "ILE",
+            "label": "D:ILE457"
+          },
+          {
+            "resnum": 458,
+            "icode": "",
+            "resname": "GLY",
+            "label": "D:GLY458"
+          },
+          {
+            "resnum": 459,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA459"
+          },
+          {
+            "resnum": 460,
+            "icode": "",
+            "resname": "VAL",
+            "label": "D:VAL460"
+          },
+          {
+            "resnum": 461,
+            "icode": "",
+            "resname": "GLU",
+            "label": "D:GLU461"
+          },
+          {
+            "resnum": 462,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA462"
+          },
+          {
+            "resnum": 463,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA463"
+          },
+          {
+            "resnum": 464,
+            "icode": "",
+            "resname": "PHE",
+            "label": "D:PHE464"
+          },
+          {
+            "resnum": 465,
+            "icode": "",
+            "resname": "LYS",
+            "label": "D:LYS465"
+          },
+          {
+            "resnum": 466,
+            "icode": "",
+            "resname": "CYS",
+            "label": "D:CYS466"
+          },
+          {
+            "resnum": 467,
+            "icode": "",
+            "resname": "CYS",
+            "label": "D:CYS467"
+          },
+          {
+            "resnum": 468,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA468"
+          },
+          {
+            "resnum": 469,
+            "icode": "",
+            "resname": "ALA",
+            "label": "D:ALA469"
+          },
+          {
+            "resnum": 486,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG486"
+          },
+          {
+            "resnum": 487,
+            "icode": "",
+            "resname": "TYR",
+            "label": "D:TYR487"
+          },
+          {
+            "resnum": 547,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG547"
+          },
+          {
+            "resnum": 548,
+            "icode": "",
+            "resname": "VAL",
+            "label": "D:VAL548"
+          },
+          {
+            "resnum": 549,
+            "icode": "",
+            "resname": "GLY",
+            "label": "D:GLY549"
+          },
+          {
+            "resnum": 550,
+            "icode": "",
+            "resname": "ASP",
+            "label": "D:ASP550"
+          },
+          {
+            "resnum": 551,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU551"
+          },
+          {
+            "resnum": 552,
+            "icode": "",
+            "resname": "VAL",
+            "label": "D:VAL552"
+          },
+          {
+            "resnum": 553,
+            "icode": "",
+            "resname": "ILE",
+            "label": "D:ILE553"
+          },
+          {
+            "resnum": 554,
+            "icode": "",
+            "resname": "VAL",
+            "label": "D:VAL554"
+          },
+          {
+            "resnum": 556,
+            "icode": "",
+            "resname": "THR",
+            "label": "D:THR556"
+          },
+          {
+            "resnum": 557,
+            "icode": "",
+            "resname": "GLY",
+            "label": "D:GLY557"
+          },
+          {
+            "resnum": 558,
+            "icode": "",
+            "resname": "TRP",
+            "label": "D:TRP558"
+          },
+          {
+            "resnum": 564,
+            "icode": "",
+            "resname": "TYR",
+            "label": "D:TYR564"
+          },
+          {
+            "resnum": 565,
+            "icode": "",
+            "resname": "THR",
+            "label": "D:THR565"
+          },
+          {
+            "resnum": 566,
+            "icode": "",
+            "resname": "ASN",
+            "label": "D:ASN566"
+          },
+          {
+            "resnum": 567,
+            "icode": "",
+            "resname": "ILE",
+            "label": "D:ILE567"
+          },
+          {
+            "resnum": 568,
+            "icode": "",
+            "resname": "MET",
+            "label": "D:MET568"
+          },
+          {
+            "resnum": 569,
+            "icode": "",
+            "resname": "ARG",
+            "label": "D:ARG569"
+          },
+          {
+            "resnum": 570,
+            "icode": "",
+            "resname": "VAL",
+            "label": "D:VAL570"
+          },
+          {
+            "resnum": 571,
+            "icode": "",
+            "resname": "LEU",
+            "label": "D:LEU571"
+          },
+          {
+            "resnum": 572,
+            "icode": "",
+            "resname": "SER",
+            "label": "D:SER572"
+          }
+        ]
+      }
+    }
+  ],
+  "union": {
+    "A": [
+      "A:GLN60",
+      "A:LEU61",
+      "A:MET65",
+      "A:ALA66",
+      "A:ASP67",
+      "A:THR68",
+      "A:PHE69",
+      "A:LEU70",
+      "A:GLU71",
+      "A:HIS72",
+      "A:LEU73",
+      "A:CYS74",
+      "A:LEU75",
+      "A:LEU76",
+      "A:ASP77",
+      "A:ILE78",
+      "A:ASP79",
+      "A:SER80",
+      "A:GLU81",
+      "A:PRO82",
+      "A:LYS179",
+      "A:ARG216",
+      "A:TYR218",
+      "A:ASP220",
+      "A:ASP221",
+      "A:GLY222",
+      "A:LEU223",
+      "A:ILE224",
+      "A:SER225",
+      "A:GLU241",
+      "A:ASN242",
+      "A:GLY243",
+      "A:GLY244",
+      "A:ASN316",
+      "A:HIS317",
+      "A:GLU318",
+      "A:GLY319",
+      "A:VAL320",
+      "A:LYS321",
+      "A:ASP324",
+      "A:ALA336",
+      "A:ARG337",
+      "A:GLY338",
+      "A:ASP339",
+      "A:LEU340",
+      "A:GLY341",
+      "A:ILE342",
+      "A:GLU343",
+      "A:ILE344",
+      "A:PRO345",
+      "A:ALA346",
+      "A:GLU347",
+      "A:LYS348",
+      "A:VAL349",
+      "A:PHE350",
+      "A:LEU351",
+      "A:ALA352",
+      "A:GLN353",
+      "A:LYS354",
+      "A:MET355",
+      "A:MET356",
+      "A:ILE357",
+      "A:GLY358",
+      "A:ARG359",
+      "A:CYS360",
+      "A:ASN361",
+      "A:LEU362",
+      "A:ALA363",
+      "A:CYS369",
+      "A:ALA370",
+      "A:THR371",
+      "A:GLN372",
+      "A:MET373",
+      "A:LEU374",
+      "A:GLU375",
+      "A:SER376",
+      "A:LYS380",
+      "A:PRO381",
+      "A:ARG382",
+      "A:PRO383",
+      "A:THR384",
+      "A:ARG385",
+      "A:ALA386",
+      "A:GLU387",
+      "A:THR388",
+      "A:SER389",
+      "A:ASP390",
+      "A:VAL391",
+      "A:ALA392",
+      "A:ASN393",
+      "A:ALA394",
+      "A:LEU396",
+      "A:ASP397",
+      "A:GLY398",
+      "A:PHE413",
+      "A:GLU416",
+      "A:LYS419",
+      "A:MET420",
+      "A:HIS422",
+      "A:ALA423",
+      "A:ILE424",
+      "A:ALA425",
+      "A:ARG426",
+      "A:GLU427",
+      "A:ALA428",
+      "A:GLU429",
+      "A:ALA430",
+      "A:ALA431",
+      "A:VAL432",
+      "A:TYR433",
+      "A:ARG435",
+      "A:GLN436",
+      "A:LEU437",
+      "A:PHE438",
+      "A:GLU439",
+      "A:GLU440",
+      "A:LEU441",
+      "A:ARG442",
+      "A:ARG443",
+      "A:ALA444",
+      "A:ALA445",
+      "A:PRO446",
+      "A:LEU447",
+      "A:SER448",
+      "A:ARG449",
+      "A:ASP450",
+      "A:PRO451",
+      "A:THR452",
+      "A:GLU453",
+      "A:VAL454",
+      "A:THR455",
+      "A:ALA456",
+      "A:ILE457",
+      "A:GLY458",
+      "A:ALA459",
+      "A:VAL460",
+      "A:GLU461",
+      "A:ALA462",
+      "A:ALA463",
+      "A:PHE464",
+      "A:LYS465",
+      "A:CYS466",
+      "A:CYS467",
+      "A:ALA468",
+      "A:ALA469",
+      "A:ARG486",
+      "A:TYR487",
+      "A:GLY549",
+      "A:ASP550",
+      "A:LEU551",
+      "A:VAL552",
+      "A:ILE553",
+      "A:VAL554",
+      "A:THR556",
+      "A:TRP558",
+      "A:TYR564",
+      "A:THR565",
+      "A:ASN566",
+      "A:ILE567",
+      "A:MET568",
+      "A:ARG569",
+      "A:VAL570",
+      "A:LEU571",
+      "A:SER572"
+    ],
+    "B": [
+      "B:GLN60",
+      "B:LEU61",
+      "B:MET65",
+      "B:ALA66",
+      "B:ASP67",
+      "B:THR68",
+      "B:PHE69",
+      "B:LEU70",
+      "B:GLU71",
+      "B:HIS72",
+      "B:LEU73",
+      "B:CYS74",
+      "B:LEU75",
+      "B:LEU76",
+      "B:ASP77",
+      "B:ILE78",
+      "B:ASP79",
+      "B:SER80",
+      "B:GLU81",
+      "B:PRO82",
+      "B:LYS179",
+      "B:TYR218",
+      "B:ASP220",
+      "B:ASP221",
+      "B:GLY222",
+      "B:LEU223",
+      "B:ILE224",
+      "B:ASN242",
+      "B:GLY243",
+      "B:GLY244",
+      "B:ASN253",
+      "B:ASN316",
+      "B:HIS317",
+      "B:GLU318",
+      "B:VAL320",
+      "B:LYS321",
+      "B:ASP324",
+      "B:ALA336",
+      "B:ARG337",
+      "B:GLY338",
+      "B:ASP339",
+      "B:LEU340",
+      "B:GLY341",
+      "B:ILE342",
+      "B:GLU343",
+      "B:ILE344",
+      "B:PRO345",
+      "B:ALA346",
+      "B:GLU347",
+      "B:LYS348",
+      "B:VAL349",
+      "B:PHE350",
+      "B:LEU351",
+      "B:ALA352",
+      "B:GLN353",
+      "B:LYS354",
+      "B:MET355",
+      "B:MET356",
+      "B:ILE357",
+      "B:GLY358",
+      "B:ARG359",
+      "B:CYS360",
+      "B:ASN361",
+      "B:LEU362",
+      "B:ALA363",
+      "B:ALA370",
+      "B:THR371",
+      "B:GLN372",
+      "B:MET373",
+      "B:LEU374",
+      "B:GLU375",
+      "B:SER376",
+      "B:LYS380",
+      "B:PRO381",
+      "B:ARG382",
+      "B:PRO383",
+      "B:THR384",
+      "B:ARG385",
+      "B:ALA386",
+      "B:GLU387",
+      "B:THR388",
+      "B:SER389",
+      "B:ASP390",
+      "B:VAL391",
+      "B:ALA392",
+      "B:ASN393",
+      "B:ALA394",
+      "B:VAL395",
+      "B:LEU396",
+      "B:ASP397",
+      "B:GLY398",
+      "B:PHE413",
+      "B:GLU416",
+      "B:LYS419",
+      "B:MET420",
+      "B:GLN421",
+      "B:HIS422",
+      "B:ALA423",
+      "B:ILE424",
+      "B:ALA425",
+      "B:ARG426",
+      "B:GLU427",
+      "B:ALA428",
+      "B:GLU429",
+      "B:ALA430",
+      "B:ALA431",
+      "B:TYR433",
+      "B:ARG435",
+      "B:GLN436",
+      "B:LEU437",
+      "B:PHE438",
+      "B:GLU439",
+      "B:GLU440",
+      "B:LEU441",
+      "B:ARG442",
+      "B:ARG443",
+      "B:ALA444",
+      "B:ALA445",
+      "B:PRO446",
+      "B:LEU447",
+      "B:SER448",
+      "B:ARG449",
+      "B:ASP450",
+      "B:PRO451",
+      "B:THR452",
+      "B:GLU453",
+      "B:VAL454",
+      "B:THR455",
+      "B:ALA456",
+      "B:ILE457",
+      "B:GLY458",
+      "B:ALA459",
+      "B:VAL460",
+      "B:GLU461",
+      "B:ALA462",
+      "B:ALA463",
+      "B:PHE464",
+      "B:LYS465",
+      "B:CYS466",
+      "B:CYS467",
+      "B:ALA468",
+      "B:ALA469",
+      "B:ARG486",
+      "B:TYR487",
+      "B:ARG547",
+      "B:VAL548",
+      "B:GLY549",
+      "B:ASP550",
+      "B:LEU551",
+      "B:VAL552",
+      "B:ILE553",
+      "B:VAL554",
+      "B:TRP558",
+      "B:TYR564",
+      "B:THR565",
+      "B:ASN566",
+      "B:ILE567",
+      "B:MET568",
+      "B:ARG569",
+      "B:VAL570",
+      "B:LEU571",
+      "B:SER572"
+    ],
+    "C": [
+      "C:GLN60",
+      "C:LEU61",
+      "C:MET65",
+      "C:ALA66",
+      "C:ASP67",
+      "C:THR68",
+      "C:PHE69",
+      "C:LEU70",
+      "C:GLU71",
+      "C:HIS72",
+      "C:LEU73",
+      "C:CYS74",
+      "C:LEU75",
+      "C:LEU76",
+      "C:ASP77",
+      "C:ILE78",
+      "C:ASP79",
+      "C:SER80",
+      "C:GLU81",
+      "C:PRO82",
+      "C:ARG103",
+      "C:LYS179",
+      "C:TYR218",
+      "C:ASP220",
+      "C:ASP221",
+      "C:GLY222",
+      "C:LEU223",
+      "C:ILE224",
+      "C:ASN242",
+      "C:GLY243",
+      "C:GLY244",
+      "C:ASN253",
+      "C:ASN316",
+      "C:HIS317",
+      "C:GLU318",
+      "C:VAL320",
+      "C:LYS321",
+      "C:ASP324",
+      "C:ALA336",
+      "C:ARG337",
+      "C:GLY338",
+      "C:ASP339",
+      "C:LEU340",
+      "C:GLY341",
+      "C:ILE342",
+      "C:GLU343",
+      "C:ILE344",
+      "C:PRO345",
+      "C:ALA346",
+      "C:GLU347",
+      "C:LYS348",
+      "C:VAL349",
+      "C:PHE350",
+      "C:LEU351",
+      "C:ALA352",
+      "C:GLN353",
+      "C:LYS354",
+      "C:MET355",
+      "C:MET356",
+      "C:ILE357",
+      "C:GLY358",
+      "C:ARG359",
+      "C:CYS360",
+      "C:ASN361",
+      "C:LEU362",
+      "C:ALA363",
+      "C:CYS369",
+      "C:ALA370",
+      "C:THR371",
+      "C:GLN372",
+      "C:MET373",
+      "C:LEU374",
+      "C:GLU375",
+      "C:SER376",
+      "C:THR379",
+      "C:LYS380",
+      "C:PRO381",
+      "C:ARG382",
+      "C:PRO383",
+      "C:THR384",
+      "C:ARG385",
+      "C:ALA386",
+      "C:GLU387",
+      "C:THR388",
+      "C:SER389",
+      "C:ASP390",
+      "C:VAL391",
+      "C:ALA392",
+      "C:ASN393",
+      "C:ALA394",
+      "C:VAL395",
+      "C:LEU396",
+      "C:ASP397",
+      "C:GLY398",
+      "C:ASN412",
+      "C:PHE413",
+      "C:GLU416",
+      "C:LYS419",
+      "C:MET420",
+      "C:GLN421",
+      "C:HIS422",
+      "C:ALA423",
+      "C:ILE424",
+      "C:ALA425",
+      "C:ARG426",
+      "C:GLU427",
+      "C:ALA428",
+      "C:GLU429",
+      "C:ALA430",
+      "C:ALA431",
+      "C:VAL432",
+      "C:TYR433",
+      "C:ARG435",
+      "C:GLN436",
+      "C:LEU437",
+      "C:PHE438",
+      "C:GLU439",
+      "C:GLU440",
+      "C:LEU441",
+      "C:ARG442",
+      "C:ARG443",
+      "C:ALA444",
+      "C:ALA445",
+      "C:PRO446",
+      "C:LEU447",
+      "C:SER448",
+      "C:ARG449",
+      "C:ASP450",
+      "C:PRO451",
+      "C:THR452",
+      "C:GLU453",
+      "C:VAL454",
+      "C:THR455",
+      "C:ALA456",
+      "C:ILE457",
+      "C:GLY458",
+      "C:ALA459",
+      "C:VAL460",
+      "C:GLU461",
+      "C:ALA462",
+      "C:ALA463",
+      "C:PHE464",
+      "C:LYS465",
+      "C:CYS466",
+      "C:CYS467",
+      "C:ALA468",
+      "C:ALA469",
+      "C:ARG486",
+      "C:TYR487",
+      "C:ARG547",
+      "C:VAL548",
+      "C:GLY549",
+      "C:ASP550",
+      "C:LEU551",
+      "C:VAL552",
+      "C:ILE553",
+      "C:VAL554",
+      "C:THR556",
+      "C:GLY557",
+      "C:TRP558",
+      "C:TYR564",
+      "C:THR565",
+      "C:ASN566",
+      "C:ILE567",
+      "C:MET568",
+      "C:ARG569",
+      "C:VAL570",
+      "C:LEU571",
+      "C:SER572"
+    ],
+    "D": [
+      "D:GLN60",
+      "D:LEU61",
+      "D:MET65",
+      "D:ALA66",
+      "D:ASP67",
+      "D:THR68",
+      "D:PHE69",
+      "D:LEU70",
+      "D:GLU71",
+      "D:HIS72",
+      "D:LEU73",
+      "D:CYS74",
+      "D:LEU75",
+      "D:LEU76",
+      "D:ASP77",
+      "D:ILE78",
+      "D:ASP79",
+      "D:SER80",
+      "D:GLU81",
+      "D:PRO82",
+      "D:LYS179",
+      "D:TYR218",
+      "D:ASP220",
+      "D:ASP221",
+      "D:GLY222",
+      "D:LEU223",
+      "D:ILE224",
+      "D:ASN242",
+      "D:GLY243",
+      "D:GLY244",
+      "D:ASN316",
+      "D:HIS317",
+      "D:GLU318",
+      "D:VAL320",
+      "D:LYS321",
+      "D:ASP324",
+      "D:ALA336",
+      "D:ARG337",
+      "D:GLY338",
+      "D:ASP339",
+      "D:LEU340",
+      "D:GLY341",
+      "D:ILE342",
+      "D:GLU343",
+      "D:ILE344",
+      "D:PRO345",
+      "D:ALA346",
+      "D:GLU347",
+      "D:LYS348",
+      "D:VAL349",
+      "D:PHE350",
+      "D:LEU351",
+      "D:ALA352",
+      "D:GLN353",
+      "D:LYS354",
+      "D:MET355",
+      "D:MET356",
+      "D:ILE357",
+      "D:GLY358",
+      "D:ARG359",
+      "D:CYS360",
+      "D:ASN361",
+      "D:LEU362",
+      "D:ALA363",
+      "D:CYS369",
+      "D:ALA370",
+      "D:THR371",
+      "D:GLN372",
+      "D:MET373",
+      "D:LEU374",
+      "D:GLU375",
+      "D:SER376",
+      "D:THR379",
+      "D:LYS380",
+      "D:PRO381",
+      "D:ARG382",
+      "D:PRO383",
+      "D:THR384",
+      "D:ARG385",
+      "D:ALA386",
+      "D:GLU387",
+      "D:THR388",
+      "D:SER389",
+      "D:ASP390",
+      "D:VAL391",
+      "D:ALA392",
+      "D:ASN393",
+      "D:ALA394",
+      "D:VAL395",
+      "D:LEU396",
+      "D:ASP397",
+      "D:GLY398",
+      "D:PHE413",
+      "D:GLU416",
+      "D:LYS419",
+      "D:MET420",
+      "D:GLN421",
+      "D:HIS422",
+      "D:ALA423",
+      "D:ILE424",
+      "D:ALA425",
+      "D:ARG426",
+      "D:GLU427",
+      "D:ALA428",
+      "D:GLU429",
+      "D:ALA430",
+      "D:ALA431",
+      "D:VAL432",
+      "D:TYR433",
+      "D:ARG435",
+      "D:GLN436",
+      "D:LEU437",
+      "D:PHE438",
+      "D:GLU439",
+      "D:GLU440",
+      "D:LEU441",
+      "D:ARG442",
+      "D:ARG443",
+      "D:ALA444",
+      "D:ALA445",
+      "D:PRO446",
+      "D:LEU447",
+      "D:SER448",
+      "D:ARG449",
+      "D:ASP450",
+      "D:PRO451",
+      "D:THR452",
+      "D:GLU453",
+      "D:VAL454",
+      "D:THR455",
+      "D:ALA456",
+      "D:ILE457",
+      "D:GLY458",
+      "D:ALA459",
+      "D:VAL460",
+      "D:GLU461",
+      "D:ALA462",
+      "D:ALA463",
+      "D:PHE464",
+      "D:LYS465",
+      "D:CYS466",
+      "D:CYS467",
+      "D:ALA468",
+      "D:ALA469",
+      "D:ARG486",
+      "D:TYR487",
+      "D:ARG547",
+      "D:VAL548",
+      "D:GLY549",
+      "D:ASP550",
+      "D:LEU551",
+      "D:VAL552",
+      "D:ILE553",
+      "D:VAL554",
+      "D:THR556",
+      "D:GLY557",
+      "D:TRP558",
+      "D:TYR564",
+      "D:THR565",
+      "D:ASN566",
+      "D:ILE567",
+      "D:MET568",
+      "D:ARG569",
+      "D:VAL570",
+      "D:LEU571",
+      "D:SER572"
+    ]
+  }
+}
