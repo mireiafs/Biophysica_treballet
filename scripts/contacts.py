@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Identify and classify the individual contacts across a protein-protein interface.
+"""
+Identify and classify the individual contacts across a protein-protein interface.
 
 For every pair of residues in contact across an interface the script computes
 their interaction energy (electrostatic + van der Waals) and classifies the
