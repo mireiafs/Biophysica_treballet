@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Figures for the interaction energy analysis.
+"""
+Figures for the interaction energy analysis.
 
 Reads the CSV and JSON written by interaction_en.py and produces:
   1. fig_totals.png          interaction energy of every interface, by term
