@@ -1,18 +1,35 @@
+"""
+Interaction energy between protein chains across their interfaces.
+
+For every pair of chains in contact the calculation is done twice: over all
+atoms of both chains, and restricted to the interface residues from the distance
+criterion, so the fraction of the energy captured by the interface can be
+checked and the cutoff adjusted.
+
+Usage:
+    python3 interaction_energy.py structure.pdbqt 4.5 results \\
+        --vdw data/vdwprm_ADT --naccess NACCESS/naccess --ala-scan
+"""
 import argparse
 import copy
 import csv
 import json
 import os
 import sys
+
 import numpy as np
+
 from Bio.PDB.NACCESS import NACCESS_atomic
 from Bio.PDB.PDBParser import PDBParser
+
 from forcefield import VdwParamset
 from energies import interaction_terms, solvation_energy
 from interface_chains_residue_list import get_interface, residue_label
 
 ALA_ATOMS = {'N', 'CA', 'C', 'O', 'OXT', 'CB'}
 
+
+# STUCTURE
 
 def load_structure(pdbqt_path, vdwprm_path):
     """Parse a PDBQT and attach charge, atom type and vdW parameters.
@@ -86,12 +103,19 @@ def accessible_surface(model, chain_ids, naccess_binary, include_hydrogens=False
     return surfaces
 
 
+def atom_label(atom):
+    """Readable atom id, e.g. 'A:GLU347.HG2'."""
+    residue = atom.get_parent()
+    return (f"{residue.get_parent().id}:{residue.resname}{residue.id[1]}"
+            f".{atom.get_id()}")
+
+
 def atom_key(atom):
     residue = atom.get_parent()
     return (residue.get_parent().id, residue.id[1], residue.id[2], atom.get_id())
 
 
-# ARRAYS
+# arrays
 
 def atom_arrays(chain, skip_hetero=True):
     """Atom list and the numpy arrays the energy functions need."""
@@ -109,20 +133,28 @@ def atom_arrays(chain, skip_hetero=True):
     return atoms, data
 
 
-# ANALYSIS
+# analysis
 
 def analyse_pair(model, chain1, chain2, interface_data, naccess_binary,
-                 free_surfaces, include_hydrogens):
+                 free_surfaces, include_hydrogens, clash_cutoff=0.0):
     """Full interaction energy analysis for one chain pair."""
     atoms1, set1 = atom_arrays(model[chain1])
     atoms2, set2 = atom_arrays(model[chain2])
 
-    elec_total, vdw_total, elec1, vdw1, elec2, vdw2 = interaction_terms(set1, set2)
+    (elec_total, vdw_total, elec1, vdw1, elec2, vdw2,
+     clash_pairs) = interaction_terms(set1, set2, clash_cutoff=clash_cutoff)
+
+    results_clashes = [
+        {'atom1': atom_label(atoms1[i]), 'atom2': atom_label(atoms2[j]),
+         'distance': d, 'excluded': bool(clash_cutoff and d < clash_cutoff)}
+        for i, j, d in clash_pairs[:25]
+    ]
 
     # solvation: bound state is the isolated dimer of these two chains
     bound = accessible_surface(model, {chain1, chain2}, naccess_binary, include_hydrogens)
 
-    results = {'chains': (chain1, chain2), 'per_atom': {}, 'residues': {}}
+    results = {'chains': (chain1, chain2), 'per_atom': {}, 'residues': {},
+               'clashes': results_clashes}
     solv_total = 0.0
     for atoms, elec, vdw, chain_id in ((atoms1, elec1, vdw1, chain1),
                                        (atoms2, elec2, vdw2, chain2)):
@@ -232,7 +264,7 @@ def ala_scan(model, results):
     return scan
 
 
-# OUTPUT
+# output
 
 def write_report(path, all_results, scans, args):
     with open(path, 'w') as out:
@@ -242,6 +274,8 @@ def write_report(path, all_results, scans, args):
         out.write(f'Parameters      : {args.vdwprm_file}\n')
         out.write(f'Interface cutoff: {args.cutoff:.2f} A\n')
         out.write(f'ASA hydrogens   : {"included" if args.include_hydrogens else "excluded"}\n')
+        out.write('Clash cutoff    : '
+                  + (f'{args.clash_cutoff:.2f} A\n' if args.clash_cutoff else 'none\n'))
         out.write('Energies in kcal/mol, surfaces in A^2\n')
 
         for results in all_results:
@@ -269,6 +303,19 @@ def write_report(path, all_results, scans, args):
                           f'{entry["solv"]:10.3f} {entry["dG"]:10.3f}\n')
             out.write('\nNote: pair terms are reported for each side of the interface, so\n')
             out.write('summing both chains doubles the electrostatic and vdW totals.\n')
+
+            if results['clashes']:
+                out.write('\n Short contacts below 1.7 A\n')
+                out.write('-' * 56 + '\n')
+                out.write(f'{"atom 1":>22s} {"atom 2":>22s} {"d":>6s}\n')
+                for clash in results['clashes']:
+                    flag = '  excluded' if clash['excluded'] else ''
+                    out.write(f'{clash["atom1"]:>22s} {clash["atom2"]:>22s} '
+                              f'{clash["distance"]:6.2f}{flag}\n')
+                out.write('Overlapping atoms make the r**-12 term explode: a pair at\n')
+                out.write('1.3 A can contribute hundreds of kcal/mol. Re-run with\n')
+                out.write('--clash-cutoff 1.6 to leave them out (hydrogen bonds, at\n')
+                out.write('1.8 A and above, are not affected).\n')
 
             scan = scans.get((chain1, chain2))
             if scan:
@@ -312,11 +359,14 @@ def main():
                         help='Path to the NACCESS binary')
     parser.add_argument('--include-hydrogens', action='store_true',
                         help='Include hydrogens in the NACCESS surface calculation')
+    parser.add_argument('--clash-cutoff', type=float, default=0.0,
+                        help='Leave out atom pairs closer than this distance in A '
+                             '(1.6 removes steric overlaps without touching H-bonds)')
     parser.add_argument('--ala-scan', action='store_true',
                         help='Also run the alanine scanning of the interface residues')
     args = parser.parse_args()
 
-    # Here Biopython run_naccess executes in a temporary directory, so a relative
+    # Biopython's run_naccess executes in a temporary directory, so a relative
     # path to the binary would not resolve there.
     args.naccess_bin = os.path.abspath(args.naccess_bin)
     if not os.path.isfile(args.naccess_bin):
@@ -344,7 +394,13 @@ def main():
     for (chain1, chain2), interface_data in sorted(interface.items()):
         print(f'Analysing interface {chain1}-{chain2}')
         results = analyse_pair(model, chain1, chain2, interface_data,
-                               args.naccess_bin, free_surfaces, args.include_hydrogens)
+                               args.naccess_bin, free_surfaces, args.include_hydrogens,
+                               clash_cutoff=args.clash_cutoff)
+        if results['clashes']:
+            worst = results['clashes'][0]
+            state = 'excluded' if worst['excluded'] else 'INCLUDED, see --clash-cutoff'
+            print(f"   {len(results['clashes'])} contact(s) below 1.7 A, "
+                  f"closest {worst['distance']:.2f} A ({state})")
         all_results.append(results)
         total = results['total']
         print(f"   dG = {total['dG']:10.3f}  (elec {total['elec']:.3f}, "
@@ -366,5 +422,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
 
