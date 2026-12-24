@@ -3,49 +3,107 @@ from Bio.PDB import PDBParser
 import argparse
 from itertools import combinations
 
-parser = argparse.ArgumentParser(prog = 'residue_interface_list', 
-                                 description = 'The program define the list of interface residues below a cutoff distance on each chain')
-parser.add_argument('pdb_file', help = 'pdb input file to read structure')
-parser.add_argument('cutoff', help = 'Threshold distance', type = float)
-parser.add_argument('output_file', help = 'Name of output file')
 
-args = parser.parse_args()
+def residue_label(residue):
+    '''Short identifier of a residue, e.g. A:LYS421'''
+    return f'{residue.get_parent().id}:{residue.resname}{residue.id[1]}'
 
-# Distance in Å visually selected from PyMOL
-cutoff = args.cutoff
 
-# Extract chain structures
-parser = PDBParser(PERMISSIVE=1)
-st = parser.get_structure('STR', args.pdb_file)
-model = st[0]
-chains = {chain.id: chain for chain in model}
-n_chains = len(chains)
+def get_interface(model, cutoff, heavy_only=True, skip_hetero=True):
+    chains = {chain.id: chain for chain in model}
 
-# Extract atoms from each chain
-atoms = {chain.id: list(chain.get_atoms()) for chain in model}
+    # Extract atoms from each chain
+    atoms = {chain.id: list(chain.get_atoms()) for chain in model}
 
-# Iterate through all possible chain combinations and search for nearby atoms of one chain from the other chain below the cutoff
-interface_residues = {}
-for chain1, chain2 in combinations(list(chains.keys()), 2):
-    ns = NeighborSearch(atoms[chain2])
-    if chain1 not in interface_residues:
-        interface_residues[chain1] = set()
-    if chain2 not in interface_residues:
-        interface_residues[chain2] = set()
-    for atom in atoms[chain1]:
-        nearby_atoms = ns.search(atom.coord, cutoff, level="A")
-        if nearby_atoms:
-            interface_residues[chain1].add(atom.get_parent())
-            for atom2 in nearby_atoms:
-                interface_residues[chain2].add(atom2.get_parent())
-        
-with open(args.output_file, 'w') as out:
-    out.write(f'Resulting interface list for residues with atoms distanced below {cutoff} Å:\n')
-    out.write(f'Total chains found: {n_chains}\n')
-    for chain in chains:
-        out.write(f'\nChain {chain} interface residues list:\n')
-        out.write('--------------------------------\n')
-        for residue in interface_residues[chain]:
-            out.write(f'{residue.resname}\t{residue.id[1]}\n')
+    # Iterate through all possible chain combinations and search for nearby
+    # atoms of one chain from the other chain below the cutoff
+    interface = {}
+    for chain1, chain2 in combinations(sorted(chains.keys()), 2):
+        ns = NeighborSearch(atoms[chain2])
+        residues1 = set()
+        residues2 = set()
+        contacts = 0
+        min_dist = None
+        for atom in atoms[chain1]:
+            nearby_atoms = ns.search(atom.coord, cutoff, level="A")
+            if nearby_atoms:
+                residues1.add(atom.get_parent())
+                for atom2 in nearby_atoms:
+                    residues2.add(atom2.get_parent())
+                    distance = atom - atom2
+                    contacts += 1
+                    if min_dist is None or distance < min_dist:
+                        min_dist = float(distance)
+        if contacts:
+            interface[(chain1, chain2)] = {
+                'residues': {
+                    chain1: sorted(residues1, key=lambda r: r.id[1]),
+                    chain2: sorted(residues2, key=lambda r: r.id[1]),
+                },
+                'contacts': contacts,
+                'min_dist': min_dist,
+            }
+    return interface
 
-print(f'Results written and saved in {args.output_file} generated output')
+
+def chain_union(interface):
+    '''Residues of each chain belonging to any interface'''
+    union = {}
+    for pair_data in interface.values():
+        for chain_id, residues in pair_data['residues'].items():
+            union.setdefault(chain_id, set()).update(residues)
+    return {k: sorted(v, key=lambda r: r.id[1]) for k, v in union.items()}
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        prog='residue_interface_list',
+        description='The program define the list of interface residues below a cutoff distance on each chain')
+    parser.add_argument('pdb_file', help='pdb input file to read structure')
+    parser.add_argument('cutoff', help='Threshold distance', type=float)
+    parser.add_argument('output_file', help='Name of output file')
+
+    args = parser.parse_args()
+
+    # Distance in A visually selected from PyMOL
+    cutoff = args.cutoff
+
+    # Extract chain structures
+    structure_parser = PDBParser(PERMISSIVE=1)
+    st = structure_parser.get_structure('STR', args.pdb_file)
+    model = st[0]
+    chains = {chain.id: chain for chain in model}
+    n_chains = len(chains)
+
+    interface = get_interface(model, cutoff)
+    interface_residues = chain_union(interface)
+
+    with open(args.output_file, 'w') as out:
+        out.write(f'Resulting interface list for residues with atoms distanced below {cutoff} A:\n')
+        out.write(f'Total chains found: {n_chains}\n')
+
+       
+        for (chain1, chain2), data in sorted(interface.items()):
+            n1 = len(data['residues'][chain1])
+            n2 = len(data['residues'][chain2])
+            out.write(f'\nInterface {chain1}-{chain2}: {data["contacts"]} atom pairs below cutoff, ')
+            out.write(f'shortest distance {data["min_dist"]:.2f} A\n')
+            out.write(f'  {n1} residues in chain {chain1}, {n2} residues in chain {chain2}\n')
+            for chain_id in (chain1, chain2):
+                residue_list = ' '.join(
+                    f'{r.resname}{r.id[1]}' for r in data['residues'][chain_id])
+                out.write(f'  Chain {chain_id}: {residue_list}\n')
+
+       
+        for chain in chains:
+            out.write(f'\nChain {chain} interface residues list:\n')
+            out.write('--------------------------------\n')
+            for residue in interface_residues.get(chain, []):
+                out.write(f'{residue.resname}\t{residue.id[1]}\n')
+
+    print(f'Results written and saved in {args.output_file} generated output')
+
+
+if __name__ == '__main__':
+    main()
+utput_file} generated output')
