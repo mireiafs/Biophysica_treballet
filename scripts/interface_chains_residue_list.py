@@ -9,7 +9,7 @@ def residue_label(residue):
     return f'{residue.get_parent().id}:{residue.resname}{residue.id[1]}'
 
 
-def get_interface(model, cutoff, heavy_only=True, skip_hetero=True):
+def get_interface(model, cutoff):
     chains = {chain.id: chain for chain in model}
 
     # Extract atoms from each chain
@@ -82,7 +82,7 @@ def main():
         out.write(f'Resulting interface list for residues with atoms distanced below {cutoff} A:\n')
         out.write(f'Total chains found: {n_chains}\n')
 
-       
+        # Interfaces found, pair by pair
         for (chain1, chain2), data in sorted(interface.items()):
             n1 = len(data['residues'][chain1])
             n2 = len(data['residues'][chain2])
@@ -94,7 +94,7 @@ def main():
                     f'{r.resname}{r.id[1]}' for r in data['residues'][chain_id])
                 out.write(f'  Chain {chain_id}: {residue_list}\n')
 
-       
+        # Residues of each chain, all partners together
         for chain in chains:
             out.write(f'\nChain {chain} interface residues list:\n')
             out.write('--------------------------------\n')
@@ -106,4 +106,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-utput_file} generated output')
