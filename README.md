@@ -21,3 +21,18 @@ python3 interface_chains_residue_list.py ../structures/2vgb_nocap.pdb 7.5 \
 ```bash
 python3 prepare_pdbqt.py ../structures/2vgb_nocap.pdb ../structures/2vgb_fixed.pdbqt
 ```
+### Step 3 — Interaction energies and alanine scanning
+
+```bash
+python3 interaction_en.py ../structures/2vgb_fixed.pdbqt 7.5 \
+        ../results/step2/results_7.5 \
+        --vdw ../data/vdwprm_AD --naccess $NACCESS --ala-scan --clash-cutoff 1.6
+```
+
+### Validation on 6m0j
+
+```bash
+python3 interaction_en.py ../structures/6m0j_fixed.pdbqt 7.5 \
+        ../results/validation_6m0j/test_6m0j_75 \
+        --vdw ../data/vdwprm_CMIP --naccess $NACCESS --ala-scan
+```
