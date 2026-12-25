@@ -1,0 +1,110 @@
+Energy-based definition of the interface
+========================================
+
+Source: results_7.5.csv
+A residue belongs to the energy-based interface when its own
+contribution satisfies |dG| >= T. Energies in kcal/mol.
+
+
+Interface A-B
+========================================================================
+Residues in the structure      : 1034
+Distance-based interface       : 142
+Summed per-residue dG          :   -167.62
+
+     T  n(energy)   shared  energy only  distance only  Jaccard   dG kept
+------------------------------------------------------------------------
+  0.05        252      138          114              4    0.539     98.0%
+  0.10        159      130           29             12    0.760     97.4%
+  0.25        114      112            2             30    0.778     94.2%
+  0.50         80       80            0             62    0.563     88.0%
+  1.00         68       68            0             74    0.479     82.7%
+  2.00         49       49            0             93    0.345     70.4%
+
+Smallest set of residues reaching a fraction of the total energy
+------------------------------------------------------------------------
+    80% of dG :   19 residues,   19 of them also within the distance cutoff
+    90% of dG :   22 residues,   22 of them also within the distance cutoff
+    95% of dG :   25 residues,   25 of them also within the distance cutoff
+    99% of dG :   26 residues,   26 of them also within the distance cutoff
+
+Every one of the ten strongest contributors is also inside
+the distance-based interface.
+
+
+Interface A-C
+========================================================================
+Residues in the structure      : 1034
+Distance-based interface       : 278
+Summed per-residue dG          :   -635.16
+
+     T  n(energy)   shared  energy only  distance only  Jaccard   dG kept
+------------------------------------------------------------------------
+  0.05        477      269          208              9    0.553     99.3%
+  0.10        392      253          139             25    0.607     98.7%
+  0.25        254      225           29             53    0.733     97.8%
+  0.50        175      174            1            104    0.624     95.2%
+  1.00        141      141            0            137    0.507     91.8%
+  2.00         98       98            0            180    0.353     82.8%
+
+Smallest set of residues reaching a fraction of the total energy
+------------------------------------------------------------------------
+    80% of dG :   65 residues,   65 of them also within the distance cutoff
+    90% of dG :   87 residues,   87 of them also within the distance cutoff
+    95% of dG :  105 residues,  105 of them also within the distance cutoff
+    99% of dG :  122 residues,  122 of them also within the distance cutoff
+
+Every one of the ten strongest contributors is also inside
+the distance-based interface.
+
+
+Interface B-D
+========================================================================
+Residues in the structure      : 1034
+Distance-based interface       : 269
+Summed per-residue dG          :   -751.92
+
+     T  n(energy)   shared  energy only  distance only  Jaccard   dG kept
+------------------------------------------------------------------------
+  0.05        476      261          215              8    0.539     99.4%
+  0.10        403      250          153             19    0.592     99.0%
+  0.25        254      220           34             49    0.726     98.0%
+  0.50        179      177            2             92    0.653     96.1%
+  1.00        139      139            0            130    0.517     93.2%
+  2.00        100      100            0            169    0.372     85.7%
+
+Smallest set of residues reaching a fraction of the total energy
+------------------------------------------------------------------------
+    80% of dG :   78 residues,   78 of them also within the distance cutoff
+    90% of dG :  113 residues,  113 of them also within the distance cutoff
+    95% of dG :  145 residues,  145 of them also within the distance cutoff
+    99% of dG :  200 residues,  191 of them also within the distance cutoff
+
+Every one of the ten strongest contributors is also inside
+the distance-based interface.
+
+
+Interface C-D
+========================================================================
+Residues in the structure      : 1034
+Distance-based interface       : 141
+Summed per-residue dG          :   -279.94
+
+     T  n(energy)   shared  energy only  distance only  Jaccard   dG kept
+------------------------------------------------------------------------
+  0.05        252      136          116              5    0.529     99.0%
+  0.10        157      130           27             11    0.774     98.3%
+  0.25        111      109            2             32    0.762     96.3%
+  0.50         77       77            0             64    0.546     92.3%
+  1.00         64       64            0             77    0.454     89.8%
+  2.00         43       43            0             98    0.305     79.1%
+
+Smallest set of residues reaching a fraction of the total energy
+------------------------------------------------------------------------
+    80% of dG :   42 residues,   42 of them also within the distance cutoff
+    90% of dG :   61 residues,   61 of them also within the distance cutoff
+    95% of dG :   82 residues,   82 of them also within the distance cutoff
+    99% of dG :  118 residues,  114 of them also within the distance cutoff
+
+Every one of the ten strongest contributors is also inside
+the distance-based interface.
