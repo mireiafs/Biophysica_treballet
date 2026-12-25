@@ -1,0 +1,182 @@
+File: results_7.5.csv
+Interfaces analysed: A-B, A-C, B-D, C-D
+Skipped (fewer than 20 scanned residues, no real contact): A-D, B-C
+
+1. Overview per interface
+=========================
+Hot spot = ddG >= 2.0 kcal/mol. Ala and Gly (ddG = 0 by construction) are counted as scanned but not as hot spots.
+
+interface  scanned   hot  hot %  ddG>0 %  median    mean     max  top10 share
+-----------------------------------------------------------------------------
+      A-B      142    20   14.1     50.0    0.00    0.06    7.40        48.3%
+      A-C      278    59   21.2     64.4    0.25    1.23   17.04        31.6%
+      B-D      269    62   23.0     66.5    0.35    1.59   18.93        30.7%
+      C-D      141    24   17.0     51.8    0.03    0.72    7.65        49.2%
+
+top10 share = fraction of the total positive ddG carried by the ten largest residues
+(high = a few hot spots dominate; low = diffuse interface).
+
+2. Top 10 residues per interface
+================================
+
+Interface A-B
+   residue     ddG direct dG    elec     vdw    solv  dominant term
+-------------------------------------------------------------------------------
+  B:VAL570    7.40     -3.59   -3.95    0.17    0.19  electrostatic
+  A:VAL570    6.94     -3.51   -3.30   -0.35    0.15  electrostatic
+  A:VAL454    6.48    -10.53    0.05   -9.35   -1.22  vdW
+  A:LYS465    6.36    -11.67   -6.20  -10.09    4.62  vdW
+  B:MET568    6.31     -9.81   -3.30   -6.71    0.20  vdW
+  B:LYS465    6.24     -8.79   -9.05   -4.53    4.78  electrostatic
+  A:MET568    6.01     -9.60   -3.33   -6.49    0.22  vdW
+  B:VAL454    5.45     -9.40    0.05   -8.22   -1.23  vdW
+  B:ILE457    4.78     -6.83    0.26   -6.15   -0.94  vdW
+  A:ILE457    4.76     -6.99    0.26   -6.30   -0.94  vdW
+
+Interface A-C
+   residue     ddG direct dG    elec     vdw    solv  dominant term
+-------------------------------------------------------------------------------
+  C:PHE350   17.04    -20.33    0.08  -11.54   -8.87  vdW
+  A:PHE350   16.64    -19.89   -0.21  -10.87   -8.81  vdW
+  C:LYS348   16.21    -18.52  -16.23   -5.86    3.57  electrostatic
+   A:LEU70   13.51    -11.52   -2.54   -6.98   -2.00  vdW
+   C:LEU70   13.13    -13.32   -2.37   -9.04   -1.92  vdW
+  A:LYS348   12.69    -15.22  -18.43   -0.26    3.47  electrostatic
+  A:ARG385   12.00    -15.51  -12.67  -13.23   10.39  vdW
+  A:GLU427   10.39    -13.08   -6.88   -6.07   -0.14  electrostatic
+  C:LEU351    9.19    -11.65    0.12  -10.21   -1.55  vdW
+  A:LEU351    8.70    -12.22    0.13  -10.77   -1.58  vdW
+
+Interface B-D
+   residue     ddG direct dG    elec     vdw    solv  dominant term
+-------------------------------------------------------------------------------
+  D:LYS348   18.93    -21.34  -17.17   -7.87    3.70  electrostatic
+  B:LYS348   18.13    -20.60  -16.92   -7.21    3.54  electrostatic
+  D:PHE350   16.54    -19.97    0.08  -11.15   -8.90  vdW
+  B:PHE350   15.53    -18.67    0.07   -9.87   -8.86  vdW
+  D:ARG385   13.52    -17.80  -13.25  -15.02   10.47  vdW
+   B:LEU70   12.80    -12.18   -2.67   -7.72   -1.79  vdW
+   D:LEU70   11.20    -11.85   -2.14   -7.78   -1.93  vdW
+  B:GLU427   10.88    -13.43   -7.03   -6.18   -0.22  electrostatic
+  B:ARG385   10.64    -14.90  -13.13  -12.08   10.31  electrostatic
+  D:GLU427   10.17    -13.04   -7.43   -5.45   -0.16  electrostatic
+
+Interface C-D
+   residue     ddG direct dG    elec     vdw    solv  dominant term
+-------------------------------------------------------------------------------
+  D:LYS465    7.65    -13.32   -6.95  -11.22    4.85  vdW
+  C:VAL570    7.45     -9.98   -3.27   -6.87    0.16  vdW
+  D:VAL570    7.13     -6.83   -3.44   -3.49    0.11  vdW
+  D:VAL454    6.60    -10.88    0.03   -9.67   -1.24  vdW
+  C:MET568    5.97     -5.45   -4.01   -1.68    0.24  electrostatic
+  C:LYS465    5.96    -11.40   -8.09   -8.22    4.91  vdW
+  D:MET568    5.83     -5.43   -4.01   -1.70    0.28  electrostatic
+  D:ILE457    5.77     -7.95    0.28   -7.29   -0.93  vdW
+  C:VAL454    5.00     -8.67    0.04   -7.45   -1.26  vdW
+  C:ILE457    4.79     -6.99    0.24   -6.24   -0.99  vdW
+
+3. Side chains that are net unfavourable (ddG < -0.5)
+=====================================================
+Repulsive electrostatics, desolvation larger than the gain, or a steric clash.
+
+A-B: 13 residues
+      B:ARG442 ddG  -36.69   elec  -9.54 vdw  36.68 solv   8.28
+      A:ARG442 ddG  -35.69   elec -10.49 vdw  35.99 solv   8.63
+      A:ASN566 ddG   -9.31   elec  -4.45 vdw   3.42 solv   5.08
+      B:ASN566 ddG   -8.58   elec  -3.73 vdw   1.70 solv   4.91
+      B:CYS467 ddG   -6.80   elec  -0.62 vdw   5.38 solv  -0.77
+      A:ARG449 ddG   -4.09   elec  -3.32 vdw  -3.20 solv  10.42
+      A:LEU447 ddG   -3.69   elec  -0.69 vdw   1.47 solv  -1.58
+      B:ARG435 ddG   -2.68   elec   2.57 vdw  -4.52 solv   4.08
+A-C: 11 residues
+      A:GLN372 ddG  -15.68   elec  -4.72 vdw  13.18 solv   2.84
+      A:GLU347 ddG  -12.18   elec  -0.39 vdw   7.02 solv  -0.91
+      C:ARG382 ddG  -11.28   elec  -3.55 vdw   5.26 solv   7.33
+      A:LEU223 ddG   -6.47   elec  -0.25 vdw   4.14 solv  -1.14
+      C:LYS380 ddG   -6.18   elec  -3.34 vdw   7.05 solv   1.58
+      A:GLN436 ddG   -1.60   elec   0.45 vdw  -3.15 solv   3.86
+       C:SER80 ddG   -1.40   elec  -0.91 vdw  -1.19 solv   0.03
+       A:SER80 ddG   -1.25   elec  -0.70 vdw  -1.00 solv   0.03
+B-D: 7 residues
+      D:GLU347 ddG   -6.58   elec  -0.59 vdw   0.78 solv  -0.79
+      B:GLU347 ddG   -5.19   elec  -0.46 vdw  -0.51 solv  -0.85
+       B:SER80 ddG   -1.30   elec  -0.73 vdw  -1.02 solv   0.02
+       D:SER80 ddG   -1.26   elec  -0.75 vdw  -1.03 solv   0.03
+      B:MET420 ddG   -1.05   elec  -0.01 vdw   1.42 solv  -0.51
+      B:GLN436 ddG   -0.83   elec   0.56 vdw  -3.75 solv   3.62
+      D:MET420 ddG   -0.74   elec  -0.01 vdw   1.12 solv  -0.51
+C-D: 11 residues
+      C:ASN566 ddG   -6.08   elec  -3.87 vdw   1.62 solv   5.22
+      D:ASN566 ddG   -3.36   elec  -3.61 vdw  -1.97 solv   5.23
+      C:CYS467 ddG   -2.15   elec  -0.36 vdw   1.08 solv  -0.76
+      D:ARG449 ddG   -2.13   elec  -3.35 vdw  -6.59 solv  10.47
+      C:ARG449 ddG   -1.50   elec  -3.12 vdw  -7.59 solv  10.14
+      D:ARG569 ddG   -1.13   elec   0.06 vdw  -2.30 solv  -0.73
+      C:ARG442 ddG   -0.99   elec  -7.52 vdw  -1.05 solv   8.03
+      D:ARG435 ddG   -0.82   elec  -0.66 vdw  -3.39 solv   4.34
+
+4. Mean ddG per residue class
+=============================
+Entries are mean (n). Gly is 0 by construction and left out. Large side chains remove more atoms,
+so part of the class differences is just size.
+
+interface      aliphatic       aromatic         acidic          basic          polar
+------------------------------------------------------------------------------------
+      A-B     0.86 ( 69)     0.53 ( 14)     1.31 ( 16)    -3.51 ( 19)    -0.72 ( 18)
+      A-C     1.15 (117)     4.06 ( 14)     1.44 ( 46)     2.03 ( 41)     0.06 ( 42)
+      B-D     1.16 (112)     3.92 ( 14)     1.90 ( 44)     3.25 ( 40)     0.74 ( 41)
+      C-D     1.02 ( 69)     0.58 ( 14)     0.93 ( 16)     0.61 ( 18)    -0.16 ( 18)
+   pooled     1.07 (367)     2.27 ( 56)     1.52 (122)     1.33 (118)     0.14 (119)
+
+5. Direct dG vs alanine scanning
+================================
+Residues with ddG = 0 (Ala, Gly) are left out. ddG is minus the side-chain
+energy, so a strong negative correlation with dG is expected; "backbone" is
+dG + ddG, the part of the direct energy that Ala scanning does not see.
+
+interface     n  Pearson  Spearman  backbone mean  backbone sd
+--------------------------------------------------------------
+      A-B   115    -0.96     -0.87          -1.07         1.63
+      A-C   228    -0.93     -0.79          -1.03         1.50
+      B-D   219    -0.94     -0.86          -1.14         1.52
+      C-D   113    -0.88     -0.84          -1.23         1.40
+
+Residues where the two rankings disagree most (rank 1 = most stabilising):
+    A-B: A:SER448 (rank by dG 113, by ddG 36), B:ARG569 (rank by dG 20, by ddG 79), A:LEU447 (rank by dG 53, by ddG 109), B:ASP550 (rank by dG 37, by ddG 80)
+    A-C: A:THR68 (rank by dG 223, by ddG 47), C:THR68 (rank by dG 215, by ddG 45), C:GLN372 (rank by dG 59, by ddG 218), C:ASP79 (rank by dG 51, by ddG 204)
+    B-D: B:GLU347 (rank by dG 91, by ddG 218), B:SER80 (rank by dG 94, by ddG 217), D:SER80 (rank by dG 93, by ddG 216), D:LEU75 (rank by dG 79, by ddG 195)
+    C-D: D:ARG569 (rank by dG 32, by ddG 108), C:ASP550 (rank by dG 41, by ddG 104), D:CYS467 (rank by dG 40, by ddG 95), D:ARG442 (rank by dG 53, by ddG 103)
+
+6. Symmetry checks
+==================
+(a) Same residue on both chains of one interface. The interfaces are two-fold symmetric,
+    so the two values should agree.
+
+A-B: 70 shared residues, Pearson 0.96; largest differences: CYS467 (1.1 vs -6.8), LEU447 (-3.7 vs 3.4), CYS466 (1.3 vs -1.3)
+A-C: 134 shared residues, Pearson 0.64; largest differences: GLN372 (-15.7 vs -0.7), ARG382 (2.3 vs -11.3), GLU347 (-12.2 vs 0.8)
+B-D: 134 shared residues, Pearson 0.98; largest differences: GLU440 (8.2 vs 4.4), ARG385 (10.6 vs 13.5), GLN436 (-0.8 vs 1.6)
+C-D: 70 shared residues, Pearson 0.95; largest differences: ASN566 (-6.1 vs -3.4), CYS467 (-2.2 vs -0.3), LYS465 (6.0 vs 7.7)
+
+(b) Equivalent interfaces (residues matched by number; chain values averaged).
+    Large differences point to structural artefacts.
+
+A-B vs C-D: 70 shared residues, Pearson 0.50, Spearman 0.86
+    largest differences: ARG442 (A-B -36.2 / C-D -0.8), ASN566 (A-B -8.9 / C-D -4.7), ARG435 (A-B -2.5 / C-D -0.6), LEU447 (A-B -0.2 / C-D 1.7)
+A-C vs B-D: 135 shared residues, Pearson 0.90, Spearman 0.84
+    largest differences: GLN372 (A-C -8.2 / B-D 1.0), ARG382 (A-C -4.5 / B-D 2.8), ARG385 (A-C 6.5 / B-D 12.1), GLU440 (A-C 0.8 / B-D 6.3)
+
+7. Suspected steric clashes (residue vdW > +5.0 kcal/mol)
+=========================================================
+A favourable interface residue should have a negative vdW term; a large positive value means
+atoms overlap in the model, and its ddG is then an artefact (side chain removal "removes the clash").
+
+      A-B   B:ARG442 vdw   36.68   ddG  -36.69
+      A-B   A:ARG442 vdw   35.99   ddG  -35.69
+      A-B   A:SER448 vdw    5.45   ddG    1.04
+      A-B   B:CYS467 vdw    5.38   ddG   -6.80
+      A-C   A:GLN372 vdw   13.18   ddG  -15.68
+      A-C   C:ALA423 vdw   12.87   ddG    0.00
+      A-C   A:GLY222 vdw    8.76   ddG    0.00
+      A-C   C:LYS380 vdw    7.05   ddG   -6.18
+      A-C   A:GLU347 vdw    7.02   ddG  -12.18
+      A-C   C:ARG382 vdw    5.26   ddG  -11.28
