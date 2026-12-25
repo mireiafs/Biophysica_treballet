@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Define the interface from the interaction energy instead of from distance.
+"""
+We define the interface from the interaction energy instead of from distance.
 
-Optional task of step 2. A residue belongs to the energy-based interface when
+A residue belongs to the energy-based interface when
 its own contribution to the interaction energy is larger than a threshold:
 
     |dG(residue)| >= T
