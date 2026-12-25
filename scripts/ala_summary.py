@@ -83,10 +83,12 @@ def title(text):
 
 # sections
 
+# If the binding energy difference is more than 2 kcal/mol after mutating a residue to an alanine, it is labeled as a hot spot. 
+# Source: https://www.sciencedirect.com/science/article/abs/pii/S0079610714000455
+
 def overview(pairs, threshold):
     title('1. Overview per interface')
-    print(f'Hot spot = ddG >= {threshold:.1f} kcal/mol. Ala and Gly (ddG = 0 by '
-          'construction) are counted as scanned but not as hot spots.\n')
+    print(f'Hot spot = ddG >= {threshold:.1f} kcal/mol. Ala and Gly (ddG = 0 by construction) are counted as scanned but not as hot spots.\n')
     head = (f'{"interface":>9s} {"scanned":>8s} {"hot":>5s} {"hot %":>6s} {"ddG>0 %":>8s} '
             f'{"median":>7s} {"mean":>7s} {"max":>7s} {"top10 share":>12s}')
     print(head)
@@ -100,8 +102,7 @@ def overview(pairs, threshold):
         print(f'{pair:>9s} {len(values):8d} {len(hot):5d} {100 * len(hot) / len(values):6.1f} '
               f'{100 * len(positive) / len(values):8.1f} {st.median(values):7.2f} '
               f'{st.mean(values):7.2f} {max(values):7.2f} {share:11.1f}%')
-    print('\ntop10 share = fraction of the total positive ddG carried by the ten '
-          'largest residues\n(high = a few hot spots dominate; low = diffuse interface).')
+    print('\ntop10 share = fraction of the total positive ddG carried by the ten largest residues\n(high = a few hot spots dominate; low = diffuse interface).')
 
 
 def top_residues(pairs, top):
@@ -120,8 +121,7 @@ def top_residues(pairs, top):
 
 def unfavourable(pairs, limit=-0.5):
     title(f'3. Side chains that are net unfavourable (ddG < {limit})')
-    print('Repulsive electrostatics, desolvation larger than the gain, or a steric '
-          'clash.\n')
+    print('Repulsive electrostatics, desolvation larger than the gain, or a steric clash.\n')
     for pair, rows in pairs.items():
         bad = sorted((r for r in rows if r['ddG_ala'] < limit), key=lambda r: r['ddG_ala'])
         print(f'{pair}: {len(bad)} residues')
@@ -134,8 +134,7 @@ def by_class(pairs, min_residues):
     title('4. Mean ddG per residue class')
     names = [c for c in CLASSES if c != 'glycine']
     head = f'{"interface":>9s} ' + ' '.join(f'{c:>14s}' for c in names)
-    print('Entries are mean (n). Gly is 0 by construction and left out. Large side '
-          'chains remove more atoms,\nso part of the class differences is just size.\n')
+    print('Entries are mean (n). Gly is 0 by construction and left out. Large side chains remove more atoms,\nso part of the class differences is just size.\n')
     print(head)
     print('-' * len(head))
     pooled = defaultdict(list)
