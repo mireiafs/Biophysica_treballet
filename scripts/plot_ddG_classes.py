@@ -1,10 +1,6 @@
 #!/usr/bin/env python3
-"""Alanine scanning grouped by the chemical nature of the residue.
-
-The classes are the same ones used by ala_summary.py, so that this figure and
-the class table of that script describe exactly the same groups. Alanine sits
-inside the aliphatic class with ddG = 0 by construction, which lowers that
-class's median; glycine is kept apart for the same reason.
+"""
+Alanine scanning grouped by the chemical nature of the residue.
 
 Reads the CSV written by interaction_en.py, assigns every interface residue to
 a chemical class, and draws the distribution of ddG for each class, with the
