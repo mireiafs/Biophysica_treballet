@@ -1,0 +1,217 @@
+tier,variant,position,interfaces,inter_chain_contacts,direct_dG_step2,delta_charge,delta_volume,SIFT,PolyPhen,source,clinical_significance,disease
+1,R385W,385,"A-C,B-D",64,,-1,54,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,K348N,348,"A-C,B-D",37,,-1,-54,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,E427A,427,"A-C,B-D",28,,1,-50,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,E427D,427,"A-C,B-D",28,,0,-27,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,N566K,566,"A-B,C-D",26,,1,54,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,R337P,337,"A-C,B-D",23,,-1,-61,,,mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2); PKLR-related disorder"
+1,R337Q,337,"A-C,B-D",23,,-1,-30,deleterious - low confidence (0.01),probably damaging (0.974),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,N393K,393,"A-C,B-D",21,,1,54,deleterious - low confidence (0.0),probably damaging (0.94),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,N393S,393,"A-C,B-D",21,,0,-25,deleterious - low confidence (0.03),possibly damaging (0.898),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2); Pyruvate kinase deficiency of red cells (CNSHA2); Pyruvate kinase hyperactivity"
+1,D390N,390,"A-C,B-D",16,,1,3,deleterious - low confidence (0.02),probably damaging (0.983),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,R359C,359,"A-C,B-D",15,,-1,-65,deleterious - low confidence (0.01),probably damaging (1.0),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,R359H,359,"A-C,B-D",15,,-1,-20,deleterious - low confidence (0.0),probably damaging (0.995),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2); Cystic, Mucinous and Serous Neoplasms"
+1,R359P,359,"A-C,B-D",15,,-1,-61,,,large_scale_study,Likely pathogenic,Pyruvate kinase deficiency of red cells (CNSHA2)
+1,R569Q,569,"A-B,C-D",15,,-1,-30,deleterious - low confidence (0.02),possibly damaging (0.563),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,L73P,73,"A-C,B-D",12,,0,-54,deleterious - low confidence (0.0),probably damaging (0.981),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,T384M,384,"A-C,B-D",11,,0,47,deleterious - low confidence (0.0),probably damaging (1.0),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2); Pyruvate kinase deficiency of red cells (CNSHA2); Squamous Cell Neoplasms; Type 2 diabetes mellitus"
+1,G341A,341,"A-C,B-D",9,,0,28,deleterious - low confidence (0.0),probably damaging (0.994),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2); Pyruvate kinase deficiency of red cells (CNSHA2)"
+1,G341D,341,"A-C,B-D",9,,-1,51,deleterious - low confidence (0.0),probably damaging (0.999),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,G458D,458,"A-B,C-D",8,,-1,51,deleterious - low confidence (0.0),probably damaging (0.929),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2); Pyruvate kinase deficiency of red cells (CNSHA2)"
+1,A392T,392,"A-C,B-D",7,,0,28,deleterious - low confidence (0.0),probably damaging (0.993),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2); PKLR-related disorder"
+1,G358E,358,"A-C,B-D",6,,-1,78,,,mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,G222A,222,"A-C,B-D",5,,0,28,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,V320L,320,"A-C,B-D",4,,0,27,deleterious - low confidence (0.02),benign (0.205),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,E387G,387,"A-C,B-D",4,,1,-78,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,A352D,352,"A-C,B-D",3,,-1,22,deleterious - low confidence (0.01),probably damaging (0.964),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,S80P,80,"A-C,B-D",2,,0,24,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,I342F,342,"A-C,B-D",2,,0,23,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,A431T,431,"A-C,B-D",2,,0,28,deleterious - low confidence (0.01),benign (0.224),mixed,Pathogenic,"Acute Lymphoblastic Leukemia; Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2); Hemolytic anemia; Not Reported"
+1,N361D,361,"A-C,B-D",1,,-1,-3,deleterious - low confidence (0.0),probably damaging (0.965),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,N361T,361,"A-C,B-D",1,,0,2,deleterious - low confidence (0.01),possibly damaging (0.544),large_scale_study,Likely pathogenic,Pyruvate kinase deficiency of red cells (CNSHA2)
+1,L75P,75,"A-C,B-D",0,,0,-54,deleterious - low confidence (0.05),possibly damaging (0.606),large_scale_study,Likely pathogenic,Pyruvate kinase deficiency of red cells (CNSHA2)
+1,A336S,336,"A-C,B-D",0,,0,0,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,D339H,339,"A-C,B-D",0,,1,42,deleterious - low confidence (0.0),probably damaging (0.999),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,D339N,339,"A-C,B-D",0,,1,3,deleterious - low confidence (0.02),probably damaging (0.998),large_scale_study,Likely pathogenic,Pyruvate kinase deficiency of red cells (CNSHA2)
+1,M356R,356,"A-C,B-D",0,,1,10,deleterious - low confidence (0.0),benign (0.044),large_scale_study,Likely pathogenic,Pyruvate kinase deficiency of red cells (CNSHA2)
+1,I357T,357,"A-C,B-D",0,,0,-51,tolerated - low confidence (0.1),probably damaging (0.919),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,L374P,374,"A-C,B-D",0,,0,-54,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,S376I,376,"A-C,B-D",0,,0,78,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,A394D,394,"A-C,B-D",0,,-1,22,deleterious - low confidence (0.0),probably damaging (0.997),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,A394V,394,"A-C,B-D",0,,0,51,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,Q421K,421,"A-C,B-D",0,,1,25,tolerated - low confidence (0.05),probably damaging (0.913),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2); Pyruvate kinase deficiency of red cells (CNSHA2)"
+1,R426Q,426,"A-C,B-D",0,,-1,-30,deleterious - low confidence (0.02),probably damaging (0.975),mixed,Pathogenic,"Adenomas and Adenocarcinomas; Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2); Cystic, Mucinous and Serous Neoplasms; Pyruvate kinase deficiency of red cells (CNSHA2)"
+1,R426W,426,"A-C,B-D",0,,-1,54,deleterious - low confidence (0.0),probably damaging (0.979),mixed,Pathogenic,"Adenomas and Adenocarcinomas; Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,A459V,459,"A-B,C-D",0,,0,51,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,V460M,460,"A-B,C-D",0,,0,23,deleterious - low confidence (0.03),probably damaging (0.977),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,A468G,468,"A-B,C-D",0,,0,-28,deleterious - low confidence (0.0),possibly damaging (0.68),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,A468V,468,"A-B,C-D",0,,0,51,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,R486W,486,"A-B,A-C,B-D,C-D",0,,-1,54,deleterious - low confidence (0.0),probably damaging (0.973),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2); Inborn genetic diseases; PKLR-related disorder; Pyruvate kinase deficiency of red cells (CNSHA2); Pyruvate kinase hyperactivity"
+1,V552M,552,"A-B,C-D",0,,0,23,deleterious - low confidence (0.0),probably damaging (0.959),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2); Gliomas"
+1,G557A,557,C-D,0,,0,28,deleterious - low confidence (0.0),probably damaging (0.989),mixed,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+2,E440K,440,"A-B,A-C,B-D,C-D",35,,2,30,deleterious - low confidence (0.0),possibly damaging (0.516),large_scale_study,Pathogenic,
+2,T384R,384,"A-C,B-D",11,,1,57,deleterious - low confidence (0.0),probably damaging (1.0),large_scale_study,Pathogenic,
+2,G458A,458,"A-B,C-D",8,,0,28,tolerated - low confidence (0.28),benign (0.051),large_scale_study,Likely pathogenic,
+2,D339Y,339,"A-C,B-D",0,,1,82,deleterious - low confidence (0.0),probably damaging (1.0),large_scale_study,Likely pathogenic,
+2,M356T,356,"A-C,B-D",0,,0,-47,deleterious - low confidence (0.0),probably damaging (0.909),large_scale_study,Likely pathogenic,
+2,C360S,360,"A-C,B-D",0,,0,-20,deleterious - low confidence (0.01),probably damaging (0.997),large_scale_study,Pathogenic,
+2,C360Y,360,"A-C,B-D",0,,0,85,deleterious - low confidence (0.01),possibly damaging (0.752),large_scale_study,Pathogenic,
+2,A394S,394,"A-C,B-D",0,,0,0,deleterious - low confidence (0.01),probably damaging (0.984),large_scale_study,Likely pathogenic,
+2,A394T,394,"A-C,B-D",0,,0,28,deleterious - low confidence (0.0),possibly damaging (0.888),large_scale_study,Likely pathogenic,
+3,Q372E,372,"A-C,B-D",36,,-1,-5,,,large_scale_study,Variant of uncertain significance,
+3,R443W,443,"A-B,A-C,A-D,B-C,B-D,C-D",29,,-1,54,deleterious - low confidence (0.0),possibly damaging (0.447),large_scale_study,Variant of uncertain significance,
+3,R449C,449,"A-B,C-D",28,,-1,-65,tolerated - low confidence (0.09),benign (0.091),large_scale_study,Variant of uncertain significance,
+3,F350S,350,"A-C,B-D",26,,0,-101,deleterious - low confidence (0.0),probably damaging (1.0),large_scale_study,Variant of uncertain significance,
+3,F350Y,350,"A-C,B-D",26,,0,4,deleterious - low confidence (0.0),probably damaging (0.996),large_scale_study,Variant of uncertain significance,
+3,A386T,386,"A-C,B-D",25,,0,28,,,large_scale_study,Variant of uncertain significance,
+3,C74S,74,"A-C,B-D",23,,0,-20,tolerated - low confidence (0.07),probably damaging (0.968),large_scale_study,Variant of uncertain significance,
+3,R382P,382,"A-C,B-D",21,,-1,-61,,,large_scale_study,Variant of uncertain significance,
+3,R382Q,382,"A-C,B-D",21,,-1,-30,deleterious - low confidence (0.0),probably damaging (0.997),large_scale_study,Variant of uncertain significance,
+3,R382W,382,"A-C,B-D",21,,-1,54,deleterious - low confidence (0.0),probably damaging (1.0),large_scale_study,Variant of uncertain significance,
+3,R435G,435,"A-B,A-D,B-C,C-D",21,,-1,-113,deleterious - low confidence (0.01),possibly damaging (0.851),large_scale_study,Variant of uncertain significance,
+3,R435W,435,"A-B,A-D,B-C,C-D",21,,-1,54,deleterious - low confidence (0.0),possibly damaging (0.762),large_scale_study,Variant of uncertain significance,
+3,K354R,354,"A-C,B-D",15,,0,5,deleterious - low confidence (0.0),benign (0.412),large_scale_study,Variant of uncertain significance,
+3,L73F,73,"A-C,B-D",12,,0,23,deleterious - low confidence (0.0),benign (0.018),large_scale_study,Variant of uncertain significance,
+3,L76P,76,"A-C,B-D",12,,0,-54,deleterious (0.0),probably damaging (1.0),large_scale_study,Variant of uncertain significance,
+3,T384A,384,"A-C,B-D",11,,0,-28,,,large_scale_study,Variant of uncertain significance,
+3,T388I,388,"A-C,B-D",6,,0,51,,,large_scale_study,Variant of uncertain significance,
+3,I424M,424,"A-C,B-D",5,,0,-4,deleterious - low confidence (0.0),probably damaging (0.998),large_scale_study,Variant of uncertain significance,
+3,G243C,243,"A-C,B-D",1,,0,48,,,large_scale_study,Variant of uncertain significance,
+3,G243R,243,"A-C,B-D",1,,1,113,,,large_scale_study,Variant of uncertain significance,
+3,G243S,243,"A-C,B-D",1,,0,29,deleterious - low confidence (0.02),probably damaging (0.999),large_scale_study,Variant of uncertain significance,
+3,P383A,383,"A-C,B-D",1,,0,-24,tolerated - low confidence (0.06),probably damaging (0.992),large_scale_study,Variant of uncertain significance,
+3,P383S,383,"A-C,B-D",1,,0,-24,deleterious - low confidence (0.01),probably damaging (0.998),large_scale_study,Variant of uncertain significance,
+3,S225P,225,A-C,0,,0,24,,,large_scale_study,Variant of uncertain significance,
+3,E241V,241,A-C,0,,1,2,deleterious - low confidence (0.01),possibly damaging (0.744),large_scale_study,Variant of uncertain significance,
+3,G244D,244,"A-C,B-D",0,,-1,51,deleterious - low confidence (0.0),probably damaging (0.999),large_scale_study,Variant of uncertain significance,
+3,G319D,319,A-C,0,,-1,51,deleterious - low confidence (0.0),probably damaging (0.999),large_scale_study,Variant of uncertain significance,
+3,E343D,343,"A-C,B-D",0,,0,-27,,,large_scale_study,Variant of uncertain significance,
+3,V349F,349,"A-C,B-D",0,,0,50,,,large_scale_study,Variant of uncertain significance,
+3,V349I,349,"A-C,B-D",0,,0,27,deleterious - low confidence (0.0),possibly damaging (0.783),large_scale_study,Variant of uncertain significance,
+3,V349L,349,"A-C,B-D",0,,0,27,,,large_scale_study,Variant of uncertain significance,
+3,M356V,356,"A-C,B-D",0,,0,-23,,,large_scale_study,Variant of uncertain significance,
+3,I357N,357,"A-C,B-D",0,,0,-53,deleterious - low confidence (0.0),probably damaging (0.997),large_scale_study,Variant of uncertain significance,
+3,I357V,357,"A-C,B-D",0,,0,-27,deleterious - low confidence (0.0),possibly damaging (0.583),large_scale_study,Variant of uncertain significance,
+3,A363E,363,"A-C,B-D",0,,-1,50,deleterious - low confidence (0.0),possibly damaging (0.783),large_scale_study,Variant of uncertain significance,
+3,A363V,363,"A-C,B-D",0,,0,51,tolerated (0.19),benign (0.079),large_scale_study,Variant of uncertain significance,
+3,V395M,395,"A-C,B-D",0,,0,23,deleterious - low confidence (0.0),probably damaging (0.993),large_scale_study,Variant of uncertain significance,
+3,N412T,412,A-C,0,,0,2,tolerated - low confidence (0.05),benign (0.003),large_scale_study,Variant of uncertain significance,
+3,N412Y,412,A-C,0,,0,80,,,large_scale_study,Variant of uncertain significance,
+3,V460A,460,"A-B,C-D",0,,0,-51,deleterious - low confidence (0.0),probably damaging (0.996),large_scale_study,Variant of uncertain significance,
+3,V460L,460,"A-B,C-D",0,,0,27,deleterious - low confidence (0.01),benign (0.192),large_scale_study,Variant of uncertain significance,
+3,A463V,463,"A-B,C-D",0,,0,51,deleterious - low confidence (0.0),benign (0.077),large_scale_study,Variant of uncertain significance,
+3,R486Q,486,"A-B,A-C,B-D,C-D",0,,-1,-30,tolerated (0.05),benign (0.294),large_scale_study,Variant of uncertain significance,
+3,R547C,547,"A-B,C-D",0,,-1,-65,deleterious - low confidence (0.0),probably damaging (0.952),large_scale_study,Variant of uncertain significance,
+3,R547H,547,"A-B,C-D",0,,-1,-20,tolerated - low confidence (0.08),benign (0.003),large_scale_study,Variant of uncertain significance,
+3,R547P,547,"A-B,C-D",0,,-1,-61,,,large_scale_study,Variant of uncertain significance,
+3,V552A,552,"A-B,C-D",0,,0,-51,deleterious - low confidence (0.05),possibly damaging (0.887),large_scale_study,Variant of uncertain significance,
+4,R569W,569,"A-B,C-D",15,,-1,54,deleterious - low confidence (0.0),probably damaging (0.994),large_scale_study,Benign,
+4,S389R,389,"A-C,B-D",8,,1,84,deleterious - low confidence (0.0),probably damaging (0.999),large_scale_study,Likely benign,
+4,D324E,324,"A-C,B-D",0,,0,27,tolerated - low confidence (0.09),benign (0.031),large_scale_study,Benign,
+5,R385G,385,"A-C,B-D",64,,-1,-113,deleterious - low confidence (0.0),probably damaging (1.0),large_scale_study,,
+5,K465M,465,"A-B,C-D",42,,-1,-6,deleterious - low confidence (0.0),probably damaging (0.998),large_scale_study,,
+5,K465R,465,"A-B,C-D",42,,0,5,deleterious - low confidence (0.02),benign (0.094),large_scale_study,,
+5,R443L,443,"A-B,A-C,A-D,B-C,B-D,C-D",29,,-1,-7,deleterious - low confidence (0.02),benign (0.045),large_scale_study,,
+5,R443Q,443,"A-B,A-C,A-D,B-C,B-D,C-D",29,,-1,-30,deleterious - low confidence (0.03),benign (0.242),large_scale_study,,
+5,R449H,449,"A-B,C-D",28,,-1,-20,tolerated - low confidence (0.16),benign (0.409),large_scale_study,,
+5,R449L,449,"A-B,C-D",28,,-1,-7,tolerated - low confidence (0.23),benign (0.283),large_scale_study,,
+5,V570L,570,"A-B,C-D",27,,0,27,deleterious - low confidence (0.03),benign (0.02),large_scale_study,,
+5,E347V,347,"A-C,B-D",26,,1,2,deleterious - low confidence (0.01),possibly damaging (0.862),large_scale_study,,
+5,R442C,442,"A-B,A-C,B-D,C-D",26,,-1,-65,deleterious - low confidence (0.03),benign (0.182),large_scale_study,,
+5,R442H,442,"A-B,A-C,B-D,C-D",26,,-1,-20,deleterious - low confidence (0.04),benign (0.012),large_scale_study,,
+5,M568I,568,"A-B,C-D",24,,0,4,tolerated - low confidence (0.05),benign (0.249),large_scale_study,,
+5,M568T,568,"A-B,C-D",24,,0,-47,deleterious - low confidence (0.0),probably damaging (0.988),large_scale_study,,
+5,R337G,337,"A-C,B-D",23,,-1,-113,deleterious - low confidence (0.0),probably damaging (0.998),large_scale_study,,
+5,R337W,337,"A-C,B-D",23,,-1,54,deleterious (0.0),probably damaging (1.0),large_scale_study,,"Soft Tissue Tumors and Sarcomas, NOS"
+5,R435P,435,"A-B,A-D,B-C,C-D",21,,-1,-61,deleterious - low confidence (0.01),probably damaging (0.961),large_scale_study,,
+5,R435Q,435,"A-B,A-D,B-C,C-D",21,,-1,-30,tolerated - low confidence (0.31),benign (0.014),large_scale_study,,
+5,S448N,448,"A-B,C-D",20,,0,25,tolerated - low confidence (0.09),benign (0.0),large_scale_study,,
+5,L351Q,351,"A-C,B-D",17,,0,-23,deleterious - low confidence (0.0),probably damaging (0.999),large_scale_study,,
+5,L351V,351,"A-C,B-D",17,,0,-27,deleterious - low confidence (0.02),possibly damaging (0.735),large_scale_study,,
+5,M355V,355,"A-C,B-D",17,,0,-23,deleterious - low confidence (0.0),probably damaging (0.998),large_scale_study,,
+5,L551R,551,"A-B,C-D",17,,1,7,deleterious - low confidence (0.02),possibly damaging (0.697),large_scale_study,,
+5,D390G,390,"A-C,B-D",16,,1,-51,deleterious - low confidence (0.0),possibly damaging (0.847),large_scale_study,,
+5,I567F,567,"A-B,C-D",15,,0,23,deleterious - low confidence (0.0),possibly damaging (0.837),large_scale_study,,
+5,T68N,68,"A-B,A-C,A-D,B-C,B-D,C-D",14,,0,-2,deleterious - low confidence (0.02),benign (0.375),large_scale_study,,
+5,H317Q,317,"A-C,B-D",14,,0,-9,tolerated - low confidence (0.07),possibly damaging (0.793),large_scale_study,,
+5,Q436E,436,"A-B,A-C,B-D,C-D",13,,-1,-5,deleterious - low confidence (0.01),benign (0.127),large_scale_study,,
+5,Q436L,436,"A-B,A-C,B-D,C-D",13,,0,23,deleterious - low confidence (0.01),benign (0.012),large_scale_study,,
+5,Q436R,436,"A-B,A-C,B-D,C-D",13,,1,30,deleterious - low confidence (0.03),benign (0.361),large_scale_study,,
+5,I457V,457,"A-B,C-D",13,,0,-27,tolerated - low confidence (0.26),benign (0.012),large_scale_study,,
+5,L73H,73,"A-C,B-D",12,,0,-14,deleterious - low confidence (0.0),probably damaging (0.979),large_scale_study,,
+5,Y218H,218,"A-C,B-D",12,,0,-40,deleterious - low confidence (0.0),probably damaging (0.998),large_scale_study,,
+5,L447I,447,"A-B,C-D",12,,0,0,tolerated - low confidence (0.25),benign (0.003),large_scale_study,,
+5,P381L,381,"A-C,B-D",10,,0,54,deleterious - low confidence (0.0),benign (0.092),large_scale_study,,
+5,P381S,381,"A-C,B-D",10,,0,-24,deleterious - low confidence (0.0),benign (0.204),large_scale_study,,
+5,A423E,423,"A-C,B-D",10,,-1,50,tolerated - low confidence (0.88),benign (0.137),large_scale_study,,
+5,A423V,423,"A-C,B-D",10,,0,51,tolerated (0.25),benign (0.097),large_scale_study,,Adenomas and Adenocarcinomas
+5,A346P,346,"A-C,B-D",9,,0,24,tolerated - low confidence (0.34),benign (0.238),large_scale_study,,
+5,A346T,346,"A-C,B-D",9,,0,28,tolerated - low confidence (0.41),benign (0.288),large_scale_study,,
+5,N242T,242,"A-C,B-D",8,,0,2,deleterious - low confidence (0.0),possibly damaging (0.557),large_scale_study,,
+5,S389N,389,"A-C,B-D",8,,0,25,deleterious - low confidence (0.01),possibly damaging (0.662),large_scale_study,,
+5,E81K,81,"A-C,B-D",7,,2,30,tolerated - low confidence (0.09),benign (0.003),large_scale_study,,
+5,D221H,221,"A-C,B-D",7,,1,42,deleterious - low confidence (0.0),possibly damaging (0.711),large_scale_study,,
+5,G358R,358,"A-C,B-D",6,,1,113,deleterious - low confidence (0.0),probably damaging (0.997),large_scale_study,,
+5,G222R,222,"A-C,B-D",5,,1,113,deleterious - low confidence (0.0),possibly damaging (0.82),large_scale_study,,
+5,G222V,222,"A-C,B-D",5,,0,80,deleterious - low confidence (0.0),probably damaging (0.987),large_scale_study,,
+5,E387K,387,"A-C,B-D",4,,2,30,deleterious - low confidence (0.0),probably damaging (0.995),large_scale_study,,
+5,A445E,445,"A-B,A-C,B-D,C-D",4,,-1,50,deleterious - low confidence (0.03),benign (0.046),large_scale_study,,
+5,A445V,445,"A-B,A-C,B-D,C-D",4,,0,51,tolerated - low confidence (0.19),benign (0.001),large_scale_study,,
+5,G549E,549,"A-B,C-D",4,,-1,78,deleterious - low confidence (0.02),possibly damaging (0.8),large_scale_study,,
+5,G549R,549,"A-B,C-D",4,,1,113,deleterious - low confidence (0.01),probably damaging (0.989),large_scale_study,,
+5,E416K,416,"A-C,B-D",3,,2,30,deleterious - low confidence (0.02),probably damaging (0.981),large_scale_study,,
+5,T455A,455,"A-B,C-D",3,,0,-28,tolerated - low confidence (0.25),benign (0.015),large_scale_study,,
+5,T455I,455,"A-B,C-D",3,,0,51,tolerated - low confidence (0.31),benign (0.018),large_scale_study,,
+5,S80T,80,"A-C,B-D",2,,0,27,deleterious - low confidence (0.01),benign (0.017),large_scale_study,,
+5,L441I,441,"A-B,A-C,B-D,C-D",2,,0,0,deleterious - low confidence (0.03),benign (0.347),large_scale_study,,
+5,E453A,453,"A-B,C-D",2,,1,-50,deleterious - low confidence (0.0),possibly damaging (0.773),large_scale_study,,
+5,E453G,453,"A-B,C-D",2,,1,-78,deleterious - low confidence (0.0),probably damaging (0.938),large_scale_study,,
+5,P82A,82,"A-C,B-D",1,,0,-24,tolerated - low confidence (0.09),probably damaging (0.994),large_scale_study,,
+5,P82L,82,"A-C,B-D",1,,0,54,deleterious - low confidence (0.0),probably damaging (0.983),large_scale_study,,
+5,G243D,243,"A-C,B-D",1,,-1,51,deleterious - low confidence (0.02),probably damaging (0.97),large_scale_study,,
+5,G243V,243,"A-C,B-D",1,,0,80,deleterious - low confidence (0.0),probably damaging (1.0),large_scale_study,,
+5,M65L,65,"A-B,C-D",0,,0,4,deleterious - low confidence (0.03),benign (0.0),large_scale_study,,
+5,M65T,65,"A-B,C-D",0,,0,-47,tolerated - low confidence (0.08),benign (0.007),large_scale_study,,
+5,M65V,65,"A-B,C-D",0,,0,-23,deleterious - low confidence (0.03),benign (0.027),large_scale_study,,
+5,E71V,71,"A-C,A-D,B-C,B-D",0,,1,2,deleterious - low confidence (0.0),possibly damaging (0.849),large_scale_study,,
+5,R103C,103,A-C,0,,-1,-65,deleterious - low confidence (0.02),probably damaging (0.961),large_scale_study,,
+5,R103G,103,A-C,0,,-1,-113,tolerated - low confidence (0.08),possibly damaging (0.658),large_scale_study,,
+5,R103H,103,A-C,0,,-1,-20,tolerated - low confidence (0.11),possibly damaging (0.579),large_scale_study,,
+5,R103S,103,A-C,0,,-1,-84,tolerated - low confidence (0.17),benign (0.378),large_scale_study,,
+5,R216L,216,A-C,0,,-1,-7,deleterious - low confidence (0.0),benign (0.037),large_scale_study,,
+5,I224N,224,"A-C,B-D",0,,0,-53,deleterious - low confidence (0.0),probably damaging (1.0),large_scale_study,,
+5,I224T,224,"A-C,B-D",0,,0,-51,deleterious - low confidence (0.0),probably damaging (0.999),large_scale_study,,
+5,S225F,225,A-C,0,,0,101,deleterious - low confidence (0.0),possibly damaging (0.907),large_scale_study,,
+5,G244S,244,"A-C,B-D",0,,0,29,deleterious (0.0),probably damaging (0.988),large_scale_study,,"Neoplasms, NOS"
+5,N253Y,253,"A-C,B-D",0,,0,80,deleterious - low confidence (0.0),probably damaging (1.0),large_scale_study,,
+5,N316D,316,"A-C,B-D",0,,-1,-3,deleterious - low confidence (0.02),possibly damaging (0.904),large_scale_study,,
+5,E318G,318,"A-C,B-D",0,,1,-78,deleterious - low confidence (0.0),probably damaging (0.987),large_scale_study,,
+5,G319S,319,A-C,0,,0,29,deleterious - low confidence (0.0),probably damaging (0.995),large_scale_study,,
+5,D324G,324,"A-C,B-D",0,,1,-51,deleterious - low confidence (0.0),probably damaging (0.936),large_scale_study,,
+5,E343K,343,"A-C,B-D",0,,2,30,deleterious - low confidence (0.0),probably damaging (0.975),large_scale_study,,
+5,E343Q,343,"A-C,B-D",0,,1,5,deleterious - low confidence (0.0),probably damaging (0.987),large_scale_study,,
+5,C360G,360,"A-C,B-D",0,,0,-48,deleterious - low confidence (0.0),probably damaging (1.0),large_scale_study,,
+5,V391A,391,"A-C,B-D",0,,0,-51,deleterious - low confidence (0.0),probably damaging (1.0),large_scale_study,,
+5,D397E,397,"A-C,B-D",0,,0,27,deleterious - low confidence (0.01),possibly damaging (0.783),large_scale_study,,
+5,G398E,398,"A-C,B-D",0,,-1,78,deleterious - low confidence (0.0),probably damaging (0.976),large_scale_study,,
+5,N412K,412,A-C,0,,1,54,tolerated - low confidence (0.17),benign (0.003),large_scale_study,,
+5,F413L,413,"A-C,B-D",0,,0,-23,deleterious - low confidence (0.0),benign (0.371),large_scale_study,,
+5,A425D,425,"A-C,B-D",0,,-1,22,deleterious - low confidence (0.0),possibly damaging (0.86),large_scale_study,,
+5,A425S,425,"A-C,B-D",0,,0,0,tolerated - low confidence (0.06),benign (0.179),large_scale_study,,
+5,A425T,425,"A-C,B-D",0,,0,28,deleterious - low confidence (0.03),possibly damaging (0.611),large_scale_study,,
+5,A425V,425,"A-C,B-D",0,,0,51,deleterious - low confidence (0.0),benign (0.062),large_scale_study,,
+5,E429D,429,"A-C,B-D",0,,0,-27,deleterious - low confidence (0.0),probably damaging (1.0),large_scale_study,,
+5,E429K,429,"A-C,B-D",0,,2,30,deleterious - low confidence (0.0),probably damaging (1.0),large_scale_study,,
+5,A430T,430,"A-C,B-D",0,,0,28,deleterious - low confidence (0.02),possibly damaging (0.908),large_scale_study,,
+5,A430V,430,"A-C,B-D",0,,0,51,deleterious - low confidence (0.0),probably damaging (0.955),large_scale_study,,
+5,V432A,432,"A-C,B-D",0,,0,-51,deleterious - low confidence (0.03),benign (0.27),large_scale_study,,
+5,L437V,437,"A-C,B-D",0,,0,-27,tolerated - low confidence (0.14),benign (0.069),large_scale_study,,
+5,A444G,444,"A-B,A-C,B-D,C-D",0,,0,-28,tolerated - low confidence (0.36),benign (0.0),large_scale_study,,
+5,A456T,456,"A-B,C-D",0,,0,28,deleterious - low confidence (0.0),benign (0.19),large_scale_study,,
+5,A459T,459,"A-B,C-D",0,,0,28,deleterious (0.04),benign (0.167),large_scale_study,,Adenomas and Adenocarcinomas
+5,A463S,463,"A-B,C-D",0,,0,0,tolerated - low confidence (1.0),benign (0.0),large_scale_study,,
+5,A463T,463,"A-B,C-D",0,,0,28,deleterious - low confidence (0.01),benign (0.062),large_scale_study,,
+5,A468S,468,"A-B,C-D",0,,0,0,tolerated - low confidence (0.17),benign (0.072),large_scale_study,,
+5,V554A,554,"A-B,C-D",0,,0,-51,deleterious - low confidence (0.01),possibly damaging (0.857),large_scale_study,,
+5,G557S,557,C-D,0,,0,29,deleterious - low confidence (0.0),probably damaging (0.997),large_scale_study,,
+5,T565S,565,"A-B,C-D",0,,0,-27,deleterious - low confidence (0.01),probably damaging (1.0),large_scale_study,,
