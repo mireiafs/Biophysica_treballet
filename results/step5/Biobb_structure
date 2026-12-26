@@ -1,27 +1,12 @@
-check_structure \
-    -i 2vgb_fixed.pdb \
-    -o R385W.pdb \
-    mutateside --mut A:ARG385TRP
+check_structure -i 2vgb_fixed.pdb -o R385W_tetramer.pdb mutateside --mut A:ARG385TRP,B:ARG385TRP,C:ARG385TRP,D:ARG385TRP
 
-check_structure \
-    -i 2vgb_fixed.pdb \
-    -o K348N.pdb \
-    mutateside --mut A:LYS348ASN
+check_structure -i 2vgb_fixed.pdb -o K348N_tetramer.pdb mutateside --mut A:LYS348ASN,B:LYS348ASN,C:LYS348ASN,D:LYS348ASN
 
-check_structure \
-    -i 2vgb_fixed.pdb \
-    -o E427A.pdb \
-    mutateside --mut A:GLU427ALA
+check_structure -i 2vgb_fixed.pdb -o E427A_tetramer.pdb mutateside --mut A:GLU427ALA,B:GLU427ALA,C:GLU427ALA,D:GLU427ALA
 
-check_structure \
-    -i 2vgb_fixed.pdb \
-    -o E427D.pdb \
-    mutateside --mut A:GLU427ASP
+check_structure -i 2vgb_fixed.pdb -o E427D_tetramer.pdb mutateside --mut A:GLU427ASP,B:GLU427ASP,C:GLU427ASP,D:GLU427ASP
 
-check_structure \
-    -i 2vgb_fixed.pdb \
-    -o N566K.pdb \
-    mutateside --mut A:ASN566LYS
+check_structure -i 2vgb_fixed.pdb -o N566K_tetramer.pdb mutateside --mut A:ASN566LYS,B:ASN566LYS,C:ASN566LYS,D:ASN566LYS
 ================================================================================
 =                   BioBB structure checking utility v3.16.4                   =
 =            P. Andrio, A. Hospital, G. Bayarri, J.L. Gelpi 2018-26            =
@@ -42,10 +27,58 @@ Structure 2vgb_fixed.pdb loaded
  Num. ligands or modified residues:  0
  Num. water mol.:  0
  Num. atoms:  15668
-Running mutateside. Options: --mut A:ARG385TRP
+Running mutateside. Options: --mut A:ARG385TRP,B:ARG385TRP,C:ARG385TRP,D:ARG385TRP
 Mutations to perform
 A:ARG385TRP
+B:ARG385TRP
+C:ARG385TRP
+D:ARG385TRP
 Replacing ARG A385 into TRP
+  Deleting CD
+  Deleting NE
+  Deleting CZ
+  Deleting NH1
+  Deleting NH2
+  Adding new atom CD1
+  Adding new atom NE1
+  Adding new atom CE2
+  Adding new atom CZ2
+  Adding new atom CH2
+  Adding new atom CZ3
+  Adding new atom CE3
+  Adding new atom CD2
+
+Replacing ARG B385 into TRP
+  Deleting CD
+  Deleting NE
+  Deleting CZ
+  Deleting NH1
+  Deleting NH2
+  Adding new atom CD1
+  Adding new atom NE1
+  Adding new atom CE2
+  Adding new atom CZ2
+  Adding new atom CH2
+  Adding new atom CZ3
+  Adding new atom CE3
+  Adding new atom CD2
+
+Replacing ARG C385 into TRP
+  Deleting CD
+  Deleting NE
+  Deleting CZ
+  Deleting NH1
+  Deleting NH2
+  Adding new atom CD1
+  Adding new atom NE1
+  Adding new atom CE2
+  Adding new atom CZ2
+  Adding new atom CH2
+  Adding new atom CZ3
+  Adding new atom CE3
+  Adding new atom CD2
+
+Replacing ARG D385 into TRP
   Deleting CD
   Deleting NE
   Deleting CZ
@@ -62,12 +95,22 @@ Replacing ARG A385 into TRP
 
 Checking for steric clashes
 No Severe Steric clashes/covalent bonds detected
-2 Apolar steric clashes detected
+9 Apolar steric clashes detected
+ GLY A338.CA  TRP C385.NE1    2.572 A
+ GLN A372.OE1 TRP C385.CE3    2.578 A
  TRP A385.NE1 GLY C338.CA     2.720 A
  TRP A385.CE3 GLN C372.OE1    2.713 A
+ ASP B221.OD1 TRP D385.CZ2    2.865 A
+ GLY B338.CA  TRP D385.NE1    2.622 A
+ GLN B372.OE1 TRP D385.CE3    2.801 A
+ TRP B385.NE1 GLY D338.CA     2.693 A
+ TRP B385.CD2 GLN D372.OE1    2.863 A
 No Polar contacts (acceptors) detected
-1 Polar contacts (donors) detected
+4 Polar contacts (donors) detected
+ GLY A338.N   TRP C385.NE1    2.799 A
  TRP A385.NE1 GLY C338.N      2.917 A
+ GLY B338.N   TRP D385.NE1    2.892 A
+ TRP B385.NE1 GLY D338.N      3.067 A
 No Positively charged contacts detected
 No Negatively charged contacts detected
 Final Num. models: 1
@@ -78,8 +121,8 @@ Final Num. residues with H atoms: 0
 Final Num. HETATM residues:  0
 Final Num. ligands or modified residues:  0
 Final Num. water mol.:  0
-Final Num. atoms:  15671
-Structure saved on R385W.pdb
+Final Num. atoms:  15680
+Structure saved on R385W_tetramer.pdb
 ================================================================================
 =                   BioBB structure checking utility v3.16.4                   =
 =            P. Andrio, A. Hospital, G. Bayarri, J.L. Gelpi 2018-26            =
@@ -100,10 +143,34 @@ Structure 2vgb_fixed.pdb loaded
  Num. ligands or modified residues:  0
  Num. water mol.:  0
  Num. atoms:  15668
-Running mutateside. Options: --mut A:LYS348ASN
+Running mutateside. Options: --mut A:LYS348ASN,B:LYS348ASN,C:LYS348ASN,D:LYS348ASN
 Mutations to perform
 A:LYS348ASN
+B:LYS348ASN
+C:LYS348ASN
+D:LYS348ASN
 Replacing LYS A348 into ASN
+  Deleting CD
+  Deleting CE
+  Deleting NZ
+  Adding new atom OD1
+  Adding new atom ND2
+
+Replacing LYS B348 into ASN
+  Deleting CD
+  Deleting CE
+  Deleting NZ
+  Adding new atom OD1
+  Adding new atom ND2
+
+Replacing LYS C348 into ASN
+  Deleting CD
+  Deleting CE
+  Deleting NZ
+  Adding new atom OD1
+  Adding new atom ND2
+
+Replacing LYS D348 into ASN
   Deleting CD
   Deleting CE
   Deleting NZ
@@ -114,8 +181,9 @@ Checking for steric clashes
 No Severe Steric clashes/covalent bonds detected
 1 Apolar steric clashes detected
  ASN A348.OD1 GLU C427.CD     2.625 A
-1 Polar contacts (acceptors) detected
+2 Polar contacts (acceptors) detected
  ASN A348.OD1 GLU C427.OE2    2.753 A
+ ASN B348.OD1 GLU D427.OE2    3.056 A
 No Polar contacts (donors) detected
 No Positively charged contacts detected
 No Negatively charged contacts detected
@@ -127,8 +195,8 @@ Final Num. residues with H atoms: 0
 Final Num. HETATM residues:  0
 Final Num. ligands or modified residues:  0
 Final Num. water mol.:  0
-Final Num. atoms:  15667
-Structure saved on K348N.pdb
+Final Num. atoms:  15664
+Structure saved on K348N_tetramer.pdb
 ================================================================================
 =                   BioBB structure checking utility v3.16.4                   =
 =            P. Andrio, A. Hospital, G. Bayarri, J.L. Gelpi 2018-26            =
@@ -149,10 +217,31 @@ Structure 2vgb_fixed.pdb loaded
  Num. ligands or modified residues:  0
  Num. water mol.:  0
  Num. atoms:  15668
-Running mutateside. Options: --mut A:GLU427ALA
+Running mutateside. Options: --mut A:GLU427ALA,B:GLU427ALA,C:GLU427ALA,D:GLU427ALA
 Mutations to perform
 A:GLU427ALA
+B:GLU427ALA
+C:GLU427ALA
+D:GLU427ALA
 Replacing GLU A427 into ALA
+  Deleting CG
+  Deleting CD
+  Deleting OE1
+  Deleting OE2
+
+Replacing GLU B427 into ALA
+  Deleting CG
+  Deleting CD
+  Deleting OE1
+  Deleting OE2
+
+Replacing GLU C427 into ALA
+  Deleting CG
+  Deleting CD
+  Deleting OE1
+  Deleting OE2
+
+Replacing GLU D427 into ALA
   Deleting CG
   Deleting CD
   Deleting OE1
@@ -173,8 +262,8 @@ Final Num. residues with H atoms: 0
 Final Num. HETATM residues:  0
 Final Num. ligands or modified residues:  0
 Final Num. water mol.:  0
-Final Num. atoms:  15664
-Structure saved on E427A.pdb
+Final Num. atoms:  15652
+Structure saved on E427A_tetramer.pdb
 ================================================================================
 =                   BioBB structure checking utility v3.16.4                   =
 =            P. Andrio, A. Hospital, G. Bayarri, J.L. Gelpi 2018-26            =
@@ -195,10 +284,34 @@ Structure 2vgb_fixed.pdb loaded
  Num. ligands or modified residues:  0
  Num. water mol.:  0
  Num. atoms:  15668
-Running mutateside. Options: --mut A:GLU427ASP
+Running mutateside. Options: --mut A:GLU427ASP,B:GLU427ASP,C:GLU427ASP,D:GLU427ASP
 Mutations to perform
 A:GLU427ASP
+B:GLU427ASP
+C:GLU427ASP
+D:GLU427ASP
 Replacing GLU A427 into ASP
+  Deleting CD
+  Deleting OE1
+  Deleting OE2
+  Adding new atom OD1
+  Adding new atom OD2
+
+Replacing GLU B427 into ASP
+  Deleting CD
+  Deleting OE1
+  Deleting OE2
+  Adding new atom OD1
+  Adding new atom OD2
+
+Replacing GLU C427 into ASP
+  Deleting CD
+  Deleting OE1
+  Deleting OE2
+  Adding new atom OD1
+  Adding new atom OD2
+
+Replacing GLU D427 into ASP
   Deleting CD
   Deleting OE1
   Deleting OE2
@@ -208,8 +321,11 @@ Replacing GLU A427 into ASP
 Checking for steric clashes
 No Severe Steric clashes/covalent bonds detected
 No Apolar steric clashes detected
-1 Polar contacts (acceptors) detected
+4 Polar contacts (acceptors) detected
  ALA A423.O   ASP A427.OD1    2.324 A
+ ALA B423.O   ASP B427.OD1    2.396 A
+ ALA C423.O   ASP C427.OD1    2.403 A
+ ALA D423.O   ASP D427.OD1    2.404 A
 No Polar contacts (donors) detected
 No Positively charged contacts detected
 No Negatively charged contacts detected
@@ -221,8 +337,8 @@ Final Num. residues with H atoms: 0
 Final Num. HETATM residues:  0
 Final Num. ligands or modified residues:  0
 Final Num. water mol.:  0
-Final Num. atoms:  15667
-Structure saved on E427D.pdb
+Final Num. atoms:  15664
+Structure saved on E427D_tetramer.pdb
 ================================================================================
 =                   BioBB structure checking utility v3.16.4                   =
 =            P. Andrio, A. Hospital, G. Bayarri, J.L. Gelpi 2018-26            =
@@ -243,10 +359,34 @@ Structure 2vgb_fixed.pdb loaded
  Num. ligands or modified residues:  0
  Num. water mol.:  0
  Num. atoms:  15668
-Running mutateside. Options: --mut A:ASN566LYS
+Running mutateside. Options: --mut A:ASN566LYS,B:ASN566LYS,C:ASN566LYS,D:ASN566LYS
 Mutations to perform
 A:ASN566LYS
+B:ASN566LYS
+C:ASN566LYS
+D:ASN566LYS
 Replacing ASN A566 into LYS
+  Deleting OD1
+  Deleting ND2
+  Adding new atom CD
+  Adding new atom CE
+  Adding new atom NZ
+
+Replacing ASN B566 into LYS
+  Deleting OD1
+  Deleting ND2
+  Adding new atom CD
+  Adding new atom CE
+  Adding new atom NZ
+
+Replacing ASN C566 into LYS
+  Deleting OD1
+  Deleting ND2
+  Adding new atom CD
+  Adding new atom CE
+  Adding new atom NZ
+
+Replacing ASN D566 into LYS
   Deleting OD1
   Deleting ND2
   Adding new atom CD
@@ -255,8 +395,11 @@ Replacing ASN A566 into LYS
 
 Checking for steric clashes
 No Severe Steric clashes/covalent bonds detected
-1 Apolar steric clashes detected
+4 Apolar steric clashes detected
  TRP A558.CD1 LYS A566.CE     2.817 A
+ TRP B558.CD1 LYS B566.CE     2.753 A
+ TRP C558.CD1 LYS C566.CE     2.825 A
+ TRP D558.CD1 LYS D566.CE     2.878 A
 No Polar contacts (acceptors) detected
 No Polar contacts (donors) detected
 No Positively charged contacts detected
@@ -269,6 +412,5 @@ Final Num. residues with H atoms: 0
 Final Num. HETATM residues:  0
 Final Num. ligands or modified residues:  0
 Final Num. water mol.:  0
-Final Num. atoms:  15669
-Structure saved on N566K.pdb
-
+Final Num. atoms:  15672
+Structure saved on N566K_tetramer.pdb
