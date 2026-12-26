@@ -1,1 +1,274 @@
+check_structure \
+    -i 2vgb_fixed.pdb \
+    -o R385W.pdb \
+    mutateside --mut A:ARG385TRP
+
+check_structure \
+    -i 2vgb_fixed.pdb \
+    -o K348N.pdb \
+    mutateside --mut A:LYS348ASN
+
+check_structure \
+    -i 2vgb_fixed.pdb \
+    -o E427A.pdb \
+    mutateside --mut A:GLU427ALA
+
+check_structure \
+    -i 2vgb_fixed.pdb \
+    -o E427D.pdb \
+    mutateside --mut A:GLU427ASP
+
+check_structure \
+    -i 2vgb_fixed.pdb \
+    -o N566K.pdb \
+    mutateside --mut A:ASN566LYS
+================================================================================
+=                   BioBB structure checking utility v3.16.4                   =
+=            P. Andrio, A. Hospital, G. Bayarri, J.L. Gelpi 2018-26            =
+================================================================================
+
+Warning: sequence features may not be available, use --sequence for  external fasta input
+Structure 2vgb_fixed.pdb loaded
+ Entry id:
+ Title:
+ Experimental method: unknown
+
+ Num. models: 1
+ Num. chains: 4 (A: Protein, B: Protein, C: Protein, D: Protein)
+ Num. residues:  2076
+ Num. residues with ins. codes:  0
+ Num. residues with H atoms: 0
+ Num. HETATM residues:  0
+ Num. ligands or modified residues:  0
+ Num. water mol.:  0
+ Num. atoms:  15668
+Running mutateside. Options: --mut A:ARG385TRP
+Mutations to perform
+A:ARG385TRP
+Replacing ARG A385 into TRP
+  Deleting CD
+  Deleting NE
+  Deleting CZ
+  Deleting NH1
+  Deleting NH2
+  Adding new atom CD1
+  Adding new atom NE1
+  Adding new atom CE2
+  Adding new atom CZ2
+  Adding new atom CH2
+  Adding new atom CZ3
+  Adding new atom CE3
+  Adding new atom CD2
+
+Checking for steric clashes
+No Severe Steric clashes/covalent bonds detected
+2 Apolar steric clashes detected
+ TRP A385.NE1 GLY C338.CA     2.720 A
+ TRP A385.CE3 GLN C372.OE1    2.713 A
+No Polar contacts (acceptors) detected
+1 Polar contacts (donors) detected
+ TRP A385.NE1 GLY C338.N      2.917 A
+No Positively charged contacts detected
+No Negatively charged contacts detected
+Final Num. models: 1
+Final Num. chains: 4 (A: Protein, B: Protein, C: Protein, D: Protein)
+Final Num. residues:  2076
+Final Num. residues with ins. codes:  0
+Final Num. residues with H atoms: 0
+Final Num. HETATM residues:  0
+Final Num. ligands or modified residues:  0
+Final Num. water mol.:  0
+Final Num. atoms:  15671
+Structure saved on R385W.pdb
+================================================================================
+=                   BioBB structure checking utility v3.16.4                   =
+=            P. Andrio, A. Hospital, G. Bayarri, J.L. Gelpi 2018-26            =
+================================================================================
+
+Warning: sequence features may not be available, use --sequence for  external fasta input
+Structure 2vgb_fixed.pdb loaded
+ Entry id:
+ Title:
+ Experimental method: unknown
+
+ Num. models: 1
+ Num. chains: 4 (A: Protein, B: Protein, C: Protein, D: Protein)
+ Num. residues:  2076
+ Num. residues with ins. codes:  0
+ Num. residues with H atoms: 0
+ Num. HETATM residues:  0
+ Num. ligands or modified residues:  0
+ Num. water mol.:  0
+ Num. atoms:  15668
+Running mutateside. Options: --mut A:LYS348ASN
+Mutations to perform
+A:LYS348ASN
+Replacing LYS A348 into ASN
+  Deleting CD
+  Deleting CE
+  Deleting NZ
+  Adding new atom OD1
+  Adding new atom ND2
+
+Checking for steric clashes
+No Severe Steric clashes/covalent bonds detected
+1 Apolar steric clashes detected
+ ASN A348.OD1 GLU C427.CD     2.625 A
+1 Polar contacts (acceptors) detected
+ ASN A348.OD1 GLU C427.OE2    2.753 A
+No Polar contacts (donors) detected
+No Positively charged contacts detected
+No Negatively charged contacts detected
+Final Num. models: 1
+Final Num. chains: 4 (A: Protein, B: Protein, C: Protein, D: Protein)
+Final Num. residues:  2076
+Final Num. residues with ins. codes:  0
+Final Num. residues with H atoms: 0
+Final Num. HETATM residues:  0
+Final Num. ligands or modified residues:  0
+Final Num. water mol.:  0
+Final Num. atoms:  15667
+Structure saved on K348N.pdb
+================================================================================
+=                   BioBB structure checking utility v3.16.4                   =
+=            P. Andrio, A. Hospital, G. Bayarri, J.L. Gelpi 2018-26            =
+================================================================================
+
+Warning: sequence features may not be available, use --sequence for  external fasta input
+Structure 2vgb_fixed.pdb loaded
+ Entry id:
+ Title:
+ Experimental method: unknown
+
+ Num. models: 1
+ Num. chains: 4 (A: Protein, B: Protein, C: Protein, D: Protein)
+ Num. residues:  2076
+ Num. residues with ins. codes:  0
+ Num. residues with H atoms: 0
+ Num. HETATM residues:  0
+ Num. ligands or modified residues:  0
+ Num. water mol.:  0
+ Num. atoms:  15668
+Running mutateside. Options: --mut A:GLU427ALA
+Mutations to perform
+A:GLU427ALA
+Replacing GLU A427 into ALA
+  Deleting CG
+  Deleting CD
+  Deleting OE1
+  Deleting OE2
+
+Checking for steric clashes
+No Severe Steric clashes/covalent bonds detected
+No Apolar steric clashes detected
+No Polar contacts (acceptors) detected
+No Polar contacts (donors) detected
+No Positively charged contacts detected
+No Negatively charged contacts detected
+Final Num. models: 1
+Final Num. chains: 4 (A: Protein, B: Protein, C: Protein, D: Protein)
+Final Num. residues:  2076
+Final Num. residues with ins. codes:  0
+Final Num. residues with H atoms: 0
+Final Num. HETATM residues:  0
+Final Num. ligands or modified residues:  0
+Final Num. water mol.:  0
+Final Num. atoms:  15664
+Structure saved on E427A.pdb
+================================================================================
+=                   BioBB structure checking utility v3.16.4                   =
+=            P. Andrio, A. Hospital, G. Bayarri, J.L. Gelpi 2018-26            =
+================================================================================
+
+Warning: sequence features may not be available, use --sequence for  external fasta input
+Structure 2vgb_fixed.pdb loaded
+ Entry id:
+ Title:
+ Experimental method: unknown
+
+ Num. models: 1
+ Num. chains: 4 (A: Protein, B: Protein, C: Protein, D: Protein)
+ Num. residues:  2076
+ Num. residues with ins. codes:  0
+ Num. residues with H atoms: 0
+ Num. HETATM residues:  0
+ Num. ligands or modified residues:  0
+ Num. water mol.:  0
+ Num. atoms:  15668
+Running mutateside. Options: --mut A:GLU427ASP
+Mutations to perform
+A:GLU427ASP
+Replacing GLU A427 into ASP
+  Deleting CD
+  Deleting OE1
+  Deleting OE2
+  Adding new atom OD1
+  Adding new atom OD2
+
+Checking for steric clashes
+No Severe Steric clashes/covalent bonds detected
+No Apolar steric clashes detected
+1 Polar contacts (acceptors) detected
+ ALA A423.O   ASP A427.OD1    2.324 A
+No Polar contacts (donors) detected
+No Positively charged contacts detected
+No Negatively charged contacts detected
+Final Num. models: 1
+Final Num. chains: 4 (A: Protein, B: Protein, C: Protein, D: Protein)
+Final Num. residues:  2076
+Final Num. residues with ins. codes:  0
+Final Num. residues with H atoms: 0
+Final Num. HETATM residues:  0
+Final Num. ligands or modified residues:  0
+Final Num. water mol.:  0
+Final Num. atoms:  15667
+Structure saved on E427D.pdb
+================================================================================
+=                   BioBB structure checking utility v3.16.4                   =
+=            P. Andrio, A. Hospital, G. Bayarri, J.L. Gelpi 2018-26            =
+================================================================================
+
+Warning: sequence features may not be available, use --sequence for  external fasta input
+Structure 2vgb_fixed.pdb loaded
+ Entry id:
+ Title:
+ Experimental method: unknown
+
+ Num. models: 1
+ Num. chains: 4 (A: Protein, B: Protein, C: Protein, D: Protein)
+ Num. residues:  2076
+ Num. residues with ins. codes:  0
+ Num. residues with H atoms: 0
+ Num. HETATM residues:  0
+ Num. ligands or modified residues:  0
+ Num. water mol.:  0
+ Num. atoms:  15668
+Running mutateside. Options: --mut A:ASN566LYS
+Mutations to perform
+A:ASN566LYS
+Replacing ASN A566 into LYS
+  Deleting OD1
+  Deleting ND2
+  Adding new atom CD
+  Adding new atom CE
+  Adding new atom NZ
+
+Checking for steric clashes
+No Severe Steric clashes/covalent bonds detected
+1 Apolar steric clashes detected
+ TRP A558.CD1 LYS A566.CE     2.817 A
+No Polar contacts (acceptors) detected
+No Polar contacts (donors) detected
+No Positively charged contacts detected
+No Negatively charged contacts detected
+Final Num. models: 1
+Final Num. chains: 4 (A: Protein, B: Protein, C: Protein, D: Protein)
+Final Num. residues:  2076
+Final Num. residues with ins. codes:  0
+Final Num. residues with H atoms: 0
+Final Num. HETATM residues:  0
+Final Num. ligands or modified residues:  0
+Final Num. water mol.:  0
+Final Num. atoms:  15669
+Structure saved on N566K.pdb
 
