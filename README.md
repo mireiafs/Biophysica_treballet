@@ -59,3 +59,16 @@ python3 interaction_en.py ../structures/6m0j_fixed.pdbqt 7.5 \
         ../results/validation_6m0j/test_6m0j_75 \
         --vdw ../data/vdwprm_CMIP --naccess $NACCESS --ala-scan
 ```
+
+## Repeat for FoldX
+### Step 1
+```bash
+./foldx_1_20270131.exe --command=RepairPDB --pdb=2vgb_nocap.pdb
+```
+### Step 2
+```bash
+for p in A,B A,C B,D C,D; do
+  ./foldx_1_20270131.exe --command=AnalyseComplex --pdb=2vgb_nocap_Repair.pdb \
+        --analyseComplexChains=$p --output-file=WT_${p/,/}
+done
+```
