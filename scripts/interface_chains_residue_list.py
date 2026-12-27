@@ -4,21 +4,15 @@ import argparse
 from itertools import combinations
 
 
-def residue_label(residue):
-    '''Short identifier of a residue, e.g. A:LYS421'''
-    return f'{residue.get_parent().id}:{residue.resname}{residue.id[1]}'
-
-
 def get_interface(model, cutoff):
-    chains = {chain.id: chain for chain in model}
-
     # Extract atoms from each chain
     atoms = {chain.id: list(chain.get_atoms()) for chain in model}
 
     # Iterate through all possible chain combinations and search for nearby
     # atoms of one chain from the other chain below the cutoff
+    # Count the number of contacts also for informative reasons and save minimum contact distance also
     interface = {}
-    for chain1, chain2 in combinations(sorted(chains.keys()), 2):
+    for chain1, chain2 in combinations(sorted(atoms.keys()), 2):
         ns = NeighborSearch(atoms[chain2])
         residues1 = set()
         residues2 = set()
@@ -47,9 +41,11 @@ def get_interface(model, cutoff):
 
 
 def chain_union(interface):
-    '''Residues of each chain belonging to any interface'''
     union = {}
+    # Go through all pair of residues and combine all equal chain residues into one 
     for pair_data in interface.values():
+        # For each chains combination, create an empty set for the chain if not yet 
+        # in union dictionary and update it with the corresponding residues
         for chain_id, residues in pair_data['residues'].items():
             union.setdefault(chain_id, set()).update(residues)
     return {k: sorted(v, key=lambda r: r.id[1]) for k, v in union.items()}
@@ -75,6 +71,7 @@ def main():
     chains = {chain.id: chain for chain in model}
     n_chains = len(chains)
 
+    # Get interface residues for each chains combination and each chain
     interface = get_interface(model, cutoff)
     interface_residues = chain_union(interface)
 
@@ -82,7 +79,7 @@ def main():
         out.write(f'Resulting interface list for residues with atoms distanced below {cutoff} A:\n')
         out.write(f'Total chains found: {n_chains}\n')
 
-        # Interfaces found, pair by pair
+        # Write interfaces residues found, pair by pair
         for (chain1, chain2), data in sorted(interface.items()):
             n1 = len(data['residues'][chain1])
             n2 = len(data['residues'][chain2])
@@ -94,7 +91,7 @@ def main():
                     f'{r.resname}{r.id[1]}' for r in data['residues'][chain_id])
                 out.write(f'  Chain {chain_id}: {residue_list}\n')
 
-        # Residues of each chain, all partners together
+        # Write interface residues of each chain, all together
         for chain in chains:
             out.write(f'\nChain {chain} interface residues list:\n')
             out.write('--------------------------------\n')
