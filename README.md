@@ -26,7 +26,7 @@ python3 prepare_pdbqt.py ../structures/2vgb_nocap.pdb ../structures/2vgb_fixed.p
 ```bash
 python3 interaction_en.py ../structures/2vgb_fixed.pdbqt 7.5 \
         ../results/step2/results_7.5 \
-        --vdw ../data/vdwprm_AD --naccess $NACCESS --ala-scan --clash-cutoff 1.6
+        --vdw ../data/vdwprm_AD --naccess $NACCESS --ala-scan --clash-cutoff 2.0
 ```
 ### Step 5 — Variants
 
@@ -34,8 +34,23 @@ python3 interaction_en.py ../structures/2vgb_fixed.pdbqt 7.5 \
 python3 interface_variants.py ../data/P30613.json ../results/step2/interface_7.5.txt ../structure/2vgb_nocap.pdb ../results/step5/interface_variants.csv
 head -n5 ../results/step5/interface_variants.csv > ../results/step5/top5_variants.csv
 ```
-
-
+#### Generate mutations for all top 5 variants
+```bash
+check_structure -i ../strucuture/2vgb_nocap.pdb -o E427A_tetramer.pdb mutateside --mut A:GLU427ALA,B:GLU427ALA,C:GLU427ALA,D:GLU427ALA
+#repeat for other 4 variants
+```
+#### Generate pdbqt file for all top 5 variants and calculate interaction energy
+```bash
+python3 prepare_pdbqt.py E427A_tetramer.pdb E427A_tetramer.pdbqt
+python3 interaction_en.py E427A_tetramer.pdbqt 7.5 \
+        E427A_7.5 \
+        --vdw ../data/vdwprm_AD --naccess $NACCESS --clash-cutoff 2.0
+#repeat for other 4 variants
+```
+#### Compare the interaction energy of the mutations to the Wild Type
+```bash
+python3 compare_variants.py results_7.5.txt E427A_7.5.txt E427D_7.5.txt K348N_7.5.txt N566K_7.5.txt R385W_7.5.txt
+```
 
 ### Validation on 6m0j
 
