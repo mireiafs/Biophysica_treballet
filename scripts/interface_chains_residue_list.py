@@ -1,3 +1,10 @@
+'''
+The program defines the interface residues from each chain, both in pairs of contact and chain individually grouped
+
+Usage:
+    python3 interface_chains_residue_list.py pdb_file cutoff_dist output_file
+'''
+
 from Bio.PDB import NeighborSearch
 from Bio.PDB import PDBParser
 import argparse
