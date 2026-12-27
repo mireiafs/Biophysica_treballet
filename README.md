@@ -28,6 +28,14 @@ python3 interaction_en.py ../structures/2vgb_fixed.pdbqt 7.5 \
         ../results/step2/results_7.5 \
         --vdw ../data/vdwprm_AD --naccess $NACCESS --ala-scan --clash-cutoff 1.6
 ```
+### Step 5 — Variants
+
+```bash
+python3 interface_variants.py ../data/P30613.json ../results/step2/interface_7.5.txt ../structure/2vgb_nocap.pdb ../results/step5/interface_variants.csv
+head -n5 ../results/step5/interface_variants.csv > ../results/step5/top5_variants.csv
+```
+
+
 
 ### Validation on 6m0j
 
