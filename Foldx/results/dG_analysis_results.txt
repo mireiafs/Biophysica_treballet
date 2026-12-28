@@ -1,0 +1,432 @@
+for p in A,B A,C B,D C,D; do
+  ./foldx_1_20270131.exe --command=AnalyseComplex --pdb=2vgb_nocap_Repair.pdb \
+        --analyseComplexChains=$p --output-file=WT_${p/,/}
+done
+   ********************************************
+   ***                                      ***
+   ***             FoldX 5.1 (c)            ***
+   ***                                      ***
+   ***     code by the FoldX Consortium     ***
+   ***                                      ***
+   ***     Jesper Borg, Frederic Rousseau   ***
+   ***    Joost Schymkowitz, Luis Serrano   ***
+   ***    Peter Vanhee, Erik Verschueren    ***
+   ***     Lies Baeten, Javier Delgado      ***
+   ***       and Francois Stricher          ***
+   *** and any other of the 9! permutations ***
+   ***   based on an original concept by    ***
+   ***   Raphael Guerois and Luis Serrano   ***
+   ********************************************
+
+ *** THIS IS AN IMPORTANT MESSAGE:
+ >> External parametrized molecules were detected...
+ >> Final energetic values will depend of the correct parametrization of this molecules.
+
+
+Start FoldX AnalyseComplex >>>
+
+1 models read: 2vgb_nocap_Repair.pdb
+RUNNING COMPLEX ANALYSIS
+./2vgb_nocap_Repair.pdb
+
+BackHbond       =               -1662.53
+SideHbond       =               -796.38
+Energy_VdW      =               -2488.59
+Electro         =               -147.50
+Energy_SolvP    =               3405.36
+Energy_SolvH    =               -3269.32
+Energy_vdwclash =               128.42
+energy_torsion  =               94.17
+backbone_vdwclash=              1660.70
+Entropy_sidec   =               1316.68
+Entropy_mainc   =               3267.31
+water bonds     =               0.00
+helix dipole    =               -9.85
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               -6.09
+partial covalent interactions = 0.00
+Energy_Ionisation =             7.44
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          =                                  -160.87
+
+Group 0 is composed of chains : A(0)
+Group 1 is composed of chains : B(1)
+Total
+
+BackHbond       =               -803.94
+SideHbond       =               -367.64
+Energy_VdW      =               -1184.70
+Electro         =               -65.52
+Energy_SolvP    =               1624.92
+Energy_SolvH    =               -1552.84
+Energy_vdwclash =               58.64
+energy_torsion  =               44.43
+backbone_vdwclash=              806.06
+Entropy_sidec   =               622.13
+Entropy_mainc   =               1630.00
+water bonds     =               0.00
+helix dipole    =               -4.39
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               -0.64
+partial covalent interactions = 0.00
+Energy_Ionisation =             3.59
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          =                                  4.05
+
+interaction between A and B
+
+BackHbond       =               -14.09
+SideHbond       =               -22.65
+Energy_VdW      =               -26.52
+Electro         =               -5.58
+Energy_SolvP    =               33.64
+Energy_SolvH    =               -35.92
+Energy_vdwclash =               2.19
+energy_torsion  =               0.33
+backbone_vdwclash=              6.56
+Entropy_sidec   =               24.19
+Entropy_mainc   =               5.34
+water bonds     =               0.00
+helix dipole    =               -0.04
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               -0.64
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               2.38
+-----------------------------------------------------------
+Total          =                                  -39.76
+
+Complex Analysis of ./2vgb_nocap_Repair.pdb went fine
+
+Your file run OK
+End time of FoldX: Sun Dec 27 23:58:04 2026
+Total time spend: 5.28 seconds.
+   ********************************************
+   ***                                      ***
+   ***             FoldX 5.1 (c)            ***
+   ***                                      ***
+   ***     code by the FoldX Consortium     ***
+   ***                                      ***
+   ***     Jesper Borg, Frederic Rousseau   ***
+   ***    Joost Schymkowitz, Luis Serrano   ***
+   ***    Peter Vanhee, Erik Verschueren    ***
+   ***     Lies Baeten, Javier Delgado      ***
+   ***       and Francois Stricher          ***
+   *** and any other of the 9! permutations ***
+   ***   based on an original concept by    ***
+   ***   Raphael Guerois and Luis Serrano   ***
+   ********************************************
+
+ *** THIS IS AN IMPORTANT MESSAGE:
+ >> External parametrized molecules were detected...
+ >> Final energetic values will depend of the correct parametrization of this molecules.
+
+
+Start FoldX AnalyseComplex >>>
+
+1 models read: 2vgb_nocap_Repair.pdb
+RUNNING COMPLEX ANALYSIS
+./2vgb_nocap_Repair.pdb
+
+BackHbond       =               -1662.53
+SideHbond       =               -796.38
+Energy_VdW      =               -2488.59
+Electro         =               -147.50
+Energy_SolvP    =               3405.36
+Energy_SolvH    =               -3269.32
+Energy_vdwclash =               128.42
+energy_torsion  =               94.17
+backbone_vdwclash=              1660.70
+Entropy_sidec   =               1316.68
+Entropy_mainc   =               3267.31
+water bonds     =               0.00
+helix dipole    =               -9.85
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               -6.09
+partial covalent interactions = 0.00
+Energy_Ionisation =             7.44
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          =                                  -160.87
+
+Group 0 is composed of chains : A(0)
+Group 1 is composed of chains : C(2)
+Total
+
+BackHbond       =               -822.39
+SideHbond       =               -376.41
+Energy_VdW      =               -1219.15
+Electro         =               -70.14
+Energy_SolvP    =               1673.69
+Energy_SolvH    =               -1599.55
+Energy_vdwclash =               62.15
+energy_torsion  =               43.66
+backbone_vdwclash=              825.56
+Entropy_sidec   =               638.96
+Entropy_mainc   =               1628.58
+water bonds     =               0.00
+helix dipole    =               -5.16
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               -2.80
+partial covalent interactions = 0.00
+Energy_Ionisation =             3.81
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          =                                  -44.76
+
+interaction between A and C
+
+BackHbond       =               -15.47
+SideHbond       =               -28.13
+Energy_VdW      =               -53.92
+Electro         =               -10.02
+Energy_SolvP    =               67.80
+Energy_SolvH    =               -74.92
+Energy_vdwclash =               4.14
+energy_torsion  =               0.65
+backbone_vdwclash=              15.61
+Entropy_sidec   =               36.87
+Entropy_mainc   =               4.56
+water bonds     =               0.00
+helix dipole    =               -0.69
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               -2.80
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.06
+Entropy Complex =               2.38
+-----------------------------------------------------------
+Total          =                                  -71.86
+
+Complex Analysis of ./2vgb_nocap_Repair.pdb went fine
+
+Your file run OK
+End time of FoldX: Sun Dec 27 23:58:11 2026
+Total time spend: 6.85 seconds.
+   ********************************************
+   ***                                      ***
+   ***             FoldX 5.1 (c)            ***
+   ***                                      ***
+   ***     code by the FoldX Consortium     ***
+   ***                                      ***
+   ***     Jesper Borg, Frederic Rousseau   ***
+   ***    Joost Schymkowitz, Luis Serrano   ***
+   ***    Peter Vanhee, Erik Verschueren    ***
+   ***     Lies Baeten, Javier Delgado      ***
+   ***       and Francois Stricher          ***
+   *** and any other of the 9! permutations ***
+   ***   based on an original concept by    ***
+   ***   Raphael Guerois and Luis Serrano   ***
+   ********************************************
+
+ *** THIS IS AN IMPORTANT MESSAGE:
+ >> External parametrized molecules were detected...
+ >> Final energetic values will depend of the correct parametrization of this molecules.
+
+
+Start FoldX AnalyseComplex >>>
+
+1 models read: 2vgb_nocap_Repair.pdb
+RUNNING COMPLEX ANALYSIS
+./2vgb_nocap_Repair.pdb
+
+BackHbond       =               -1662.53
+SideHbond       =               -796.38
+Energy_VdW      =               -2488.59
+Electro         =               -147.50
+Energy_SolvP    =               3405.36
+Energy_SolvH    =               -3269.32
+Energy_vdwclash =               128.42
+energy_torsion  =               94.17
+backbone_vdwclash=              1660.70
+Entropy_sidec   =               1316.68
+Entropy_mainc   =               3267.31
+water bonds     =               0.00
+helix dipole    =               -9.85
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               -6.09
+partial covalent interactions = 0.00
+Energy_Ionisation =             7.44
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          =                                  -160.87
+
+Group 0 is composed of chains : B(1)
+Group 1 is composed of chains : D(3)
+Total
+
+BackHbond       =               -814.01
+SideHbond       =               -373.48
+Energy_VdW      =               -1214.78
+Electro         =               -67.62
+Energy_SolvP    =               1661.34
+Energy_SolvH    =               -1595.83
+Energy_vdwclash =               61.77
+energy_torsion  =               49.61
+backbone_vdwclash=              823.05
+Entropy_sidec   =               629.25
+Entropy_mainc   =               1627.56
+water bonds     =               0.00
+helix dipole    =               -4.61
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               -2.84
+partial covalent interactions = 0.00
+Energy_Ionisation =             3.63
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          =                                  -40.00
+
+interaction between B and D
+
+BackHbond       =               -14.14
+SideHbond       =               -26.49
+Energy_VdW      =               -51.08
+Electro         =               -10.06
+Energy_SolvP    =               62.99
+Energy_SolvH    =               -72.01
+Energy_vdwclash =               3.21
+energy_torsion  =               0.94
+backbone_vdwclash=              15.63
+Entropy_sidec   =               32.18
+Entropy_mainc   =               2.31
+water bonds     =               0.00
+helix dipole    =               -0.20
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               -2.84
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.04
+Entropy Complex =               2.38
+-----------------------------------------------------------
+Total          =                                  -75.14
+
+Complex Analysis of ./2vgb_nocap_Repair.pdb went fine
+
+Your file run OK
+End time of FoldX: Sun Dec 27 23:58:20 2026
+Total time spend: 6.63 seconds.
+   ********************************************
+   ***                                      ***
+   ***             FoldX 5.1 (c)            ***
+   ***                                      ***
+   ***     code by the FoldX Consortium     ***
+   ***                                      ***
+   ***     Jesper Borg, Frederic Rousseau   ***
+   ***    Joost Schymkowitz, Luis Serrano   ***
+   ***    Peter Vanhee, Erik Verschueren    ***
+   ***     Lies Baeten, Javier Delgado      ***
+   ***       and Francois Stricher          ***
+   *** and any other of the 9! permutations ***
+   ***   based on an original concept by    ***
+   ***   Raphael Guerois and Luis Serrano   ***
+   ********************************************
+
+ *** THIS IS AN IMPORTANT MESSAGE:
+ >> External parametrized molecules were detected...
+ >> Final energetic values will depend of the correct parametrization of this molecules.
+
+
+Start FoldX AnalyseComplex >>>
+
+1 models read: 2vgb_nocap_Repair.pdb
+RUNNING COMPLEX ANALYSIS
+./2vgb_nocap_Repair.pdb
+
+BackHbond       =               -1662.53
+SideHbond       =               -796.38
+Energy_VdW      =               -2488.59
+Electro         =               -147.50
+Energy_SolvP    =               3405.36
+Energy_SolvH    =               -3269.32
+Energy_vdwclash =               128.42
+energy_torsion  =               94.17
+backbone_vdwclash=              1660.70
+Entropy_sidec   =               1316.68
+Entropy_mainc   =               3267.31
+water bonds     =               0.00
+helix dipole    =               -9.85
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               -6.09
+partial covalent interactions = 0.00
+Energy_Ionisation =             7.44
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          =                                  -160.87
+
+Group 0 is composed of chains : C(2)
+Group 1 is composed of chains : D(3)
+Total
+
+BackHbond       =               -828.98
+SideHbond       =               -374.12
+Energy_VdW      =               -1198.55
+Electro         =               -63.08
+Energy_SolvP    =               1649.07
+Energy_SolvH    =               -1569.10
+Energy_vdwclash =               62.43
+energy_torsion  =               48.14
+backbone_vdwclash=              823.40
+Entropy_sidec   =               625.60
+Entropy_mainc   =               1630.45
+water bonds     =               0.00
+helix dipole    =               -4.56
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               -0.70
+partial covalent interactions = 0.00
+Energy_Ionisation =             3.75
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          =                                  -19.64
+
+interaction between C and D
+
+BackHbond       =               -12.04
+SideHbond       =               -23.84
+Energy_VdW      =               -27.81
+Electro         =               -5.34
+Energy_SolvP    =               36.11
+Energy_SolvH    =               -37.56
+Energy_vdwclash =               2.31
+energy_torsion  =               0.59
+backbone_vdwclash=              5.53
+Entropy_sidec   =               24.40
+Entropy_mainc   =               5.84
+water bonds     =               0.00
+helix dipole    =               -0.03
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               -0.70
+partial covalent interactions = 0.00
+Energy_Ionisation =             -0.00
+Entropy Complex =               2.38
+-----------------------------------------------------------
+Total          =                                  -38.07
+
+Complex Analysis of ./2vgb_nocap_Repair.pdb went fine
+
+Your file run OK
+End time of FoldX: Sun Dec 27 23:58:28 2026
+Total time spend: 6.60 seconds.
