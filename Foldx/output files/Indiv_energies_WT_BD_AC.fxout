@@ -1,0 +1,11 @@
+FoldX 5.1 (2011)
+by the FoldX Consortium 
+Jesper Borg, Frederic Rousseau, Joost Schymkowitz,
+Luis Serrano and Francois Stricher
+------------------------------------------------------
+
+PDB file analysed: ./2vgb_nocap_Repair.pdb
+Output type: AnalyseComplex
+Pdb	Group	total energy	Backbone Hbond	Sidechain Hbond	Van der Waals	Electrostatics	Solvation Polar	Solvation Hydrophobic	Van der Waals clashes	entropy sidechain	entropy mainchain	sloop_entropy	mloop_entropy	cis_bond	torsional clash	backbone clash	helix dipole	water bridge	disulfide	electrostatic kon	partial covalent bonds	energy Ionisation	Entropy Complex
+./2vgb_nocap_Repair.pdb	B	25.7477	-392.952	-172.294	-578.508	-28.4403	792.404	-758.096	29.3472	298.159	812.633	0	0	0	23.4175	402.177	-1.78867	0	0	0	0	1.86575	0
+./2vgb_nocap_Repair.pdb	D	9.39342	-406.917	-174.695	-585.186	-29.1196	805.948	-765.727	29.2146	298.909	812.624	0	0	0	25.245	405.246	-2.61745	0	0	0	0	1.71504	0
