@@ -72,3 +72,19 @@ for p in A,B A,C B,D C,D; do
         --analyseComplexChains=$p --output-file=WT_${p/,/}
 done
 ```
+### Step 3
+```bash
+./foldx_1_20270131.exe --command=Pssm --pdb=2vgb_nocap_Repair.pdb --analyseComplexChains=A,B --aminoacids=A --positions=VB570a,VA570a,VA454a,KA465a,MB568a,KB465a,MA568a,VB454a,IB457a,IA457a
+mv PSSM_2vgb_nocap_Repair.txt PSSM_AB.txt
+
+./foldx_1_20270131.exe --command=Pssm --pdb=2vgb_nocap_Repair.pdb --analyseComplexChains=A,C --aminoacids=A --positions=FC350a,FA350a,KC348a,LA70a,LC70a,KA348a,RA385a,EA427a,LC351a,LA351a
+mv PSSM_2vgb_nocap_Repair.txt PSSM_AC.txt
+
+./foldx_1_20270131.exe --command=Pssm --pdb=2vgb_nocap_Repair.pdb --analyseComplexChains=B,D --aminoacids=A --positions=KD348a,KB348a,FD350a,FB350a,RD385a,LB70a,LD70a,EB427a,RB385a,ED427a
+mv PSSM_2vgb_nocap_Repair.txt PSSM_BD.txt
+
+./foldx_1_20270131.exe --command=Pssm --pdb=2vgb_nocap_Repair.pdb --analyseComplexChains=C,D --aminoacids=A --positions=KD465a,VC570a,VD570a,VD454a,MC568a,KC465a,MD568a,ID457a,VC454a,IC457a
+mv PSSM_2vgb_nocap_Repair.txt PSSM_CD.txt
+
+python3 compare_ala_foldx.py results_7.5.csv     PSSM_AB.txt PSSM_AC.txt PSSM_BD.txt PSSM_CD.txt     --out foldx_vs_rigid | tee foldx_comparison.txt
+```
