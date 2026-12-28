@@ -1,0 +1,11 @@
+FoldX 5.1 (2011)
+by the FoldX Consortium 
+Jesper Borg, Frederic Rousseau, Joost Schymkowitz,
+Luis Serrano and Francois Stricher
+------------------------------------------------------
+
+PDB file analysed: ./2vgb_nocap_Repair.pdb
+Output type: AnalyseComplex
+List of Residues at the interface: ./2vgb_nocap_Repair.pdb
+interface residues between A and B
+MA65	RA435	FA438	EA439	RA442	RA443	AA445	PA446	LA447	SA448	RA449	PA451	EA453	VA454	TA455	IA457	EA461	AA462	FA464	KA465	CA466	CA467	YA487	RA547	DA550	LA551	IA553	WA558	NA566	IA567	MA568	RA569	VA570	LA571	MB65	DB67	RB435	FB438	EB439	RB442	RB443	AB445	LB447	SB448	RB449	PB451	EB453	VB454	TB455	IB457	EB461	AB462	FB464	KB465	CB466	CB467	YB487	DB550	LB551	IB553	WB558	NB566	IB567	MB568	RB569	VB570	LB571	
