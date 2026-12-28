@@ -1,0 +1,101 @@
+Parsing FoldX files (check that the parsed rows look right):
+   [PSSM_AB.txt] parsed: "VB570 2.49959946" -> VB570 ddG=2.49959946
+   [PSSM_AB.txt] parsed: "VA570 2.29410172" -> VA570 ddG=2.29410172
+   [PSSM_AC.txt] parsed: "FC350 3.02110291" -> FC350 ddG=3.02110291
+   [PSSM_AC.txt] parsed: "FA350 2.8239975" -> FA350 ddG=2.8239975
+   [PSSM_BD.txt] parsed: "KD348 1.98079681" -> KD348 ddG=1.98079681
+   [PSSM_BD.txt] parsed: "KB348 1.45069885" -> KB348 ddG=1.45069885
+   [PSSM_CD.txt] parsed: "KD465 2.67860031" -> KD465 ddG=2.67860031
+   [PSSM_CD.txt] parsed: "VC570 2.37320328" -> VC570 ddG=2.37320328
+
+==============================================================================
+1. OVERVIEW PER INTERFACE (rigid Ala scan vs FoldX, kcal/mol)
+==============================================================================
+interface  n  mean rigid  mean FoldX  Pearson  Spearman  both>0  top5 shared
+A-B       10        6.07        1.85     0.60      0.67    10/10         4/5
+A-C       10       12.95        2.23     0.16      0.38     9/10         4/5
+B-D       10       13.83        2.28     0.10      0.08     8/10         3/5
+C-D       10        6.21        1.97     0.60      0.53    10/10         4/5
+ALL       40        9.77        2.08     0.22      0.38
+
+==============================================================================
+2. PER-RESIDUE TABLE (sorted by rigid ddG; rank 1 = strongest)
+==============================================================================
+
+Interface A-B
+residue        rigid   FoldX  rank rigid  rank FoldX
+Val570(B)       7.40    2.50           1           2
+Val570(A)       6.94    2.29           2           3
+Val454(A)       6.48    2.04           3           5
+Lys465(A)       6.36    3.09           4           1
+Met568(B)       6.31    1.16           5           8
+Lys465(B)       6.24    1.93           6           6
+Met568(A)       6.01    1.07           7          10
+Val454(B)       5.45    2.16           8           4
+Ile457(B)       4.78    1.18           9           7
+Ile457(A)       4.76    1.10          10           9
+
+Interface A-C
+residue        rigid   FoldX  rank rigid  rank FoldX
+Phe350(C)      17.04    3.02           1           2
+Phe350(A)      16.64    2.82           2           3
+Lys348(C)      16.21    0.90           3           9
+Leu70(A)       13.51    2.73           4           5
+Leu70(C)       13.13    2.74           5           4
+Lys348(A)      12.69    1.23           6           8
+Arg385(A)      12.00    4.59           7           1
+Glu427(A)      10.39   -0.33           8          10
+Leu351(C)       9.19    2.39           9           6
+Leu351(A)       8.70    2.17          10           7
+
+Interface B-D
+residue        rigid   FoldX  rank rigid  rank FoldX
+Lys348(D)      18.93    1.98           1           7
+Lys348(B)      18.13    1.45           2           8
+Phe350(D)      16.54    2.80           3           4
+Phe350(B)      15.53    2.83           4           3
+Arg385(D)      13.52    4.39           5           2
+Leu70(B)       12.80    2.61           6           6
+Leu70(D)       11.20    2.64           7           5
+Glu427(B)      10.88   -0.22           8           9
+Arg385(B)      10.64    4.55           9           1
+Glu427(D)      10.17   -0.26          10          10
+
+Interface C-D
+residue        rigid   FoldX  rank rigid  rank FoldX
+Lys465(D)       7.65    2.68           1           2
+Val570(C)       7.45    2.37           2           4
+Val570(D)       7.13    2.66           3           3
+Val454(D)       6.60    2.25           4           5
+Met568(C)       5.97    0.92           5          10
+Lys465(C)       5.96    2.86           6           1
+Met568(D)       5.83    1.15           7           9
+Ile457(D)       5.77    1.39           8           8
+Val454(C)       5.00    1.95           9           6
+Ile457(C)       4.79    1.42          10           7
+
+==============================================================================
+3. LARGEST DISAGREEMENTS (rank difference within the interface)
+==============================================================================
+  B-D Arg385(B)    rigid  10.64  FoldX   4.55  rank shift -8
+  A-C Lys348(C)    rigid  16.21  FoldX   0.90  rank shift +6
+  A-C Arg385(A)    rigid  12.00  FoldX   4.59  rank shift -6
+  B-D Lys348(D)    rigid  18.93  FoldX   1.98  rank shift +6
+  B-D Lys348(B)    rigid  18.13  FoldX   1.45  rank shift +6
+  C-D Met568(C)    rigid   5.97  FoldX   0.92  rank shift +5
+  C-D Lys465(C)    rigid   5.96  FoldX   2.86  rank shift -5
+  A-B Val454(B)    rigid   5.45  FoldX   2.16  rank shift -4
+
+Residues with FoldX ddG < 0 (Ala would improve the interface): 3
+  A-C Glu427(A)  FoldX -0.33  rigid 10.39
+  B-D Glu427(B)  FoldX -0.22  rigid 10.88
+  B-D Glu427(D)  FoldX -0.26  rigid 10.17
+
+==============================================================================
+4. BY AMINO-ACID CLASS (mean ddG)
+==============================================================================
+class               n    rigid    FoldX
+aromatic            4    16.44     2.87
+aliphatic apolar   22     7.51     1.95
+basic              11    11.67     2.70
+acidic              3    10.48    -0.27
