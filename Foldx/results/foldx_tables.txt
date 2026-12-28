@@ -1,0 +1,94 @@
+
+==============================================================================
+1. INTERFACE ENERGY OF THE WILD TYPE (kcal/mol; negative = favourable)
+==============================================================================
+
+Interface  Own elec  Own vdW  Own solv  Own total  FoldX elec  FoldX vdW  FoldX H-bonds  FoldX solv  FoldX entropy  FoldX total
+-------------------------------------------------------------------------------------------------------------------------------
+A-C          -131.5   -204.7      37.3     -299.0       -10.0      -53.9          -43.6        -7.1          +41.4        -71.9
+B-D          -130.6   -259.2      27.8     -362.1       -10.1      -51.1          -40.6        -9.0          +34.5        -75.1
+C-D           -49.5   -126.5      72.0     -104.0        -5.3      -27.8          -35.9        -1.4          +30.2        -38.1
+A-B           -43.6    -74.7      69.0      -49.3        -5.6      -26.5          -36.7        -2.3          +29.5        -39.8
+
+Ranking, strongest first: own B-D > A-C > C-D > A-B; FoldX B-D > A-C > A-B > C-D.
+Share of the strongest interface: A-C own 83% / FoldX 96%; B-D own 100% / FoldX 100%; C-D own 29% / FoldX 51%; A-B own 14% / FoldX 53%
+
+
+==============================================================================
+2. RESIDUES SCANNED: own direct dG, own Ala ddG and FoldX Ala ddG (kcal/mol)
+==============================================================================
+
+Interface A-C   (Spearman own vs FoldX: 0.38, n = 10)
+
+Residue   Own direct dG  Own Ala ddG  FoldX Ala ddG
+---------------------------------------------------
+C:PHE350          -20.3         17.0            3.0
+A:PHE350          -19.9         16.6            2.8
+C:LYS348          -18.5         16.2            0.9
+A:LEU70           -11.5         13.5            2.7
+C:LEU70           -13.3         13.1            2.7
+A:LYS348          -15.2         12.7            1.2
+A:ARG385          -15.5         12.0            4.6
+A:GLU427          -13.1         10.4           -0.3
+C:LEU351          -11.6          9.2            2.4
+A:LEU351          -12.2          8.7            2.2
+
+Interface B-D   (Spearman own vs FoldX: 0.08, n = 10)
+
+Residue   Own direct dG  Own Ala ddG  FoldX Ala ddG
+---------------------------------------------------
+D:LYS348          -21.3         18.9            2.0
+B:LYS348          -20.6         18.1            1.5
+D:PHE350          -20.0         16.5            2.8
+B:PHE350          -18.7         15.5            2.8
+D:ARG385          -17.8         13.5            4.4
+B:LEU70           -12.2         12.8            2.6
+D:LEU70           -11.9         11.2            2.6
+B:GLU427          -13.4         10.9           -0.2
+B:ARG385          -14.9         10.6            4.5
+D:GLU427          -13.0         10.2           -0.3
+
+Interface C-D   (Spearman own vs FoldX: 0.53, n = 10)
+
+Residue   Own direct dG  Own Ala ddG  FoldX Ala ddG
+---------------------------------------------------
+D:LYS465          -13.3          7.7            2.7
+C:VAL570          -10.0          7.5            2.4
+D:VAL570           -6.8          7.1            2.7
+D:VAL454          -10.9          6.6            2.3
+C:MET568           -5.4          6.0            0.9
+C:LYS465          -11.4          6.0            2.9
+D:MET568           -5.4          5.8            1.1
+D:ILE457           -7.9          5.8            1.4
+C:VAL454           -8.7          5.0            1.9
+C:ILE457           -7.0          4.8            1.4
+
+Interface A-B   (Spearman own vs FoldX: 0.67, n = 10)
+
+Residue   Own direct dG  Own Ala ddG  FoldX Ala ddG
+---------------------------------------------------
+B:VAL570           -3.6          7.4            2.5
+A:VAL570           -3.5          6.9            2.3
+A:VAL454          -10.5          6.5            2.0
+A:LYS465          -11.7          6.4            3.1
+B:MET568           -9.8          6.3            1.2
+B:LYS465           -8.8          6.2            1.9
+A:MET568           -9.6          6.0            1.1
+B:VAL454           -9.4          5.4            2.2
+B:ILE457           -6.8          4.8            1.2
+A:ILE457           -7.0          4.8            1.1
+
+All scanned residues: Spearman 0.38, mean own ddG 9.8 vs mean FoldX ddG 2.1; FoldX ddG < 0 for: A-C A:GLU427, B-D B:GLU427, B-D D:GLU427
+
+
+==============================================================================
+3. CONTACT COUNTS (own classification) AND FOLDX INTERACTION TERMS
+==============================================================================
+
+Interface  Salt bridges  Ion pairs  H-bonds  Hydrophobic  FoldX H-bond energy  FoldX backbone H-bonds  FoldX electrostatics
+---------------------------------------------------------------------------------------------------------------------------
+A-C                   8          9       28           29                -43.6                   -15.5                 -10.0
+B-D                   9          9       28           22                -40.6                   -14.1                 -10.1
+C-D                   4          8       13           15                -35.9                   -12.0                  -5.3
+A-B                   4          8       10           11                -36.7                   -14.1                  -5.6
+
