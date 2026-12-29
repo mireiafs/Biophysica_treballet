@@ -3,3 +3,4 @@ tier,variant,position,interfaces,inter_chain_contacts,direct_dG_step2,delta_char
 1,K348N,348,"A-C,B-D",37,,-1,-54,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
 1,E427A,427,"A-C,B-D",28,,1,-50,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
 1,E427D,427,"A-C,B-D",28,,0,-27,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
+1,N566K,566,"A-B,C-D",26,,1,54,,,uniprot,Pathogenic,"Anemia, congenital, non-spherocytic hemolytic, 2 (CNSHA2)"
