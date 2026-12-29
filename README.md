@@ -90,5 +90,16 @@ python3 compare_ala_foldx.py results_7.5.csv     PSSM_AB.txt PSSM_AC.txt PSSM_BD
 ```
 ### Step 5
 ```bash
-FoldX --command=BuildModel --pdb=2vgb_nocap_Repair.pdb --mutant-file=individual_list.txt
+./foldx_1_20270131.exe --command=BuildModel --pdb=2vgb_nocap_Repair.pdb --mutant-file=individual_list.txt
+
+i=1
+for v in R385W K348N E427A E427D N566K; do
+  for p in A,B A,C B,D C,D; do
+    ./foldx_1_20270131.exe --command=AnalyseComplex --pdb=2vgb_nocap_Repair_$i.pdb    --analyseComplexChains=$p --output-file=${v}_mut_${p/,/}
+    ./foldx_1_20270131.exe --command=AnalyseComplex --pdb=WT_2vgb_nocap_Repair_$i.pdb --analyseComplexChains=$p --output-file=${v}_wt_${p/,/}
+  done
+  i=$((i+1))
+done
+
+python3 compare_variants_foldx.py results_7.5.txt     --rigid R385W_7.5.txt K348N_7.5.txt E427A_7.5.txt E427D_7.5.txt N566K_7.5.txt     --foldx-dir . --out variants_foldx | tee variants_foldx.txt
 ```
