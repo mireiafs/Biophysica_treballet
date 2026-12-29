@@ -88,3 +88,7 @@ mv PSSM_2vgb_nocap_Repair.txt PSSM_CD.txt
 
 python3 compare_ala_foldx.py results_7.5.csv     PSSM_AB.txt PSSM_AC.txt PSSM_BD.txt PSSM_CD.txt     --out foldx_vs_rigid | tee foldx_comparison.txt
 ```
+### Step 5
+```bash
+FoldX --command=BuildModel --pdb=2vgb_nocap_Repair.pdb --mutant-file=individual_list.txt
+```
