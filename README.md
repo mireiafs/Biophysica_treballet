@@ -28,6 +28,14 @@ python3 interaction_en.py ../structures/2vgb_fixed.pdbqt 7.5 \
         ../results/step2/results_7.5 \
         --vdw ../data/vdwprm_AD --naccess $NACCESS --ala-scan --clash-cutoff 2.0
 ```
+### Step 4 — PyMOL Images
+In PyMOL write:
+
+        run path/PyMOL_images_step2.py
+        run path/PyMOL_images_step3.py 
+        run path/PyMOL_images_foldX.py
+
+IMPORTANT!! - last two scripts must be in the same folder
 ### Step 5 — Variants
 
 ```bash
