@@ -32,7 +32,7 @@ python3 interaction_en.py ../structures/2vgb_fixed.pdbqt 7.5 \
 
 ```bash
 python3 interface_variants.py ../data/P30613.json ../results/step2/interface_7.5.txt ../structure/2vgb_nocap.pdb ../results/step5/interface_variants.csv
-head -n5 ../results/step5/interface_variants.csv > ../results/step5/top5_variants.csv
+head -n6 ../results/step5/interface_variants.csv > ../results/step5/top5_variants.csv
 ```
 #### Generate mutations for all top 5 variants
 ```bash
