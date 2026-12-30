@@ -128,7 +128,6 @@ def visualize_interfaces(pdb_file, n_chains, interface_file, energetic_file, con
     # Improving label appearance for better readability
     cmd.set('label_size', 20)
     cmd.set('label_font_id', 7)
-    cmd.set('label_color', 'black')
     cmd.set('label_outline_color', 'black')
     cmd.set('label_position', [1.5, 1.5, 15])
 
@@ -155,8 +154,8 @@ def visualize_interfaces(pdb_file, n_chains, interface_file, energetic_file, con
         cmd.hide('everything')
         cmd.label('all', '""')
         cmd.show('cartoon', chain_sel)
-        cmd.cartoon('automatic', f'chain {chain1} or chain {chain2}')
-        cmd.set('cartoon_transparency', 0.0, f'chain {chain1} or chain {chain2}')
+        cmd.cartoon('automatic', chain_sel)
+        cmd.set('cartoon_transparency', 0.0, chain_sel)
         cmd.color('gray85', chain_sel)
 
         # Show selected interface of each chain and color them
@@ -218,7 +217,7 @@ def visualize_interfaces(pdb_file, n_chains, interface_file, energetic_file, con
         if pair_contacts:
             # If so, show selected chain pair in normal cartoon this time. Add again transparency for labels
             cmd.show('cartoon', chain_sel)
-            cmd.cartoon('automatic', f'chain {chain1} or chain {chain2}')
+            cmd.cartoon('automatic', chain_sel)
             cmd.color('gray85', chain_sel)
             cmd.set('cartoon_transparency', 0.5, chain_sel)
 
@@ -244,5 +243,6 @@ def visualize_interfaces(pdb_file, n_chains, interface_file, energetic_file, con
     print('Protein visualization completed! Images saved in:', out_dir)
     return
 
-print('Usage: visualize_interfaces pdb_file, number of chains, interface_file, energetic_file, contacts_file, output directory')
-cmd.extend('visualize_interfaces', visualize_interfaces)
+if __name__ in ('__main__', 'pymol'):
+    print('Usage: visualize_interfaces pdb_file, number of chains, interface_file, energetic_file, contacts_file, output directory')
+    cmd.extend('visualize_interfaces', visualize_interfaces)
