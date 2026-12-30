@@ -1,25 +1,13 @@
 from pymol import cmd
 import os
+import sys
 from itertools import combinations
-
-# Color definitions for energetic residues different for each chain
-energetic_colors = {
-    'A': 'marine',
-    'B': 'firebrick',
-    'C': 'forest',
-    'D': 'deeppurple',
-    'E': 'orange',
-    'F': 'teal',
-    'G': 'magenta',
-    'H': 'chocolate'
-}
-
-# Function to create command for selecting residues (outside the other function to be reused in another script)
-def residue_selection(chain, residues):
-    if not residues:
-        return 'none'
-    resi = "+".join(str(r) for r in residues)
-    return f'chain {chain} and polymer.protein and resi {resi}'
+# We can reuse functions from previous PyMOL_images_step3.py script
+# Get the folder where this script is located and add it to sys.path
+script_dir = os.getcwd()
+if script_dir not in sys.path:
+    sys.path.insert(0, script_dir)
+from PyMOL_images_step2 import residue_selection, image_energetic, energetic_colors
 
 # Function to read energetic residues per chain and produce images at the same time (outside the other function to be reused in another script)
 def energetic_read_and_image(energetic_file, chains, out_dir, format='normal'):
@@ -58,6 +46,9 @@ def energetic_read_and_image(energetic_file, chains, out_dir, format='normal'):
             # Store the top 10 residues in the table
             for _ in range(10):
                 line = file.readline().strip().split()
+                # Check if table rank finished early
+                if line == []:
+                    break
                 if format == 'normal':
                     chain = line[0][0]
                     resnum = line[0][5:]
@@ -68,49 +59,7 @@ def energetic_read_and_image(energetic_file, chains, out_dir, format='normal'):
             # Skip final empty line
             file.readline()
 
-            # Create selection for each chain energetic hotspot residues
-            selected = []
-            if energetic[chain1]:
-                cmd.select(f'energetic_{chain1}', residue_selection(chain1, energetic[chain1]))
-                selected.append(f'energetic_{chain1}')
-            if energetic[chain2]:
-                cmd.select(f'energetic_{chain2}', residue_selection(chain2, energetic[chain2]))
-                selected.append(f'energetic_{chain2}')
-
-            chain_sel = f'chain {chain1} or chain {chain2}'
-
-            # Hide everythin and show cartoon in tubes (to gain space for labels). Add transparency for label visualization improvement
-            cmd.hide('everything')
-            cmd.show('cartoon', chain_sel)
-            cmd.cartoon('tube', chain_sel)
-            cmd.set('cartoon_tube_radius', 0.35, chain_sel)
-            cmd.set('cartoon_transparency', 0.5, chain_sel)
-            cmd.color('gray85', chain_sel)
-    
-            # Select hotspots and color according to chain
-            hot_sel = ' or '.join(selected)
-            cmd.show('sticks', hot_sel)
-            if energetic[chain1]:
-                cmd.color(energetic_colors[chain1], f'energetic_{chain1}')
-            if energetic[chain2]:
-                cmd.color(energetic_colors[chain2], f'energetic_{chain2}')
-            cmd.set('stick_radius', 0.25, hot_sel)
-    
-            # Label the energetic residues and colour the labels with the same color as before
-            cmd.label(f'({hot_sel}) and name CA', '"%s:%s%s" % (chain, resn, resi)')
-            if energetic[chain1]:
-                cmd.set('label_color', energetic_colors[chain1], f'energetic_{chain1}')
-            if energetic[chain2]:
-                cmd.set('label_color', energetic_colors[chain2], f'energetic_{chain2}')
-    
-            # Save image
-            cmd.orient(hot_sel)
-            cmd.zoom(hot_sel, 7)
-            cmd.png(os.path.join(out_dir, f'hotspots_{chain1}{chain2}.png'),
-                    width=2400,
-                    height=1800,
-                    dpi=300,
-                    ray=1)
+            image_energetic(energetic, chain1, chain2, out_dir)
 
 
 def visualize_hotspots(pdb_file, n_chains, energetic_file, out_dir):
@@ -124,7 +73,8 @@ def visualize_hotspots(pdb_file, n_chains, energetic_file, out_dir):
     
     # Create output directory and load structure
     os.makedirs(out_dir, exist_ok=True)
-    cmd.load(pdb_file, 'protein')
+    name = pdb_file.split(".")[0]
+    cmd.load(pdb_file, name)
 
     # Global clean background and fast rendering
     cmd.bg_color('white')
@@ -144,7 +94,7 @@ def visualize_hotspots(pdb_file, n_chains, energetic_file, out_dir):
     energetic_read_and_image(energetic_file, chains, out_dir)
     
     # Save the session
-    cmd.save(os.path.join(out_dir, f'{pdb_file.split(".")[0]}_hotspots.pse'))
+    cmd.save(os.path.join(out_dir, f'{name}_hotspots.pse'))
     print('Protein hotspots visualization completed! Images saved in:', out_dir)
     return
 

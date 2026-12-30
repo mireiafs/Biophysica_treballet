@@ -1,7 +1,171 @@
 from pymol import cmd, util
 import os
-import csv
 from itertools import combinations
+
+# Color definitions for interface and energetic residues different for each chain
+interface_colors = {
+    'A': 'lightblue',
+    'B': 'salmon',
+    'C': 'palegreen',
+    'D': 'violet',
+    'E': 'wheat',
+    'F': 'palecyan',
+    'G': 'lightpink',
+    'H': 'sand'
+}
+
+energetic_colors = {
+    'A': 'marine',
+    'B': 'firebrick',
+    'C': 'forest',
+    'D': 'deeppurple',
+    'E': 'orange',
+    'F': 'teal',
+    'G': 'magenta',
+    'H': 'chocolate'
+}
+
+# Function to create command for selecting residues
+def residue_selection(chain, residues):
+    if not residues:
+        return 'none'
+    resi = "+".join(str(r) for r in residues)
+    return f'chain {chain} and polymer.protein and resi {resi}'
+
+def image_interface(interface, chain1, chain2, out_dir):
+    # Create selection of each chain interface
+    selected = []
+    if interface[chain1]:
+        cmd.select(f'interface_{chain1}', residue_selection(chain1, interface[chain1]))
+        selected.append(f'interface_{chain1}')
+    if interface[chain2]:
+        cmd.select(f'interface_{chain2}', residue_selection(chain2, interface[chain2]))
+        selected.append(f'interface_{chain2}')
+
+    chain_sel = f'chain {chain1} or chain {chain2}'
+
+    # Hide everything and show only selected chain pair in cartoon
+    cmd.hide('everything')
+    cmd.label('all', '""')
+    cmd.show('cartoon', chain_sel)
+    cmd.cartoon('automatic', chain_sel)
+    cmd.set('cartoon_transparency', 0.0, chain_sel)
+    cmd.color('gray85', chain_sel)
+
+    # Show selected interface of each chain and color them
+    int_sel = ' or '.join(selected)
+    cmd.show('sticks', int_sel)
+    if interface[chain1]:
+        cmd.color(interface_colors[chain1], f'interface_{chain1}')
+    if interface[chain2]:
+        cmd.color(interface_colors[chain2], f'interface_{chain2}')
+    cmd.set('stick_radius', 0.14, int_sel)
+
+    # Save image
+    cmd.orient(chain_sel)
+    cmd.zoom(int_sel, 8)
+    cmd.png(os.path.join(out_dir, f'interface_{chain1}{chain2}.png'),
+            width=2400,
+            height=1800,
+            dpi=300,
+            ray=1)
+
+def image_energetic(energetic, chain1, chain2, out_dir):
+    # Create selection for each chain energetic hotspot residues
+    selected = []
+    if energetic[chain1]:
+        cmd.select(f'energetic_{chain1}', residue_selection(chain1, energetic[chain1]))
+        selected.append(f'energetic_{chain1}')
+    if energetic[chain2]:
+        cmd.select(f'energetic_{chain2}', residue_selection(chain2, energetic[chain2]))
+        selected.append(f'energetic_{chain2}')
+
+    chain_sel = f'chain {chain1} or chain {chain2}'
+
+    # Hide everythin and show cartoon in tubes (to gain space for labels). Add transparency for label visualization improvement
+    cmd.hide('everything')
+    cmd.show('cartoon', chain_sel)
+    cmd.cartoon('tube', chain_sel)
+    cmd.set('cartoon_tube_radius', 0.35, chain_sel)
+    cmd.set('cartoon_transparency', 0.5, chain_sel)
+    cmd.color('gray85', chain_sel)
+
+    # Select hotspots and color according to chain
+    hot_sel = ' or '.join(selected)
+    cmd.show('sticks', hot_sel)
+    if energetic[chain1]:
+        cmd.color(energetic_colors[chain1], f'energetic_{chain1}')
+    if energetic[chain2]:
+        cmd.color(energetic_colors[chain2], f'energetic_{chain2}')
+    cmd.set('stick_radius', 0.25, hot_sel)
+
+    # Label the energetic residues and colour the labels with the same color as before
+    cmd.label(f'({hot_sel}) and name CA', '"%s:%s%s" % (chain, resn, resi)')
+    if energetic[chain1]:
+        cmd.set('label_color', energetic_colors[chain1], f'energetic_{chain1}')
+    if energetic[chain2]:
+        cmd.set('label_color', energetic_colors[chain2], f'energetic_{chain2}')
+
+    # Save image
+    cmd.orient(hot_sel)
+    cmd.zoom(hot_sel, 7)
+    cmd.png(os.path.join(out_dir, f'hotspots_{chain1}{chain2}.png'),
+            width=2400,
+            height=1800,
+            dpi=300,
+            ray=1)
+
+# Function to highlight strong contacts
+def image_contacts(contacts, chain1, chain2, out_dir):
+    chain_sel = f'chain {chain1} or chain {chain2}'
+
+    # Hide everythin again and eliminate previous labels
+    cmd.hide('everything')
+    cmd.label('all', '""')
+    cmd.show('cartoon', chain_sel)
+    cmd.cartoon('automatic', chain_sel)
+    cmd.color('gray85', chain_sel)
+    cmd.set('cartoon_transparency', 0.5, chain_sel)
+
+    res_sels = []
+    created_objs = []
+    for i, (c1, r1, c2, r2) in enumerate(contacts):
+        # Select the residues
+        s1 = f'chain {c1} and polymer.protein and resi {r1}'
+        s2 = f'chain {c2} and polymer.protein and resi {r2}'
+        res_sels.extend([s1, s2])
+
+        # Show the residues as sticks
+        cmd.show('sticks', s1)
+        cmd.color(energetic_colors[c1], s1)
+        cmd.show('sticks', s2)
+        cmd.color(energetic_colors[c2], s2)
+
+        # Create the dashed line
+        obj = f'contact_{c1}{c2}_{i}'
+        cmd.distance(obj, f'{s1} and name CA', f'{s2} and name CA')
+        cmd.hide('labels', obj)
+        cmd.color('yellow', obj)
+                    
+        # Label the contacts drawn in the picture and color them
+        cmd.label(f'({s1} or {s2}) and name CA', '"%s:%s%s" % (chain, resn, resi)')
+        cmd.set('label_color', energetic_colors[c1], s1)
+        cmd.set('label_color', energetic_colors[c2], s2)
+        created_objs.append(obj)
+
+    # Save the image focusing on the contacts
+    all_c = " or ".join(res_sels)
+    cmd.orient(all_c)
+    cmd.zoom(all_c, 6)
+    cmd.png(os.path.join(out_dir, f'contacts_{chain1}{chain2}.png'),
+            width=2400,
+            height=1800,
+            dpi=300,
+            ray=1)
+
+    # Finally, delete the created contacts so they do not appear in next figure
+    for obj in created_objs:
+        cmd.delete(obj)
 
 def visualize_interfaces(pdb_file, n_chains, interface_file, energetic_file, contacts_file, out_dir):
     # Check n_chains is not bigger than 8 (max. considered)
@@ -11,111 +175,12 @@ def visualize_interfaces(pdb_file, n_chains, interface_file, energetic_file, con
         return
     alphabet = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']
     chains = alphabet[:n_chains]
+    chain_pairs = list(combinations(chains, 2))
     
     # Create output directory and load structure
     os.makedirs(out_dir, exist_ok=True)
-    cmd.load(pdb_file, 'protein')
-
-    # Color definitions for interface and energetic residues different for each chain
-    interface_colors = {
-        'A': 'lightblue',
-        'B': 'salmon',
-        'C': 'palegreen',
-        'D': 'violet',
-        'E': 'wheat',
-        'F': 'palecyan',
-        'G': 'lightpink',
-        'H': 'sand'
-    }
-
-    energetic_colors = {
-        'A': 'marine',
-        'B': 'firebrick',
-        'C': 'forest',
-        'D': 'deeppurple',
-        'E': 'orange',
-        'F': 'teal',
-        'G': 'magenta',
-        'H': 'chocolate'
-    }
-
-    # Read interface residues
-    with open(interface_file, 'r') as file:
-        interface = {}
-        for i, line in enumerate(file):
-            # Skip first part of chain pair interfaces and all non-informative lines
-            if i < 33 or line.startswith('-') or not line.strip():
-                continue
-            if line.startswith('Chain'):
-                chain_id = line.strip().split()[1]
-                interface[chain_id] = []
-            else:
-                res_num = line.strip().split()[1]
-                interface[chain_id].append(res_num)
-
-    # Read top 5 energetic residues per chain
-    with open(energetic_file, 'r') as file:
-        data = list(csv.DictReader(file))
-
-    energetic = {}
-    for chain in chains:
-        # Select rows from this chain, sort them by 'dG' energy and pick the first 5 residue numbers
-        chain_data = sorted(
-            [row for row in data if row['chain'] == chain],
-            key=lambda x: float(x['dG'])
-        )
-        energetic[chain] = [row['resnum'] for row in chain_data[:5]]
-
-    # Read top 10 strongest contacts
-    with open(contacts_file, 'r') as file:
-        data = list(csv.DictReader(file))
-    # Sort and pick (residue1 chain_id, residue1 res_number, residue2 chain_id, residue2 res_number) for each contact
-    data.sort(key=lambda x: float(x['total']))
-    contacts = [(row['residue1'][0], row['residue1'][5:], row['residue2'][0], row['residue2'][5:]) for row in data[:10]]
-
-    # Function to create command for selecting residues
-    def residue_selection(chain, residues):
-        if not residues:
-            return 'none'
-        resi = "+".join(str(r) for r in residues)
-        return f'chain {chain} and polymer.protein and resi {resi}'
-
-    # Create selection for each chain interface
-    for chain, residues in interface.items():
-        cmd.select(f'interface_{chain}', residue_selection(chain, residues))
-
-    # Create selection for each chain important energetic residues
-    for chain, residues in energetic.items():
-        cmd.select(f'energetic_{chain}', residue_selection(chain, residues))
-
-    # Function to highlight strong contacts
-    def show_contacts(pair_contacts):
-        res_sels = []
-        created_objs = []
-        for i, (c1, r1, c2, r2) in enumerate(pair_contacts):
-            # Select the residues
-            s1 = f'chain {c1} and polymer.protein and resi {r1}'
-            s2 = f'chain {c2} and polymer.protein and resi {r2}'
-            res_sels.extend([s1, s2])
-
-            # Show the residues as sticks
-            cmd.show('sticks', s1)
-            cmd.color(energetic_colors[c1], s1)
-            cmd.show('sticks', s2)
-            cmd.color(energetic_colors[c2], s2)
-
-            # Create the dashed line
-            obj = f'contact_{c1}{c2}_{i}'
-            cmd.distance(obj, f'{s1} and name CA', f'{s2} and name CA')
-            cmd.hide('labels', obj)
-            cmd.color('yellow', obj)
-                        
-            # Label the contacts drawn in the picture and color them
-            cmd.label(f'({s1} or {s2}) and name CA', '"%s:%s%s" % (chain, resn, resi)')
-            cmd.set('label_color', energetic_colors[c1], s1)
-            cmd.set('label_color', energetic_colors[c2], s2)
-            created_objs.append(obj)
-        return res_sels, created_objs
+    name = pdb_file.split(".")[0]
+    cmd.load(pdb_file, name)
 
     # Global clean background and fast rendering
     cmd.bg_color('white')
@@ -131,115 +196,137 @@ def visualize_interfaces(pdb_file, n_chains, interface_file, energetic_file, con
     cmd.set('label_outline_color', 'black')
     cmd.set('label_position', [1.5, 1.5, 15])
 
-    '''
-    1: Overall protein picture
-    '''
+    # Overall protein image
     cmd.hide('everything')
     cmd.show('cartoon', 'polymer.protein')
     cmd.set('cartoon_transparency', 0.0)
     util.color_chains('(polymer.protein and elem C)', _self=cmd)
     cmd.orient('polymer.protein')
     cmd.zoom('polymer.protein', 5)
-    cmd.png(os.path.join(out_dir, '01_overall_protein.png'), width=2400, height=1800, dpi=300, ray=1)
+    cmd.png(os.path.join(out_dir, 'overall_protein.png'), width=2400, height=1800, dpi=300, ray=1)
 
-    '''
-    2: Clean Chain Pair Interfaces
-    '''
-    for idx, (chain1, chain2) in enumerate(combinations(chains, 2), start=2):
-        chain_sel = f'chain {chain1} or chain {chain2}'
+    # Read interface residues and image them
+    with open(interface_file, 'r') as file:
+        # Skip 3 lines
+        for _ in range(3):
+            file.readline()
+        # Repeat process for each interface
+        prev_skipped = False
+        for chain1, chain2 in chain_pairs:
+            # Initialize dictionary containing interface residues
+            interface = {}
+            # Pick interface and check if previous was skipped or not (read interface if not)
+            if not prev_skipped:
+                actual_interface = file.readline().strip().split()[1]
+            else:
+                prev_skipped = False
+            # If (chain1, chain2) combination skipped, move to next one setting skipped to True
+            if {chain1, chain2} != {actual_interface[0], actual_interface[2]}: 
+                prev_skipped = True
+                continue
+            # Skip one line
+            file.readline()
+            # Read residues from both chains
+            for _ in range(2):
+                line = file.readline().strip().split()
+                chain = line[1][0]
+                res_numbers = map(lambda x: x[3:], line[2:])
+                interface[chain] = res_numbers
+            # Skip one final empty line
+            file.readline()
 
-        ### 1: Clean Overall Interface between the chain pair
+            # Image interfaces with function defined above
+            image_interface(interface, chain1, chain2, out_dir)
+            
+    # Read top 10 energetic residues per chain pair interface
+    with open(energetic_file, 'r') as file:
+        # Since there is an Interface starting line before tables start, we need to omit it
+        line = file.readline()
+        while not line.startswith('Interface') and line != '':
+            line = file.readline()
+        # Once omitted, repeat process for each interface
+        prev_skipped = False
+        for chain1, chain2 in chain_pairs:
+            # Check if previous (chain1, chain2) combination was skipped (if not, read until next interface)
+            if not prev_skipped:
+                # Skip until Interface title line or end of file
+                line = file.readline()
+                while not line.startswith('Interface') and line != '':
+                    line = file.readline()
+                # Get out of the loop if end of file reached
+                if line == '':
+                    break
+                actual_interface = line.strip().split()[1]
+            else:
+                prev_skipped = False
+            # If (chain1, chain2) combination skipped, move to next one setting skipped to True
+            if {chain1, chain2} != {actual_interface[0], actual_interface[2]}: 
+                prev_skipped = True
+                continue
+            # If not, initialize chain residues list
+            energetic = {}
+            energetic[chain1] = []
+            energetic[chain2] = []
+            # Skip 14 lines
+            for _ in range(14):
+                file.readline()
+            # Pick top 10 favourable energetic residues
+            for _ in range(10):
+                line = file.readline().strip().split()
+                # Check if table rank finished early
+                if line == []:
+                    break
+                chain = line[0][0]
+                res_num = line[0][5:]
+                energetic[chain].append(res_num)
 
-        # Hide everything and show only selected chain pair in cartoon
-        cmd.hide('everything')
-        cmd.label('all', '""')
-        cmd.show('cartoon', chain_sel)
-        cmd.cartoon('automatic', chain_sel)
-        cmd.set('cartoon_transparency', 0.0, chain_sel)
-        cmd.color('gray85', chain_sel)
-
-        # Show selected interface of each chain and color them
-        int_sel = f'interface_{chain1} or interface_{chain2}'
-        cmd.show('sticks', int_sel)
-        cmd.color(interface_colors[chain1], f'interface_{chain1}')
-        cmd.color(interface_colors[chain2], f'interface_{chain2}')
-        cmd.set('stick_radius', 0.14, int_sel)
-
-        # Save image
-        cmd.orient(chain_sel)
-        cmd.zoom(int_sel, 8)
-        cmd.png(os.path.join(out_dir, f'0{idx}a_interface_{chain1}{chain2}.png'),
-                width=2400,
-                height=1800,
-                dpi=300,
-                ray=1)
-
-        ### 2: Energetic Hotspots figure
-
-        # Hide everythin and show cartoon in tubes (to gain space for labels). Add transparency for label visualization improvement
-        cmd.hide('everything')
-        cmd.show('cartoon', chain_sel)
-        cmd.cartoon('tube', chain_sel)
-        cmd.set('cartoon_tube_radius', 0.35, chain_sel)
-        cmd.set('cartoon_transparency', 0.5, chain_sel)
-        cmd.color('gray85', chain_sel)
-
-        # Select hotspots and color according to chain
-        hot_sel = f'energetic_{chain1} or energetic_{chain2}'
-        cmd.show('sticks', hot_sel)
-        cmd.color(energetic_colors[chain1], f'energetic_{chain1}')
-        cmd.color(energetic_colors[chain2], f'energetic_{chain2}')
-        cmd.set('stick_radius', 0.25, hot_sel)
-
-        # Label the energetic residues and colour the labels with the same color as before
-        cmd.label(f'({hot_sel}) and name CA', '"%s:%s%s" % (chain, resn, resi)')
-        cmd.set('label_color', energetic_colors[chain1], f'energetic_{chain1}')
-        cmd.set('label_color', energetic_colors[chain2], f'energetic_{chain2}')
-
-        # Save image
-        cmd.orient(hot_sel)
-        cmd.zoom(hot_sel, 7)
-        cmd.png(os.path.join(out_dir, f'0{idx}b_hotspots_{chain1}{chain2}.png'),
-                width=2400,
-                height=1800,
-                dpi=300,
-                ray=1)
-
-        ### 3: Strongest Contacts figure
-        
-        # Hide everythin again and eliminate previous labels
-        cmd.hide('everything')
-        cmd.label('all', '""')
-        # Compute chain1-chain2 strong contacts
-        pair_contacts = [(c1, r1, c2, r2) for (c1, r1, c2, r2) in contacts if {c1, c2} == {chain1, chain2}]
-
-        # Check if any contact has been found
-        if pair_contacts:
-            # If so, show selected chain pair in normal cartoon this time. Add again transparency for labels
-            cmd.show('cartoon', chain_sel)
-            cmd.cartoon('automatic', chain_sel)
-            cmd.color('gray85', chain_sel)
-            cmd.set('cartoon_transparency', 0.5, chain_sel)
-
-            # Show, paint and label the contacts found drawing dahsed lines (cmd.distance) between the two residues in contact
-            res_sels, created_objs = show_contacts(pair_contacts)
-
-            # Save the image focusing on the contacts
-            all_c = " or ".join(res_sels)
-            cmd.orient(all_c)
-            cmd.zoom(all_c, 6)
-            cmd.png(os.path.join(out_dir, f'0{idx}c_contacts_{chain1}{chain2}.png'),
-                    width=2400,
-                    height=1800,
-                    dpi=300,
-                    ray=1)
-
-            # Finally, delete the created contacts so they do not appear in next figure
-            for obj in created_objs:
-                cmd.delete(obj)
+            # Image energetic residues with the function defined above
+            image_energetic(energetic, chain1, chain2, out_dir)
+    
+    # Read top 10 energetic residues per chain pair interface
+    with open(contacts_file, 'r') as file:
+        # Repeat process for each interface
+        prev_skipped = False
+        for chain1, chain2 in chain_pairs:
+            # Chekc if previous (chain1, chain2) combination was skipped (if not, read until next interface)
+            if not prev_skipped:
+                # Skip until Interface title line or end of file
+                line = file.readline()
+                while not line.startswith('Interface') and line != '':
+                    line = file.readline()
+                # Get out of the loop if end of file reached
+                if line == '':
+                    break
+                actual_interface = line.strip().split()[1]
+            else:
+                prev_skipped = False
+            # If (chain1, chain2) combination skipped, move to next one setting skipped to True
+            if {chain1, chain2} != {actual_interface[0], actual_interface[2]}: 
+                prev_skipped = True
+                continue
+            # If not, initialize contacts list
+            contacts = []
+            # Skip 5 lines
+            for _ in range(5):
+                file.readline()
+            # Pick top 4 strongest contacts
+            for _ in range(4):
+                line = file.readline().strip().split()
+                # Check if table rank finished early
+                if line == []:
+                    break
+                c1 = line[0][0]
+                r1 = line[0][5:]
+                c2 = line[1][0]
+                r2 = line[1][5:]
+                # Store in the form of (chain1, res_num1, chain2, res_num2)
+                contacts.append((c1, r1, c2, r2))
+    
+            # Image contacts using the function defined above
+            image_contacts(contacts, chain1, chain2, out_dir)
 
     # Save the session
-    cmd.save(os.path.join(out_dir, f'{pdb_file.split(".")[0]}_visualization.pse'))
+    cmd.save(os.path.join(out_dir, f'{name}_visualization.pse'))
     print('Protein visualization completed! Images saved in:', out_dir)
     return
 

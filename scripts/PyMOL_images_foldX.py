@@ -7,7 +7,8 @@ from itertools import combinations
 script_dir = os.getcwd()
 if script_dir not in sys.path:
     sys.path.insert(0, script_dir)
-from PyMOL_images_step3 import energetic_read_and_image, residue_selection
+from PyMOL_images_step2 import image_interface, residue_selection, image_energetic, interface_colors, energetic_colors
+from PyMOL_images_step3 import energetic_read_and_image
 
 def visualize_foldx_interfaces(pdb_file, n_chains, interface_files, energetic_file, out_dir):
     # Check n_chains is not bigger than 8 (max. considered)
@@ -23,19 +24,8 @@ def visualize_foldx_interfaces(pdb_file, n_chains, interface_files, energetic_fi
     
     # Create output directory and load structure
     os.makedirs(out_dir, exist_ok=True)
-    cmd.load(pdb_file, 'protein')
-
-    # Color definitions for interface and energetic residues different for each chain
-    interface_colors = {
-        'A': 'lightblue',
-        'B': 'salmon',
-        'C': 'palegreen',
-        'D': 'violet',
-        'E': 'wheat',
-        'F': 'palecyan',
-        'G': 'lightpink',
-        'H': 'sand'
-    }
+    name = pdb_file.split(".")[0]
+    cmd.load(pdb_file, name)
 
     # Global clean background and fast rendering
     cmd.bg_color('white')
@@ -70,42 +60,7 @@ def visualize_foldx_interfaces(pdb_file, n_chains, interface_files, energetic_fi
                 res_num = res[2:]
                 interface[chain].append(res_num)
 
-            # Create selection of each chain interface
-            selected = []
-            if interface[chain1]:
-                cmd.select(f'interface_{chain1}', residue_selection(chain1, interface[chain1]))
-                selected.append(f'interface_{chain1}')
-            if interface[chain2]:
-                cmd.select(f'interface_{chain2}', residue_selection(chain2, interface[chain2]))
-                selected.append(f'interface_{chain2}')
-
-            chain_sel = f'chain {chain1} or chain {chain2}'
-
-            # Hide everything and show only selected chain pair in cartoon
-            cmd.hide('everything')
-            cmd.label('all', '""')
-            cmd.show('cartoon', chain_sel)
-            cmd.cartoon('automatic', chain_sel)
-            cmd.set('cartoon_transparency', 0.0, chain_sel)
-            cmd.color('gray85', chain_sel)
-    
-            # Show selected interface of each chain and color them
-            int_sel = ' or '.join(selected)
-            cmd.show('sticks', int_sel)
-            if interface[chain1]:
-                cmd.color(interface_colors[chain1], f'interface_{chain1}')
-            if interface[chain2]:
-                cmd.color(interface_colors[chain2], f'interface_{chain2}')
-            cmd.set('stick_radius', 0.14, int_sel)
-    
-            # Save image
-            cmd.orient(chain_sel)
-            cmd.zoom(int_sel, 8)
-            cmd.png(os.path.join(out_dir, f'interface_{chain1}{chain2}.png'),
-                    width=2400,
-                    height=1800,
-                    dpi=300,
-                    ray=1)
+            image_interface(interface, chain1, chain2, out_dir)
 
     # Reuse energetic_read_and_image function from PyMOL_images_step3.py using the energetic file from foldX (format='foldX')
     energetic_read_and_image(energetic_file, chains, out_dir, format='foldX')
@@ -147,7 +102,7 @@ def visualize_foldx_interfaces(pdb_file, n_chains, interface_files, energetic_fi
             cmd.png(os.path.join(out_dir, 'residues_ala_improve.png'), width=2400, height=1800, dpi=300, ray=1)
 
     # Save the session
-    cmd.save(os.path.join(out_dir, f'{pdb_file.split(".")[0]}_foldx_visualization.pse'))
+    cmd.save(os.path.join(out_dir, f'{name}_foldx_visualization.pse'))
     print('Protein FoldX analysis visualization completed! Images saved in:', out_dir)
     return
 
