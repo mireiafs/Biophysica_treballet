@@ -32,8 +32,13 @@ python3 interaction_en.py ../structures/2vgb_fixed.pdbqt 7.5 \
 In PyMOL write:
 
         run your_path/PyMOL_images_step2.py
-        run your_path/PyMOL_images_step3.py 
+        visualize_interfaces 2vgb_fixed.pdbqt, 4, interface_7.5.txt, results_7.5.csv, contacts_7.5.csv, 2vgb_images_step2
+        
+        run your_path/PyMOL_images_step3.py
+        visualize_hotspots 2vgb_fixed.pdbqt, 4, step3.txt, 2vgb_images_step3
+        
         run your_path/PyMOL_images_foldX.py
+        visualize_foldx_interfaces 2vgb_nocap_Repair, 4, Interface_Residues_WT_AB_AC.fxout Interface_Residues_WT_AC_AC.fxout Interface_Residues_WT_BD_AC.fxout Interface_Residues_WT_CD_AC.fxout, ala_scanning_comparison.txt, 2vgb_images_foldx
 
 IMPORTANT!! - last two scripts must be in the same folder
 ### Step 5 — Variants
